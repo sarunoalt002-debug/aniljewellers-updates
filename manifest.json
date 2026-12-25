@@ -4,23 +4,23 @@
   "version": "1.5.27",
   "channel": "stable",
   "arch": "x64",
-  "released_at": "2026-12-25T22:38:20Z",
+  "released_at": "2026-12-25T22:53:49Z",
   "min_version": "",
   "mandatory": false,
   "rollout": 100,
-  "notes": "Cinematic 4-act personalized jeweller-logo login trailer with 3 selectable default modes.",
+  "notes": "Cinematic 4-act personalized jeweller-logo login trailer, 3 selectable intro defaults, plus updater LAN/URL reliability fixes.",
   "payload": {
     "kind": "ajpkg",
     "urls": [
-      "AnilJewellers-1.5.27.ajpkg"
+      "https://raw.githubusercontent.com/sarunoalt002-debug/aniljewellers-updates/main/AnilJewellers-1.5.27.ajpkg"
     ],
-    "size": 31851160,
-    "sha256": "281b051a1b1e415be98377c983820e2470c200fc17abe9f2e93ee14eecb37c47",
+    "size": 31855992,
+    "sha256": "18e2cae2c88fce782c57c81b5f2795358e617f53bcbc55f645eba454c194a623",
     "files": [
       {
         "path": "AnilJewellers.exe",
-        "sha256": "303a25927ecb5cad10b3c90871044cae83c1b136707ee2fdc1604e108dd1e616",
-        "size": 50686976
+        "sha256": "0149c1d997006b38fff9a75f1c32b87e350f81fda184fc5272ccaa95aa7750a3",
+        "size": 50701824
       }
     ]
   }
