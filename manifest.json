@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "app": "AnilJewellers",
-  "version": "1.5.27",
+  "version": "1.5.28",
   "channel": "stable",
   "arch": "x64",
-  "released_at": "2026-12-25T22:53:49Z",
+  "released_at": "2026-12-25T23:47:08Z",
   "min_version": "",
   "mandatory": false,
   "rollout": 100,
-  "notes": "Cinematic 4-act personalized jeweller-logo login trailer, 3 selectable intro defaults, plus updater LAN/URL reliability fixes.",
+  "notes": "Fixed 1-click Install and restart updater, fixed Udari and Bishi instant loading in Schemes Hub, polished Dashboard/Billing/Settings UI, and added opt-in QA automation bridge and MCP server.",
   "payload": {
     "kind": "ajpkg",
     "urls": [
-      "https://raw.githubusercontent.com/sarunoalt002-debug/aniljewellers-updates/main/AnilJewellers-1.5.27.ajpkg"
+      "https://raw.githubusercontent.com/sarunoalt002-debug/aniljewellers-updates/main/AnilJewellers-1.5.28.ajpkg"
     ],
-    "size": 31855992,
-    "sha256": "18e2cae2c88fce782c57c81b5f2795358e617f53bcbc55f645eba454c194a623",
+    "size": 31885448,
+    "sha256": "6ef9f670848873826be2bee71210d57dfb5db033ea99a308fbd9139fdd5db052",
     "files": [
       {
         "path": "AnilJewellers.exe",
-        "sha256": "0149c1d997006b38fff9a75f1c32b87e350f81fda184fc5272ccaa95aa7750a3",
-        "size": 50701824
+        "sha256": "a0d3d6d0234f435dd88543acd8764f63bbb449e108c429d8f84cffd0c2d067c3",
+        "size": 50774528
       }
     ]
   }
