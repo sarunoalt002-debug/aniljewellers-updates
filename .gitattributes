@@ -1,0 +1,2 @@
+# The updater signs the RAW BYTES of manifest.json. Never rewrite line endings.
+* -text
