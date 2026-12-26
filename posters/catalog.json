@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 13,
-  "updated": "2026-12-26T18:33:00Z",
+  "version": 14,
+  "updated": "2026-12-26T19:38:31Z",
   "categories": [],
   "templates": [
     {
@@ -15688,8 +15688,8 @@
       "schema": 1,
       "id": "remote_gond_kartik_deepdaan_v1_2x3",
       "family": "remote_gond_kartik_deepdaan_v1",
-      "title": "Gond Kartik Deepdaan Art",
-      "subtitle": "Contemporary Gond gold-leaf painting of floating diyas & waves",
+      "title": "Kartik Deepdaan Gouache Art",
+      "subtitle": "Matte indigo rag-paper gouache with floating clay diyas & blooming lotus",
       "category": "Festive / Wedding",
       "ratio": "2:3",
       "width": 1024,
@@ -15709,7 +15709,7 @@
           "name": "Shop lockup",
           "rect": [
             212,
-            42,
+            46,
             600,
             210
           ],
@@ -15731,7 +15731,7 @@
           "px": 2,
           "rect": [
             412,
-            266,
+            270,
             200,
             4
           ]
@@ -15743,7 +15743,7 @@
           "text": "KARTIK DEEPDAAN",
           "rect": [
             112,
-            290,
+            294,
             800,
             34
           ],
@@ -15752,16 +15752,16 @@
           "px": 20,
           "spacing": 3.0,
           "bold": 1,
-          "ink": "#F8D580"
+          "ink": "#F8D582"
         },
         {
           "kind": "text_block",
           "key": "custom_headline",
           "name": "Offer Headline",
-          "text": "Waves of Light\n& Sacred Gold",
+          "text": "Waves of Light\n& Sacred Peace",
           "rect": [
             92,
-            338,
+            342,
             840,
             178
           ],
@@ -15776,27 +15776,27 @@
           "kind": "text_block",
           "key": "custom_subline",
           "name": "Details",
-          "text": "Celebrate sacred evenings with 916 crescent necklaces & gold.",
+          "text": "May every floating lamp fill your home with golden warmth.",
           "rect": [
             132,
-            526,
+            530,
             760,
             86
           ],
           "align": 132,
           "family": "Poppins",
           "px": 23,
-          "ink": "#D8E8EE",
+          "ink": "#D8E6EE",
           "lineGap": 1.34
         },
         {
           "kind": "button",
           "key": "custom_cta",
           "name": "Button Label",
-          "text": "EXPLORE FESTIVE",
+          "text": "VISIT SHOWROOM",
           "rect": [
             342,
-            636,
+            640,
             340,
             58
           ],
@@ -15806,7 +15806,7 @@
           "spacing": 2.2,
           "bold": 1,
           "fill": "#E8BE66",
-          "ink": "#0A2B3A"
+          "ink": "#102C38"
         },
         {
           "kind": "shape",
@@ -15840,8 +15840,8 @@
         }
       ],
       "artFile": "gond_kartik_deepdaan_v1.ajart",
-      "artSha256": "47f90fd093d947c2471121800a95688bc34cc9d8c8555eb9ae2f5e2e1e30487c",
-      "plainSha256": "91d11c63ba480b8ea7885d17dfcfdfd5928647f8ff7655736b278cc2682377bc",
+      "artSha256": "f480f41c3f03699fef77225111888d47f83ebb0e6ef63fe84c0f1a3bd8224e39",
+      "plainSha256": "0c9022d9544827b12c7daaf112a939adddb2a08cdabc258fee2897f1d9ee235f",
       "artEncrypted": true
     },
     {
@@ -16808,8 +16808,8 @@
       "schema": 1,
       "id": "remote_scheme_zero_making_deco_v1_2x3",
       "family": "remote_scheme_zero_making_deco_v1",
-      "title": "Gold-Foil Starburst Offer",
-      "subtitle": "Crimson-burgundy screenprint & starburst filigree gold collar",
+      "title": "Crimson Botanical Privilege",
+      "subtitle": "Hand-painted crimson rag paper with pomegranate, marigolds & 22K collar",
       "category": "Scheme / Offer",
       "ratio": "2:3",
       "width": 1024,
@@ -16829,7 +16829,7 @@
           "name": "Shop lockup",
           "rect": [
             212,
-            42,
+            46,
             600,
             210
           ],
@@ -16845,13 +16845,13 @@
           "kind": "shape",
           "name": "Accent rule",
           "shape": "line",
-          "ink": "#E8BE66",
-          "border": "#E8BE66",
+          "ink": "#E8BE68",
+          "border": "#E8BE68",
           "radius": 2,
           "px": 2,
           "rect": [
             412,
-            266,
+            270,
             200,
             4
           ]
@@ -16863,7 +16863,7 @@
           "text": "FESTIVE PRIVILEGE",
           "rect": [
             112,
-            290,
+            294,
             800,
             34
           ],
@@ -16881,7 +16881,7 @@
           "text": "0% Making Charges\nLimited Edition",
           "rect": [
             92,
-            338,
+            342,
             840,
             178
           ],
@@ -16899,14 +16899,14 @@
           "text": "Zero making charges on select 916 BIS Hallmarked jewellery.",
           "rect": [
             132,
-            526,
+            530,
             760,
             86
           ],
           "align": 132,
           "family": "Poppins",
           "px": 23,
-          "ink": "#F2DCE2",
+          "ink": "#F2DCE0",
           "lineGap": 1.34
         },
         {
@@ -16916,7 +16916,7 @@
           "text": "CLAIM OFFER",
           "rect": [
             342,
-            636,
+            640,
             340,
             58
           ],
@@ -16925,8 +16925,8 @@
           "px": 17,
           "spacing": 2.2,
           "bold": 1,
-          "fill": "#E8BE66",
-          "ink": "#3E0C16"
+          "fill": "#E8BE68",
+          "ink": "#481018"
         },
         {
           "kind": "shape",
@@ -16960,8 +16960,8 @@
         }
       ],
       "artFile": "scheme_zero_making_deco_v1.ajart",
-      "artSha256": "7398efb005b5440b758b833b7acaf240f63737ac276fa91ae5ace1132308df88",
-      "plainSha256": "23d599f72b05957bfac5d432ae77f9deff13258e27ae48d1958e9dc55030e54a",
+      "artSha256": "0ba25226686a5956551f1f9041fc1ec3ab4ed9634e461b21b2138603b33420d7",
+      "plainSha256": "249cf21f197223a661f5e8ca92a3ac4619404d0b133c6b0c4cba2a3a3986ef1b",
       "artEncrypted": true
     },
     {
@@ -17298,8 +17298,8 @@
       "schema": 1,
       "id": "remote_rate_artdeco_obsidian_v1_2x3",
       "family": "remote_rate_artdeco_obsidian_v1",
-      "title": "Art Deco Gilded Gold Rates",
-      "subtitle": "1920s obsidian-charcoal Art Deco rays with blank 24K bars & coins",
+      "title": "Charcoal Linen Oil Gold Rates",
+      "subtitle": "Dutch old-master oil on charcoal linen with blank gold bars & hammered bangle",
       "category": "Gold Rate",
       "ratio": "2:3",
       "width": 1024,
@@ -17347,7 +17347,7 @@
           "px": 48,
           "spacing": 3.4,
           "bold": 1,
-          "ink": "#ECC46E"
+          "ink": "#E8C472"
         },
         {
           "kind": "text",
@@ -17382,16 +17382,16 @@
           "px": 15,
           "spacing": 2.8,
           "bold": 1,
-          "ink": "#DCE4E6"
+          "ink": "#DADCD4"
         },
         {
           "kind": "shape",
           "name": "24K GOLD band",
           "shape": "round",
           "radius": 16,
-          "fill": "#D2101A1C",
-          "border": "#ECC46E",
-          "ink": "#ECC46E",
+          "fill": "#D21D1F1B",
+          "border": "#E8C472",
+          "ink": "#E8C472",
           "px": 2,
           "rect": [
             96,
@@ -17416,7 +17416,7 @@
           "px": 27,
           "spacing": 1.8,
           "bold": 1,
-          "ink": "#ECC46E"
+          "ink": "#E8C472"
         },
         {
           "kind": "text",
@@ -17434,7 +17434,7 @@
           "px": 16,
           "spacing": 2.1,
           "bold": 1,
-          "ink": "#DCE4E6"
+          "ink": "#DADCD4"
         },
         {
           "kind": "text",
@@ -17457,9 +17457,9 @@
           "name": "22K GOLD band",
           "shape": "round",
           "radius": 16,
-          "fill": "#D2101A1C",
-          "border": "#ECC46E",
-          "ink": "#ECC46E",
+          "fill": "#D21D1F1B",
+          "border": "#E8C472",
+          "ink": "#E8C472",
           "px": 2,
           "rect": [
             96,
@@ -17484,7 +17484,7 @@
           "px": 27,
           "spacing": 1.8,
           "bold": 1,
-          "ink": "#ECC46E"
+          "ink": "#E8C472"
         },
         {
           "kind": "text",
@@ -17502,7 +17502,7 @@
           "px": 16,
           "spacing": 2.1,
           "bold": 1,
-          "ink": "#DCE4E6"
+          "ink": "#DADCD4"
         },
         {
           "kind": "text",
@@ -17525,9 +17525,9 @@
           "name": "PURE SILVER band",
           "shape": "round",
           "radius": 16,
-          "fill": "#D2101A1C",
-          "border": "#ECC46E",
-          "ink": "#ECC46E",
+          "fill": "#D21D1F1B",
+          "border": "#E8C472",
+          "ink": "#E8C472",
           "px": 2,
           "rect": [
             96,
@@ -17552,7 +17552,7 @@
           "px": 27,
           "spacing": 1.8,
           "bold": 1,
-          "ink": "#ECC46E"
+          "ink": "#E8C472"
         },
         {
           "kind": "text",
@@ -17570,7 +17570,7 @@
           "px": 16,
           "spacing": 2.1,
           "bold": 1,
-          "ink": "#DCE4E6"
+          "ink": "#DADCD4"
         },
         {
           "kind": "text",
@@ -17620,8 +17620,2248 @@
         }
       ],
       "artFile": "rate_artdeco_obsidian_v1.ajart",
-      "artSha256": "31d7ca1833f298def94042729ec59c2edf825094516eb23c242d2798712897ec",
-      "plainSha256": "7cd7fd215e3423b19509843dbe5aa855e7d0e6c45628b9233ddc6db2df543879",
+      "artSha256": "ae056b8394fc17d1afc1f8cedfac6efacd1e2d055b74b8917b2edf3404b61c5c",
+      "plainSha256": "3d0afc7e82eff7b8504c28fbf9920a5f3ba6fd7a0192325a2a02b1bb8cfae1da",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_wish_diwali_watercolor_v1_2x3",
+      "family": "remote_wish_diwali_watercolor_v1",
+      "title": "Diwali Watercolor Wishes",
+      "subtitle": "Hand-painted cold-press watercolor diyas, marigolds & sage leaves",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:wish_diwali_watercolor_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            46,
+            600,
+            210
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#2E1C10",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#A85514",
+          "border": "#A85514",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            412,
+            270,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "WARM WISHES",
+          "rect": [
+            112,
+            294,
+            800,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 20,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#A85514"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Wishing You a\nJoyous Diwali",
+          "rect": [
+            92,
+            342,
+            840,
+            178
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 66,
+          "bold": 1,
+          "ink": "#2E1C10",
+          "lineGap": 1.06
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "May your home shine with peace, health & golden prosperity.",
+          "rect": [
+            132,
+            530,
+            760,
+            86
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 23,
+          "ink": "#594538",
+          "lineGap": 1.34
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "VISIT SHOWROOM",
+          "rect": [
+            342,
+            640,
+            340,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#A85514",
+          "ink": "#FFFFFF"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "wish_diwali_watercolor_v1.ajart",
+      "artSha256": "6fd18f7ae38bf4c2d756116499901e19b4591110af55ef7589a786aeb574b05e",
+      "plainSha256": "a41d53bd382316e9c527a4a8a79f9a29b7eb3f5942cd81335fc6ccea11a8f00f",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_wish_ganesh_chaturthi_mini_v1_2x3",
+      "family": "remote_wish_ganesh_chaturthi_mini_v1",
+      "title": "Ganesh Chaturthi Miniature Wishes",
+      "subtitle": "Kishangarh miniature gouache of hibiscus, durva, modaks & brass bell",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:wish_ganesh_chaturthi_mini_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            46,
+            600,
+            210
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#2B170E",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#9E2F1E",
+          "border": "#9E2F1E",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            412,
+            270,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "GANPATI BAPPA MORYA",
+          "rect": [
+            112,
+            294,
+            800,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 20,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#9E2F1E"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Warm Wishes for\nGanesh Chaturthi",
+          "rect": [
+            92,
+            342,
+            840,
+            178
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 66,
+          "bold": 1,
+          "ink": "#2B170E",
+          "lineGap": 1.06
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "May Lord Ganesha bless your family with wisdom & abundance.",
+          "rect": [
+            132,
+            530,
+            760,
+            86
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 23,
+          "ink": "#5A4035",
+          "lineGap": 1.34
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "VISIT SHOWROOM",
+          "rect": [
+            342,
+            640,
+            340,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#9E2F1E",
+          "ink": "#FFFFFF"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "wish_ganesh_chaturthi_mini_v1.ajart",
+      "artSha256": "3d27d4074381d7bc6d716c7acec00f6b012ce09057f7ee7394c7290f8a3b33d3",
+      "plainSha256": "2013a064582425ea4a945e08597702881f361799482da0ee71e053c4bc35fce2",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_wish_gudi_padwa_botanical_v1_2x3",
+      "family": "remote_wish_gudi_padwa_botanical_v1",
+      "title": "Gudi Padwa Botanical Wishes",
+      "subtitle": "Sunlit linen gouache of mango leaves, neem, ribbon & brass kalash",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:wish_gudi_padwa_botanical_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            46,
+            600,
+            210
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#242014",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#8C5314",
+          "border": "#8C5314",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            412,
+            270,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "SHUBH GUDI PADWA",
+          "rect": [
+            112,
+            294,
+            800,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 20,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#8C5314"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Wishing You a\nGolden New Year",
+          "rect": [
+            92,
+            342,
+            840,
+            178
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 66,
+          "bold": 1,
+          "ink": "#242014",
+          "lineGap": 1.06
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "May this auspicious year bring joy, health & lasting prosperity.",
+          "rect": [
+            132,
+            530,
+            760,
+            86
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 23,
+          "ink": "#4D4635",
+          "lineGap": 1.34
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "VISIT SHOWROOM",
+          "rect": [
+            342,
+            640,
+            340,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#8C5314",
+          "ink": "#FFFFFF"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "wish_gudi_padwa_botanical_v1.ajart",
+      "artSha256": "a9d7971a4ef108d6b338818d7f985531e4a608d659a901f0a11e4291839fea23",
+      "plainSha256": "d588952ee7e55c3311b3378fb46a6c06848e37ebed3e7a9a004687bd57adb826",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_wish_dhanteras_linen_oil_v1_2x3",
+      "family": "remote_wish_dhanteras_linen_oil_v1",
+      "title": "Dhanteras Linen Oil Wishes",
+      "subtitle": "Forest-olive raw linen oil painting of brass kalash, lotus & gold coins",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:wish_dhanteras_linen_oil_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            46,
+            600,
+            210
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#FFF7E8",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#E8BE66",
+          "border": "#E8BE66",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            412,
+            270,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "SHUBH DHANTERAS",
+          "rect": [
+            112,
+            294,
+            800,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 20,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#F8D684"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Wishing You Wealth\n& Golden Prosperity",
+          "rect": [
+            92,
+            342,
+            840,
+            178
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 66,
+          "bold": 1,
+          "ink": "#FFFFFF",
+          "lineGap": 1.06
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "May Goddess Lakshmi bless your home with timeless abundance.",
+          "rect": [
+            132,
+            530,
+            760,
+            86
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 23,
+          "ink": "#E4E6D6",
+          "lineGap": 1.34
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "VISIT SHOWROOM",
+          "rect": [
+            342,
+            640,
+            340,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#E8BE66",
+          "ink": "#1D1B0D"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "wish_dhanteras_linen_oil_v1.ajart",
+      "artSha256": "82a2f2f8adf225f6c1eb5492a100e392c17037ae12878572dfa0f5ecedc6e959",
+      "plainSha256": "ddf38f257c0fc5d2863664438489f6ad1c45717aff94e025508e77d24e15717c",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_wish_navratri_gouache_v1_2x3",
+      "family": "remote_wish_navratri_gouache_v1",
+      "title": "Navratri Crimson Gouache Wishes",
+      "subtitle": "Matte sindoor-plum gouache of hibiscus, diya & ghungroo anklets",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:wish_navratri_gouache_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            542,
+            150,
+            446,
+            260
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 42,
+          "linePx2": 19,
+          "linePx3": 19,
+          "ink": "#FFF6EA",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#E8BE68",
+          "border": "#E8BE68",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            665,
+            438,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "SHUBH NAVRATRI",
+          "rect": [
+            542,
+            474,
+            446,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 18,
+          "spacing": 2.4,
+          "bold": 1,
+          "ink": "#F8D684"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Wishing You Joy\n& Divine Grace",
+          "rect": [
+            542,
+            526,
+            446,
+            200
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 60,
+          "bold": 1,
+          "ink": "#FFFFFF",
+          "lineGap": 1.08
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Celebrate nine nights of strength, devotion & festive warmth.",
+          "rect": [
+            550,
+            746,
+            430,
+            130
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 22,
+          "ink": "#F2DFE2",
+          "lineGap": 1.35
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "VISIT SHOWROOM",
+          "rect": [
+            615,
+            902,
+            300,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#E8BE68",
+          "ink": "#3E1B1F"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "wish_navratri_gouache_v1.ajart",
+      "artSha256": "d27f7564de9160367ba52a851cb9374dfd87a2fce68f4674b1771ed79e79c3d5",
+      "plainSha256": "50d8ea37f0a2b34c0bee23cbad07978c2d22fe8df7dfe0b89ffc455c812c17cb",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_wish_dussehra_aptaa_wc_v1_2x3",
+      "family": "remote_wish_dussehra_aptaa_wc_v1",
+      "title": "Dussehra Apta Watercolor Wishes",
+      "subtitle": "Botanical cotton watercolor of sacred Apta leaves & saffron marigolds",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:wish_dussehra_aptaa_wc_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            46,
+            600,
+            210
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#232618",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#8F5812",
+          "border": "#8F5812",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            412,
+            270,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "SHUBH DUSSEHRA",
+          "rect": [
+            112,
+            294,
+            800,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 20,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#8F5812"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Warm Wishes for\nVijayadashami",
+          "rect": [
+            92,
+            342,
+            840,
+            178
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 66,
+          "bold": 1,
+          "ink": "#232618",
+          "lineGap": 1.06
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Celebrating goodness, new beginnings & golden blessings.",
+          "rect": [
+            132,
+            530,
+            760,
+            86
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 23,
+          "ink": "#4A4D3E",
+          "lineGap": 1.34
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "VISIT SHOWROOM",
+          "rect": [
+            342,
+            640,
+            340,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#8F5812",
+          "ink": "#FFFFFF"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "wish_dussehra_aptaa_wc_v1.ajart",
+      "artSha256": "69cda05815630fcd2f951a75491dfdc3d00472968fe0089c1ef776c4a38ccf74",
+      "plainSha256": "b3e83427740177e99c3b4b2277219483069323c70c292beadcb821a211f38831",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_wish_makar_sankranti_mini_v1_2x3",
+      "family": "remote_wish_makar_sankranti_mini_v1",
+      "title": "Makar Sankranti Tilgul Wishes",
+      "subtitle": "Slate-indigo miniature gouache of kites, tilgul bowl & gold studs",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:wish_makar_sankranti_mini_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            46,
+            600,
+            210
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#FFF8EC",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#F0C66E",
+          "border": "#F0C66E",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            412,
+            270,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "TILGUL GHYA GOD GOD BOLA",
+          "rect": [
+            112,
+            294,
+            800,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 20,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#FCE092"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Warm Wishes for\nMakar Sankranti",
+          "rect": [
+            92,
+            342,
+            840,
+            178
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 66,
+          "bold": 1,
+          "ink": "#FFFFFF",
+          "lineGap": 1.06
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "May sweetness, warmth & happiness soar high in your life.",
+          "rect": [
+            132,
+            530,
+            760,
+            86
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 23,
+          "ink": "#E6ECF0",
+          "lineGap": 1.34
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "VISIT SHOWROOM",
+          "rect": [
+            342,
+            640,
+            340,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#F0C66E",
+          "ink": "#26333D"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "wish_makar_sankranti_mini_v1.ajart",
+      "artSha256": "e66ef2dbdcaeb46ac0022cadb830625c0361558b8b7d66af5f511513c9e06938",
+      "plainSha256": "1837fd31fdbf15a0b88868f7d8444e611d014ea421dc9484a377f8195c4e405e",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_wish_holi_pastel_wc_v1_2x3",
+      "family": "remote_wish_holi_pastel_wc_v1",
+      "title": "Holi Pastel Watercolor Wishes",
+      "subtitle": "Dreamy wet-on-wet watercolor blooms with jasmine & vintage pichkari",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:wish_holi_pastel_wc_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            46,
+            600,
+            210
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#331B26",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#9C3354",
+          "border": "#9C3354",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            412,
+            270,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "HAPPY HOLI",
+          "rect": [
+            112,
+            294,
+            800,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 20,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#9C3354"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Wishing You a\nColourful Holi",
+          "rect": [
+            92,
+            342,
+            840,
+            178
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 66,
+          "bold": 1,
+          "ink": "#331B26",
+          "lineGap": 1.06
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "May your days be painted with laughter, harmony & pure joy.",
+          "rect": [
+            132,
+            530,
+            760,
+            86
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 23,
+          "ink": "#5C414E",
+          "lineGap": 1.34
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "VISIT SHOWROOM",
+          "rect": [
+            342,
+            640,
+            340,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#9C3354",
+          "ink": "#FFFFFF"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "wish_holi_pastel_wc_v1.ajart",
+      "artSha256": "de40b35270e79a4a749f883cd3fe1c488e458255907b28d4a55801555a740626",
+      "plainSha256": "dc55bbe002bc92b7517db7fe00a456359c51fd65a7c09626461c9558a28dfddb",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_wish_akshaya_tritiya_wc_v1_2x3",
+      "family": "remote_wish_akshaya_tritiya_wc_v1",
+      "title": "Akshaya Tritiya Watercolor Wishes",
+      "subtitle": "Warm cream rag-paper watercolor of kalash, jasmine & blank gold coins",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:wish_akshaya_tritiya_wc_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            46,
+            600,
+            210
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#2C1B0E",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#965712",
+          "border": "#965712",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            412,
+            270,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "SHUBH AKSHAYA TRITIYA",
+          "rect": [
+            112,
+            294,
+            800,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 20,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#965712"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Wishing You Endless\nProsperity & Gold",
+          "rect": [
+            92,
+            342,
+            840,
+            178
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 66,
+          "bold": 1,
+          "ink": "#2C1B0E",
+          "lineGap": 1.06
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "May this sacred day bring blessings that never fade.",
+          "rect": [
+            132,
+            530,
+            760,
+            86
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 23,
+          "ink": "#5A4736",
+          "lineGap": 1.34
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "VISIT SHOWROOM",
+          "rect": [
+            342,
+            640,
+            340,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#965712",
+          "ink": "#FFFFFF"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "wish_akshaya_tritiya_wc_v1.ajart",
+      "artSha256": "429229de1b9e1c7b7d7d2ef9202d1a7335dbcefe1d589fa661d041bd77c943b2",
+      "plainSha256": "8e62612405185d4da012051e4d402d5022801054e6a0adb7ee12ecc943e1b776",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_wish_eid_botanical_mini_v1_2x3",
+      "family": "remote_wish_eid_botanical_mini_v1",
+      "title": "Eid Mubarak Botanical Wishes",
+      "subtitle": "Mughal sage-emerald botanical crescent wreath & pearl chandbali",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:wish_eid_botanical_mini_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            46,
+            600,
+            210
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#FFF9EE",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#E8C270",
+          "border": "#E8C270",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            412,
+            270,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "EID MUBARAK",
+          "rect": [
+            112,
+            294,
+            800,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 20,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#F9D98A"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Warm Wishes of\nPeace & Joy",
+          "rect": [
+            92,
+            342,
+            840,
+            178
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 66,
+          "bold": 1,
+          "ink": "#FFFFFF",
+          "lineGap": 1.06
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "May this blessed Eid bring grace, warmth & togetherness.",
+          "rect": [
+            132,
+            530,
+            760,
+            86
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 23,
+          "ink": "#E2EAE0",
+          "lineGap": 1.34
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "VISIT SHOWROOM",
+          "rect": [
+            342,
+            640,
+            340,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#E8C270",
+          "ink": "#1E3020"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "wish_eid_botanical_mini_v1.ajart",
+      "artSha256": "ec7f7f1b0c150ea4fbdfbbcbf7b6232e1e73836009b2a59b131855f9487f4093",
+      "plainSha256": "53e143ce63851d1a3b525c71704d50f2c45e3693c1b0b868143f5ffff0bc88c2",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_wish_new_year_champagne_oil_v1_2x3",
+      "family": "remote_wish_new_year_champagne_oil_v1",
+      "title": "Happy New Year Oil Wishes",
+      "subtitle": "Midnight-charcoal linen oil painting of white camellias & gold leaf",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:wish_new_year_champagne_oil_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            46,
+            600,
+            210
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#F8F6EE",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#E8C26E",
+          "border": "#E8C26E",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            412,
+            270,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "HAPPY NEW YEAR",
+          "rect": [
+            112,
+            294,
+            800,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 20,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#F8D88A"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Wishing You a\nGolden Year Ahead",
+          "rect": [
+            92,
+            342,
+            840,
+            178
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 66,
+          "bold": 1,
+          "ink": "#FFFFFF",
+          "lineGap": 1.06
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Thank you for trusting us with your cherished moments.",
+          "rect": [
+            132,
+            530,
+            760,
+            86
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 23,
+          "ink": "#DEDFD8",
+          "lineGap": 1.34
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "VISIT SHOWROOM",
+          "rect": [
+            342,
+            640,
+            340,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#E8C26E",
+          "ink": "#1A1B16"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "wish_new_year_champagne_oil_v1.ajart",
+      "artSha256": "1c1d8e3aa1eb19aa6d6395b8e4057841c1f52a4cb1ca6a3c942afa6331186a88",
+      "plainSha256": "3d2ec9379691512e6510ecd67f2aa1080c6dc45dcc4a43a28a4e49228d73a442",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_wish_mahashivratri_ink_v1_2x3",
+      "family": "remote_wish_mahashivratri_ink_v1",
+      "title": "Mahashivratri Ink-Wash Wishes",
+      "subtitle": "Pale silver-mist rice paper ink-wash of bilva, datura & rudraksha",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:wish_mahashivratri_ink_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            46,
+            600,
+            210
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#1D2730",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#3D5566",
+          "border": "#3D5566",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            412,
+            270,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "HAR HAR MAHADEV",
+          "rect": [
+            112,
+            294,
+            800,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 20,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#3D5566"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Peaceful Wishes for\nMahashivratri",
+          "rect": [
+            92,
+            342,
+            840,
+            178
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 66,
+          "bold": 1,
+          "ink": "#1D2730",
+          "lineGap": 1.06
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "May Lord Shiva bless your family with calm & timeless grace.",
+          "rect": [
+            132,
+            530,
+            760,
+            86
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 23,
+          "ink": "#455562",
+          "lineGap": 1.34
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "VISIT SHOWROOM",
+          "rect": [
+            342,
+            640,
+            340,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#2C4252",
+          "ink": "#FFFFFF"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "wish_mahashivratri_ink_v1.ajart",
+      "artSha256": "bfe987a0102f927279962d7bfbb546d67c02823da69070ba995b230204925715",
+      "plainSha256": "4e271663e96d64405768e64669d68c70ccc397f488f9062745cbc79610f08e1c",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_art_paithani_lotus_gouache_v1_2x3",
+      "family": "remote_art_paithani_lotus_gouache_v1",
+      "title": "Paithani Lotus & Thushi Art",
+      "subtitle": "Royal wine-plum rag paper gouache of lotus, peacock, Thushi & Nath",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:art_paithani_lotus_gouache_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            542,
+            150,
+            446,
+            260
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 42,
+          "linePx2": 19,
+          "linePx3": 19,
+          "ink": "#FFF6EA",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#E8BE68",
+          "border": "#E8BE68",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            665,
+            438,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "MARATHI HERITAGE",
+          "rect": [
+            542,
+            474,
+            446,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 18,
+          "spacing": 2.4,
+          "bold": 1,
+          "ink": "#F8D684"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Timeless Grace\nof Paithani & Gold",
+          "rect": [
+            542,
+            526,
+            446,
+            200
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 60,
+          "bold": 1,
+          "ink": "#FFFFFF",
+          "lineGap": 1.08
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Handcrafted Thushi, pearl Nath & 916 heirloom jewellery.",
+          "rect": [
+            550,
+            746,
+            430,
+            130
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 22,
+          "ink": "#F2DCE4",
+          "lineGap": 1.35
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "EXPLORE HERITAGE",
+          "rect": [
+            615,
+            902,
+            300,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#E8BE68",
+          "ink": "#3B1524"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "art_paithani_lotus_gouache_v1.ajart",
+      "artSha256": "3ee01d74bf97abda656f42d99747eb783b1d93bc1ae653b631c0c7f96f264f28",
+      "plainSha256": "0167009afa3f1d359510647de4ead273ba25584eb7cf03721736b369598560b3",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_art_banarasi_chintz_bridal_v1_2x3",
+      "family": "remote_art_banarasi_chintz_bridal_v1",
+      "title": "Banarasi Chintz Bridal Art",
+      "subtitle": "Dusty rose-parchment chintz gouache with ruby-kundan bridal haar",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:art_banarasi_chintz_bridal_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            46,
+            600,
+            210
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#381820",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#963246",
+          "border": "#963246",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            412,
+            270,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "SHUBH VIVAH",
+          "rect": [
+            112,
+            294,
+            800,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 20,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#963246"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Heirlooms Painted\nin Ruby & Gold",
+          "rect": [
+            92,
+            342,
+            840,
+            178
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 66,
+          "bold": 1,
+          "ink": "#381820",
+          "lineGap": 1.06
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Exquisite handcrafted Kundan, ruby & 22K bridal necklaces.",
+          "rect": [
+            132,
+            530,
+            760,
+            86
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 23,
+          "ink": "#5C3D44",
+          "lineGap": 1.34
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "BOOK BRIDAL VISIT",
+          "rect": [
+            342,
+            640,
+            340,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#8E2D40",
+          "ink": "#FFFFFF"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "art_banarasi_chintz_bridal_v1.ajart",
+      "artSha256": "3cc13faa671297beec5d3b4e4588f2d95be14bc6f50e1df35ffd4cf3dffdfc65",
+      "plainSha256": "e16eac342cb72216ccc44792dd06720e6ecb849fdbd6b8768d62a62f7ee85e05",
       "artEncrypted": true
     }
   ]
