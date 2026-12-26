@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "app": "AnilJewellers",
-  "version": "1.5.34",
+  "version": "1.5.35",
   "channel": "stable",
   "arch": "x64",
-  "released_at": "2026-12-26T04:35:32Z",
+  "released_at": "2026-12-26T04:48:05Z",
   "min_version": "",
   "mandatory": false,
   "rollout": 100,
-  "notes": "Prettier Poster Atelier Marketplace (removed black custom card, full-height preview without whitespace), fixed Logo & Marks toggle grid and Fine-Tune arrows, added 1-click Offer Preset system with custom saved presets, and launched 10 new multi-style WhatsApp-optimized Gold Rate, Offer, Festival & Diamond posters (22 total).",
+  "notes": "Fixed remote poster sync checksum mismatch (all 22 new luxury posters now download reliably), fixed Newest First sorting and category filters in Poster Atelier, centered Blush Pearl Bridal Offer layout, and added the 1-click/multi-click Niche Offer Ad Composer (Deal Type + Jewellery Niche like Choker/Ganthan/Pendant + Discount Value + Saved Presets).",
   "payload": {
     "kind": "ajpkg",
     "urls": [
-      "https://raw.githubusercontent.com/sarunoalt002-debug/aniljewellers-updates/main/AnilJewellers-1.5.34.ajpkg"
+      "https://raw.githubusercontent.com/sarunoalt002-debug/aniljewellers-updates/main/AnilJewellers-1.5.35.ajpkg"
     ],
-    "size": 32736296,
-    "sha256": "57aee36326eb892e0edbf4a352be60be9a0617bb5fad1be4e2001d023bf62849",
+    "size": 32743640,
+    "sha256": "8b0ff13975acfbaadafb2c905e6afc8a1a422e8359636f45227b07f3af2d2f21",
     "files": [
       {
         "path": "AnilJewellers.exe",
-        "sha256": "116ef2de104c19cf3f3a8715899f097871591f122a321949dd9a34a138d35586",
-        "size": 51738624
+        "sha256": "768589cd2a61b63bd59c47646214cbbf4ccb0cb53de10f4aec193eaccd0d6f2c",
+        "size": 51761664
       }
     ]
   }
