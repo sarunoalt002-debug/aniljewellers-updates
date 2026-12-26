@@ -1,3031 +1,9 @@
 {
   "schema": 1,
-  "version": 2,
-  "updated": "2026-12-26T03:15:20Z",
+  "version": 3,
+  "updated": "2026-12-26T03:45:30Z",
   "categories": [],
   "templates": [
-    {
-      "schema": 1,
-      "id": "remote_royal_ivory_rate_2x3",
-      "family": "remote_royal_ivory_rate",
-      "title": "Royal Ivory Gold Rate",
-      "subtitle": "Warm ivory silk with antique gold filigree",
-      "category": "Gold Rate",
-      "ratio": "2:3",
-      "width": 1024,
-      "height": 1536,
-      "art": "remote:royal_ivory_rate_2x3.jpg",
-      "needsRates": true,
-      "fields": [
-        {
-          "kind": "image",
-          "key": "logo",
-          "rect": [
-            100,
-            92,
-            136,
-            136
-          ]
-        },
-        {
-          "kind": "text",
-          "key": "brand",
-          "rect": [
-            256,
-            102,
-            520,
-            56
-          ],
-          "align": 129,
-          "family": "Playfair Display",
-          "px": 44,
-          "ink": "#2F1705",
-          "bold": 1,
-          "spacing": 0.8
-        },
-        {
-          "kind": "text",
-          "key": "hallmark",
-          "rect": [
-            256,
-            164,
-            520,
-            34
-          ],
-          "align": 129,
-          "family": "Poppins",
-          "px": 20,
-          "ink": "#5A3A18",
-          "spacing": 2.4
-        },
-        {
-          "kind": "bis_block",
-          "key": "bis",
-          "rect": [
-            812,
-            92,
-            118,
-            128
-          ],
-          "family": "Playfair Display",
-          "px": 20,
-          "linePx2": 14,
-          "linePx3": 14,
-          "ink": "#2F1705"
-        },
-        {
-          "kind": "date_pill",
-          "key": "date",
-          "rect": [
-            312,
-            290,
-            400,
-            56
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 26,
-          "ink": "#FFF6D8",
-          "spacing": 1.4
-        },
-        {
-          "kind": "text",
-          "key": "headline",
-          "rect": [
-            120,
-            388,
-            784,
-            72
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 52,
-          "ink": "#2F1705",
-          "bold": 1,
-          "text": "TODAY'S BULLION RATES"
-        },
-        {
-          "kind": "shape",
-          "key": "",
-          "shape": "round",
-          "radius": 18,
-          "rect": [
-            142,
-            510,
-            740,
-            174
-          ],
-          "fill": "#B0FFFFFF",
-          "border": "#80B8892D"
-        },
-        {
-          "kind": "text",
-          "key": "",
-          "text": "GOLD 24K (999 PURE)",
-          "rect": [
-            172,
-            528,
-            680,
-            36
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 22,
-          "ink": "#6B4A24",
-          "spacing": 2.2,
-          "bold": 1
-        },
-        {
-          "kind": "text",
-          "key": "rate24",
-          "rect": [
-            172,
-            572,
-            680,
-            92
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 68,
-          "ink": "#1D0900",
-          "bold": 1
-        },
-        {
-          "kind": "shape",
-          "key": "",
-          "shape": "round",
-          "radius": 18,
-          "rect": [
-            142,
-            730,
-            740,
-            174
-          ],
-          "fill": "#B0FFFFFF",
-          "border": "#80B8892D"
-        },
-        {
-          "kind": "text",
-          "key": "",
-          "text": "GOLD 22K (916 HALLMARK)",
-          "rect": [
-            172,
-            748,
-            680,
-            36
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 22,
-          "ink": "#6B4A24",
-          "spacing": 2.2,
-          "bold": 1
-        },
-        {
-          "kind": "text",
-          "key": "rate22",
-          "rect": [
-            172,
-            792,
-            680,
-            92
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 68,
-          "ink": "#1D0900",
-          "bold": 1
-        },
-        {
-          "kind": "shape",
-          "key": "",
-          "shape": "round",
-          "radius": 18,
-          "rect": [
-            142,
-            950,
-            740,
-            174
-          ],
-          "fill": "#B0FFFFFF",
-          "border": "#80B8892D"
-        },
-        {
-          "kind": "text",
-          "key": "",
-          "text": "SILVER (999 FINE)",
-          "rect": [
-            172,
-            968,
-            680,
-            36
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 22,
-          "ink": "#6B4A24",
-          "spacing": 2.2,
-          "bold": 1
-        },
-        {
-          "kind": "text",
-          "key": "silver",
-          "rect": [
-            172,
-            1012,
-            680,
-            92
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 68,
-          "ink": "#1D0900",
-          "bold": 1
-        },
-        {
-          "kind": "text_block",
-          "key": "stores",
-          "rect": [
-            120,
-            1210,
-            784,
-            110
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 21,
-          "ink": "#2F1705",
-          "lineGap": 1.3
-        },
-        {
-          "kind": "text",
-          "key": "phone",
-          "rect": [
-            160,
-            1340,
-            704,
-            40
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 20,
-          "ink": "#5A3A18",
-          "spacing": 1.2
-        },
-        {
-          "kind": "text",
-          "key": "website",
-          "rect": [
-            160,
-            1388,
-            704,
-            34
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 17,
-          "ink": "#5A3A18",
-          "spacing": 1.4
-        }
-      ],
-      "artFile": "royal_ivory_rate_2x3.ajart",
-      "artSha256": "85744311112224d984fb6dc0733fb2a5ec6df8b4d89c8144ea5d72ec52b78423",
-      "plainSha256": "254457bd596af2a79b4c4e797526e34e2ef2d4a0a0b25a49b05f261a4eb47842",
-      "artEncrypted": true
-    },
-    {
-      "schema": 1,
-      "id": "remote_royal_ivory_rate_9x16",
-      "family": "remote_royal_ivory_rate",
-      "title": "Royal Ivory Gold Rate - Story",
-      "subtitle": "9:16 story cut",
-      "category": "Gold Rate",
-      "ratio": "9:16",
-      "width": 1080,
-      "height": 1920,
-      "art": "remote:royal_ivory_rate_9x16.jpg",
-      "needsRates": true,
-      "fields": [
-        {
-          "kind": "image",
-          "key": "logo",
-          "rect": [
-            105,
-            115,
-            143,
-            170
-          ]
-        },
-        {
-          "kind": "text",
-          "key": "brand",
-          "rect": [
-            270,
-            128,
-            548,
-            70
-          ],
-          "align": 129,
-          "family": "Playfair Display",
-          "px": 46,
-          "ink": "#2F1705",
-          "bold": 1,
-          "spacing": 0.8
-        },
-        {
-          "kind": "text",
-          "key": "hallmark",
-          "rect": [
-            270,
-            205,
-            548,
-            42
-          ],
-          "align": 129,
-          "family": "Poppins",
-          "px": 21,
-          "ink": "#5A3A18",
-          "spacing": 2.4
-        },
-        {
-          "kind": "bis_block",
-          "key": "bis",
-          "rect": [
-            856,
-            115,
-            124,
-            160
-          ],
-          "family": "Playfair Display",
-          "px": 20,
-          "linePx2": 14,
-          "linePx3": 14,
-          "ink": "#2F1705"
-        },
-        {
-          "kind": "date_pill",
-          "key": "date",
-          "rect": [
-            329,
-            362,
-            422,
-            70
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 26,
-          "ink": "#FFF6D8",
-          "spacing": 1.4
-        },
-        {
-          "kind": "text",
-          "key": "headline",
-          "rect": [
-            127,
-            485,
-            827,
-            90
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 55,
-          "ink": "#2F1705",
-          "bold": 1,
-          "text": "TODAY'S BULLION RATES"
-        },
-        {
-          "kind": "shape",
-          "key": "",
-          "shape": "round",
-          "radius": 18,
-          "rect": [
-            150,
-            638,
-            780,
-            218
-          ],
-          "fill": "#B0FFFFFF",
-          "border": "#80B8892D"
-        },
-        {
-          "kind": "text",
-          "key": "",
-          "text": "GOLD 24K (999 PURE)",
-          "rect": [
-            181,
-            660,
-            717,
-            45
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 23,
-          "ink": "#6B4A24",
-          "spacing": 2.2,
-          "bold": 1
-        },
-        {
-          "kind": "text",
-          "key": "rate24",
-          "rect": [
-            181,
-            715,
-            717,
-            115
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 72,
-          "ink": "#1D0900",
-          "bold": 1
-        },
-        {
-          "kind": "shape",
-          "key": "",
-          "shape": "round",
-          "radius": 18,
-          "rect": [
-            150,
-            912,
-            780,
-            218
-          ],
-          "fill": "#B0FFFFFF",
-          "border": "#80B8892D"
-        },
-        {
-          "kind": "text",
-          "key": "",
-          "text": "GOLD 22K (916 HALLMARK)",
-          "rect": [
-            181,
-            935,
-            717,
-            45
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 23,
-          "ink": "#6B4A24",
-          "spacing": 2.2,
-          "bold": 1
-        },
-        {
-          "kind": "text",
-          "key": "rate22",
-          "rect": [
-            181,
-            990,
-            717,
-            115
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 72,
-          "ink": "#1D0900",
-          "bold": 1
-        },
-        {
-          "kind": "shape",
-          "key": "",
-          "shape": "round",
-          "radius": 18,
-          "rect": [
-            150,
-            1188,
-            780,
-            218
-          ],
-          "fill": "#B0FFFFFF",
-          "border": "#80B8892D"
-        },
-        {
-          "kind": "text",
-          "key": "",
-          "text": "SILVER (999 FINE)",
-          "rect": [
-            181,
-            1210,
-            717,
-            45
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 23,
-          "ink": "#6B4A24",
-          "spacing": 2.2,
-          "bold": 1
-        },
-        {
-          "kind": "text",
-          "key": "silver",
-          "rect": [
-            181,
-            1265,
-            717,
-            115
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 72,
-          "ink": "#1D0900",
-          "bold": 1
-        },
-        {
-          "kind": "text_block",
-          "key": "stores",
-          "rect": [
-            127,
-            1512,
-            827,
-            138
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 22,
-          "ink": "#2F1705",
-          "lineGap": 1.3
-        },
-        {
-          "kind": "text",
-          "key": "phone",
-          "rect": [
-            169,
-            1675,
-            742,
-            50
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 21,
-          "ink": "#5A3A18",
-          "spacing": 1.2
-        },
-        {
-          "kind": "text",
-          "key": "website",
-          "rect": [
-            169,
-            1735,
-            742,
-            42
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 18,
-          "ink": "#5A3A18",
-          "spacing": 1.4
-        }
-      ],
-      "artFile": "royal_ivory_rate_9x16.ajart",
-      "artSha256": "a495aca51a3661c205d48ac14c396c2473d4c1164db352c9b303b649b963e7a2",
-      "plainSha256": "58da19b7b9e60e35f6a4a94b6cacc4cc7e1f71f69764df77df6cf58fd2422a20",
-      "artEncrypted": true
-    },
-    {
-      "schema": 1,
-      "id": "remote_emerald_gold_rate_2x3",
-      "family": "remote_emerald_gold_rate",
-      "title": "Emerald Velvet Gold Rate",
-      "subtitle": "Deep emerald silk & brushed gold arch",
-      "category": "Gold Rate",
-      "ratio": "2:3",
-      "width": 1024,
-      "height": 1536,
-      "art": "remote:emerald_gold_rate_2x3.jpg",
-      "needsRates": true,
-      "fields": [
-        {
-          "kind": "image",
-          "key": "logo",
-          "rect": [
-            100,
-            92,
-            136,
-            136
-          ]
-        },
-        {
-          "kind": "text",
-          "key": "brand",
-          "rect": [
-            256,
-            102,
-            520,
-            56
-          ],
-          "align": 129,
-          "family": "Playfair Display",
-          "px": 44,
-          "ink": "#2F1705",
-          "bold": 1,
-          "spacing": 0.8
-        },
-        {
-          "kind": "text",
-          "key": "hallmark",
-          "rect": [
-            256,
-            164,
-            520,
-            34
-          ],
-          "align": 129,
-          "family": "Poppins",
-          "px": 20,
-          "ink": "#5A3A18",
-          "spacing": 2.4
-        },
-        {
-          "kind": "bis_block",
-          "key": "bis",
-          "rect": [
-            812,
-            92,
-            118,
-            128
-          ],
-          "family": "Playfair Display",
-          "px": 20,
-          "linePx2": 14,
-          "linePx3": 14,
-          "ink": "#2F1705"
-        },
-        {
-          "kind": "date_pill",
-          "key": "date",
-          "rect": [
-            312,
-            290,
-            400,
-            56
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 26,
-          "ink": "#FFF6D8",
-          "spacing": 1.4
-        },
-        {
-          "kind": "text",
-          "key": "headline",
-          "rect": [
-            120,
-            388,
-            784,
-            72
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 52,
-          "ink": "#2F1705",
-          "bold": 1,
-          "text": "TODAY'S BULLION RATES"
-        },
-        {
-          "kind": "shape",
-          "key": "",
-          "shape": "round",
-          "radius": 18,
-          "rect": [
-            142,
-            510,
-            740,
-            174
-          ],
-          "fill": "#B0FFFFFF",
-          "border": "#80B8892D"
-        },
-        {
-          "kind": "text",
-          "key": "",
-          "text": "GOLD 24K (999 PURE)",
-          "rect": [
-            172,
-            528,
-            680,
-            36
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 22,
-          "ink": "#6B4A24",
-          "spacing": 2.2,
-          "bold": 1
-        },
-        {
-          "kind": "text",
-          "key": "rate24",
-          "rect": [
-            172,
-            572,
-            680,
-            92
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 68,
-          "ink": "#1D0900",
-          "bold": 1
-        },
-        {
-          "kind": "shape",
-          "key": "",
-          "shape": "round",
-          "radius": 18,
-          "rect": [
-            142,
-            730,
-            740,
-            174
-          ],
-          "fill": "#B0FFFFFF",
-          "border": "#80B8892D"
-        },
-        {
-          "kind": "text",
-          "key": "",
-          "text": "GOLD 22K (916 HALLMARK)",
-          "rect": [
-            172,
-            748,
-            680,
-            36
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 22,
-          "ink": "#6B4A24",
-          "spacing": 2.2,
-          "bold": 1
-        },
-        {
-          "kind": "text",
-          "key": "rate22",
-          "rect": [
-            172,
-            792,
-            680,
-            92
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 68,
-          "ink": "#1D0900",
-          "bold": 1
-        },
-        {
-          "kind": "shape",
-          "key": "",
-          "shape": "round",
-          "radius": 18,
-          "rect": [
-            142,
-            950,
-            740,
-            174
-          ],
-          "fill": "#B0FFFFFF",
-          "border": "#80B8892D"
-        },
-        {
-          "kind": "text",
-          "key": "",
-          "text": "SILVER (999 FINE)",
-          "rect": [
-            172,
-            968,
-            680,
-            36
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 22,
-          "ink": "#6B4A24",
-          "spacing": 2.2,
-          "bold": 1
-        },
-        {
-          "kind": "text",
-          "key": "silver",
-          "rect": [
-            172,
-            1012,
-            680,
-            92
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 68,
-          "ink": "#1D0900",
-          "bold": 1
-        },
-        {
-          "kind": "text_block",
-          "key": "stores",
-          "rect": [
-            120,
-            1210,
-            784,
-            110
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 21,
-          "ink": "#2F1705",
-          "lineGap": 1.3
-        },
-        {
-          "kind": "text",
-          "key": "phone",
-          "rect": [
-            160,
-            1340,
-            704,
-            40
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 20,
-          "ink": "#5A3A18",
-          "spacing": 1.2
-        },
-        {
-          "kind": "text",
-          "key": "website",
-          "rect": [
-            160,
-            1388,
-            704,
-            34
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 17,
-          "ink": "#5A3A18",
-          "spacing": 1.4
-        }
-      ],
-      "artFile": "emerald_gold_rate_2x3.ajart",
-      "artSha256": "9d6642a96b327e28db13ec162ff888613bbc45f6a62f05548c34889af5fbf752",
-      "plainSha256": "1be6d2c31f53c3d192befc581b8094560a0f7c3d1f220fd46c55cdd01b65c1d8",
-      "artEncrypted": true
-    },
-    {
-      "schema": 1,
-      "id": "remote_emerald_gold_rate_9x16",
-      "family": "remote_emerald_gold_rate",
-      "title": "Emerald Velvet Gold Rate - Story",
-      "subtitle": "9:16 story cut",
-      "category": "Gold Rate",
-      "ratio": "9:16",
-      "width": 1080,
-      "height": 1920,
-      "art": "remote:emerald_gold_rate_9x16.jpg",
-      "needsRates": true,
-      "fields": [
-        {
-          "kind": "image",
-          "key": "logo",
-          "rect": [
-            105,
-            115,
-            143,
-            170
-          ]
-        },
-        {
-          "kind": "text",
-          "key": "brand",
-          "rect": [
-            270,
-            128,
-            548,
-            70
-          ],
-          "align": 129,
-          "family": "Playfair Display",
-          "px": 46,
-          "ink": "#2F1705",
-          "bold": 1,
-          "spacing": 0.8
-        },
-        {
-          "kind": "text",
-          "key": "hallmark",
-          "rect": [
-            270,
-            205,
-            548,
-            42
-          ],
-          "align": 129,
-          "family": "Poppins",
-          "px": 21,
-          "ink": "#5A3A18",
-          "spacing": 2.4
-        },
-        {
-          "kind": "bis_block",
-          "key": "bis",
-          "rect": [
-            856,
-            115,
-            124,
-            160
-          ],
-          "family": "Playfair Display",
-          "px": 20,
-          "linePx2": 14,
-          "linePx3": 14,
-          "ink": "#2F1705"
-        },
-        {
-          "kind": "date_pill",
-          "key": "date",
-          "rect": [
-            329,
-            362,
-            422,
-            70
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 26,
-          "ink": "#FFF6D8",
-          "spacing": 1.4
-        },
-        {
-          "kind": "text",
-          "key": "headline",
-          "rect": [
-            127,
-            485,
-            827,
-            90
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 55,
-          "ink": "#2F1705",
-          "bold": 1,
-          "text": "TODAY'S BULLION RATES"
-        },
-        {
-          "kind": "shape",
-          "key": "",
-          "shape": "round",
-          "radius": 18,
-          "rect": [
-            150,
-            638,
-            780,
-            218
-          ],
-          "fill": "#B0FFFFFF",
-          "border": "#80B8892D"
-        },
-        {
-          "kind": "text",
-          "key": "",
-          "text": "GOLD 24K (999 PURE)",
-          "rect": [
-            181,
-            660,
-            717,
-            45
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 23,
-          "ink": "#6B4A24",
-          "spacing": 2.2,
-          "bold": 1
-        },
-        {
-          "kind": "text",
-          "key": "rate24",
-          "rect": [
-            181,
-            715,
-            717,
-            115
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 72,
-          "ink": "#1D0900",
-          "bold": 1
-        },
-        {
-          "kind": "shape",
-          "key": "",
-          "shape": "round",
-          "radius": 18,
-          "rect": [
-            150,
-            912,
-            780,
-            218
-          ],
-          "fill": "#B0FFFFFF",
-          "border": "#80B8892D"
-        },
-        {
-          "kind": "text",
-          "key": "",
-          "text": "GOLD 22K (916 HALLMARK)",
-          "rect": [
-            181,
-            935,
-            717,
-            45
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 23,
-          "ink": "#6B4A24",
-          "spacing": 2.2,
-          "bold": 1
-        },
-        {
-          "kind": "text",
-          "key": "rate22",
-          "rect": [
-            181,
-            990,
-            717,
-            115
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 72,
-          "ink": "#1D0900",
-          "bold": 1
-        },
-        {
-          "kind": "shape",
-          "key": "",
-          "shape": "round",
-          "radius": 18,
-          "rect": [
-            150,
-            1188,
-            780,
-            218
-          ],
-          "fill": "#B0FFFFFF",
-          "border": "#80B8892D"
-        },
-        {
-          "kind": "text",
-          "key": "",
-          "text": "SILVER (999 FINE)",
-          "rect": [
-            181,
-            1210,
-            717,
-            45
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 23,
-          "ink": "#6B4A24",
-          "spacing": 2.2,
-          "bold": 1
-        },
-        {
-          "kind": "text",
-          "key": "silver",
-          "rect": [
-            181,
-            1265,
-            717,
-            115
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 72,
-          "ink": "#1D0900",
-          "bold": 1
-        },
-        {
-          "kind": "text_block",
-          "key": "stores",
-          "rect": [
-            127,
-            1512,
-            827,
-            138
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 22,
-          "ink": "#2F1705",
-          "lineGap": 1.3
-        },
-        {
-          "kind": "text",
-          "key": "phone",
-          "rect": [
-            169,
-            1675,
-            742,
-            50
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 21,
-          "ink": "#5A3A18",
-          "spacing": 1.2
-        },
-        {
-          "kind": "text",
-          "key": "website",
-          "rect": [
-            169,
-            1735,
-            742,
-            42
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 18,
-          "ink": "#5A3A18",
-          "spacing": 1.4
-        }
-      ],
-      "artFile": "emerald_gold_rate_9x16.ajart",
-      "artSha256": "263d2d5b10ab00efe1ab6a1844ad1299958e2ab4d1643efc76dc08657b007b76",
-      "plainSha256": "93c5ba4d34389127e1829a8acc7a691a229482db4cdaf3dfc4d3fb3c3e2f0343",
-      "artEncrypted": true
-    },
-    {
-      "schema": 1,
-      "id": "remote_moonlight_silver_rate_2x3",
-      "family": "remote_moonlight_silver_rate",
-      "title": "Moonlight Silver & Bullion",
-      "subtitle": "Pearl-silver satin & marble bullion card",
-      "category": "Gold Rate",
-      "ratio": "2:3",
-      "width": 1024,
-      "height": 1536,
-      "art": "remote:moonlight_silver_rate_2x3.jpg",
-      "needsRates": true,
-      "fields": [
-        {
-          "kind": "image",
-          "key": "logo",
-          "rect": [
-            100,
-            92,
-            136,
-            136
-          ]
-        },
-        {
-          "kind": "text",
-          "key": "brand",
-          "rect": [
-            256,
-            102,
-            520,
-            56
-          ],
-          "align": 129,
-          "family": "Playfair Display",
-          "px": 44,
-          "ink": "#2F1705",
-          "bold": 1,
-          "spacing": 0.8
-        },
-        {
-          "kind": "text",
-          "key": "hallmark",
-          "rect": [
-            256,
-            164,
-            520,
-            34
-          ],
-          "align": 129,
-          "family": "Poppins",
-          "px": 20,
-          "ink": "#5A3A18",
-          "spacing": 2.4
-        },
-        {
-          "kind": "bis_block",
-          "key": "bis",
-          "rect": [
-            812,
-            92,
-            118,
-            128
-          ],
-          "family": "Playfair Display",
-          "px": 20,
-          "linePx2": 14,
-          "linePx3": 14,
-          "ink": "#2F1705"
-        },
-        {
-          "kind": "date_pill",
-          "key": "date",
-          "rect": [
-            312,
-            290,
-            400,
-            56
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 26,
-          "ink": "#FFF6D8",
-          "spacing": 1.4
-        },
-        {
-          "kind": "text",
-          "key": "headline",
-          "rect": [
-            120,
-            388,
-            784,
-            72
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 52,
-          "ink": "#2F1705",
-          "bold": 1,
-          "text": "TODAY'S BULLION RATES"
-        },
-        {
-          "kind": "shape",
-          "key": "",
-          "shape": "round",
-          "radius": 18,
-          "rect": [
-            142,
-            510,
-            740,
-            174
-          ],
-          "fill": "#B0FFFFFF",
-          "border": "#80B8892D"
-        },
-        {
-          "kind": "text",
-          "key": "",
-          "text": "SILVER 999 (10g / kg)",
-          "rect": [
-            172,
-            528,
-            680,
-            36
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 22,
-          "ink": "#6B4A24",
-          "spacing": 2.2,
-          "bold": 1
-        },
-        {
-          "kind": "text",
-          "key": "silver",
-          "rect": [
-            172,
-            572,
-            680,
-            92
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 68,
-          "ink": "#1D0900",
-          "bold": 1
-        },
-        {
-          "kind": "shape",
-          "key": "",
-          "shape": "round",
-          "radius": 18,
-          "rect": [
-            142,
-            730,
-            740,
-            174
-          ],
-          "fill": "#B0FFFFFF",
-          "border": "#80B8892D"
-        },
-        {
-          "kind": "text",
-          "key": "",
-          "text": "GOLD 24K (999 PURE)",
-          "rect": [
-            172,
-            748,
-            680,
-            36
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 22,
-          "ink": "#6B4A24",
-          "spacing": 2.2,
-          "bold": 1
-        },
-        {
-          "kind": "text",
-          "key": "rate24",
-          "rect": [
-            172,
-            792,
-            680,
-            92
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 68,
-          "ink": "#1D0900",
-          "bold": 1
-        },
-        {
-          "kind": "shape",
-          "key": "",
-          "shape": "round",
-          "radius": 18,
-          "rect": [
-            142,
-            950,
-            740,
-            174
-          ],
-          "fill": "#B0FFFFFF",
-          "border": "#80B8892D"
-        },
-        {
-          "kind": "text",
-          "key": "",
-          "text": "GOLD 22K (916 HALLMARK)",
-          "rect": [
-            172,
-            968,
-            680,
-            36
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 22,
-          "ink": "#6B4A24",
-          "spacing": 2.2,
-          "bold": 1
-        },
-        {
-          "kind": "text",
-          "key": "rate22",
-          "rect": [
-            172,
-            1012,
-            680,
-            92
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 68,
-          "ink": "#1D0900",
-          "bold": 1
-        },
-        {
-          "kind": "text_block",
-          "key": "stores",
-          "rect": [
-            120,
-            1210,
-            784,
-            110
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 21,
-          "ink": "#2F1705",
-          "lineGap": 1.3
-        },
-        {
-          "kind": "text",
-          "key": "phone",
-          "rect": [
-            160,
-            1340,
-            704,
-            40
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 20,
-          "ink": "#5A3A18",
-          "spacing": 1.2
-        },
-        {
-          "kind": "text",
-          "key": "website",
-          "rect": [
-            160,
-            1388,
-            704,
-            34
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 17,
-          "ink": "#5A3A18",
-          "spacing": 1.4
-        }
-      ],
-      "artFile": "moonlight_silver_rate_2x3.ajart",
-      "artSha256": "a89e2573e5c1299588dd6a0c5a0bfa0d5b96a3f5a7d1a06b9dd96706900fc6c0",
-      "plainSha256": "02867e9d6a20c52d16b8256aab00629ac3bfe4d95a7d4172ffe4786cf95a5021",
-      "artEncrypted": true
-    },
-    {
-      "schema": 1,
-      "id": "remote_moonlight_silver_rate_9x16",
-      "family": "remote_moonlight_silver_rate",
-      "title": "Moonlight Silver & Bullion - Story",
-      "subtitle": "9:16 story cut",
-      "category": "Gold Rate",
-      "ratio": "9:16",
-      "width": 1080,
-      "height": 1920,
-      "art": "remote:moonlight_silver_rate_9x16.jpg",
-      "needsRates": true,
-      "fields": [
-        {
-          "kind": "image",
-          "key": "logo",
-          "rect": [
-            105,
-            115,
-            143,
-            170
-          ]
-        },
-        {
-          "kind": "text",
-          "key": "brand",
-          "rect": [
-            270,
-            128,
-            548,
-            70
-          ],
-          "align": 129,
-          "family": "Playfair Display",
-          "px": 46,
-          "ink": "#2F1705",
-          "bold": 1,
-          "spacing": 0.8
-        },
-        {
-          "kind": "text",
-          "key": "hallmark",
-          "rect": [
-            270,
-            205,
-            548,
-            42
-          ],
-          "align": 129,
-          "family": "Poppins",
-          "px": 21,
-          "ink": "#5A3A18",
-          "spacing": 2.4
-        },
-        {
-          "kind": "bis_block",
-          "key": "bis",
-          "rect": [
-            856,
-            115,
-            124,
-            160
-          ],
-          "family": "Playfair Display",
-          "px": 20,
-          "linePx2": 14,
-          "linePx3": 14,
-          "ink": "#2F1705"
-        },
-        {
-          "kind": "date_pill",
-          "key": "date",
-          "rect": [
-            329,
-            362,
-            422,
-            70
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 26,
-          "ink": "#FFF6D8",
-          "spacing": 1.4
-        },
-        {
-          "kind": "text",
-          "key": "headline",
-          "rect": [
-            127,
-            485,
-            827,
-            90
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 55,
-          "ink": "#2F1705",
-          "bold": 1,
-          "text": "TODAY'S BULLION RATES"
-        },
-        {
-          "kind": "shape",
-          "key": "",
-          "shape": "round",
-          "radius": 18,
-          "rect": [
-            150,
-            638,
-            780,
-            218
-          ],
-          "fill": "#B0FFFFFF",
-          "border": "#80B8892D"
-        },
-        {
-          "kind": "text",
-          "key": "",
-          "text": "SILVER 999 (10g / kg)",
-          "rect": [
-            181,
-            660,
-            717,
-            45
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 23,
-          "ink": "#6B4A24",
-          "spacing": 2.2,
-          "bold": 1
-        },
-        {
-          "kind": "text",
-          "key": "silver",
-          "rect": [
-            181,
-            715,
-            717,
-            115
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 72,
-          "ink": "#1D0900",
-          "bold": 1
-        },
-        {
-          "kind": "shape",
-          "key": "",
-          "shape": "round",
-          "radius": 18,
-          "rect": [
-            150,
-            912,
-            780,
-            218
-          ],
-          "fill": "#B0FFFFFF",
-          "border": "#80B8892D"
-        },
-        {
-          "kind": "text",
-          "key": "",
-          "text": "GOLD 24K (999 PURE)",
-          "rect": [
-            181,
-            935,
-            717,
-            45
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 23,
-          "ink": "#6B4A24",
-          "spacing": 2.2,
-          "bold": 1
-        },
-        {
-          "kind": "text",
-          "key": "rate24",
-          "rect": [
-            181,
-            990,
-            717,
-            115
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 72,
-          "ink": "#1D0900",
-          "bold": 1
-        },
-        {
-          "kind": "shape",
-          "key": "",
-          "shape": "round",
-          "radius": 18,
-          "rect": [
-            150,
-            1188,
-            780,
-            218
-          ],
-          "fill": "#B0FFFFFF",
-          "border": "#80B8892D"
-        },
-        {
-          "kind": "text",
-          "key": "",
-          "text": "GOLD 22K (916 HALLMARK)",
-          "rect": [
-            181,
-            1210,
-            717,
-            45
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 23,
-          "ink": "#6B4A24",
-          "spacing": 2.2,
-          "bold": 1
-        },
-        {
-          "kind": "text",
-          "key": "rate22",
-          "rect": [
-            181,
-            1265,
-            717,
-            115
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 72,
-          "ink": "#1D0900",
-          "bold": 1
-        },
-        {
-          "kind": "text_block",
-          "key": "stores",
-          "rect": [
-            127,
-            1512,
-            827,
-            138
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 22,
-          "ink": "#2F1705",
-          "lineGap": 1.3
-        },
-        {
-          "kind": "text",
-          "key": "phone",
-          "rect": [
-            169,
-            1675,
-            742,
-            50
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 21,
-          "ink": "#5A3A18",
-          "spacing": 1.2
-        },
-        {
-          "kind": "text",
-          "key": "website",
-          "rect": [
-            169,
-            1735,
-            742,
-            42
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 18,
-          "ink": "#5A3A18",
-          "spacing": 1.4
-        }
-      ],
-      "artFile": "moonlight_silver_rate_9x16.ajart",
-      "artSha256": "1d1a8cb0d9b465a80a8de1fcef00a3496f82670ba375b678fbe460e44a9cbeef",
-      "plainSha256": "503033fc4d66168ae801a4c841e8586a8bb698f49e5f917723a3e820361bd85a",
-      "artEncrypted": true
-    },
-    {
-      "schema": 1,
-      "id": "remote_bridal_maroon_velvet_1x1",
-      "family": "remote_bridal_maroon_velvet",
-      "title": "Bridal Velvet Showcase",
-      "subtitle": "Deep maroon velvet for wedding collections",
-      "category": "Festive / Wedding",
-      "ratio": "1:1",
-      "width": 1080,
-      "height": 1080,
-      "art": "remote:bridal_maroon_velvet_1x1.jpg",
-      "needsRates": false,
-      "fields": [
-        {
-          "kind": "text",
-          "key": "eyebrow",
-          "rect": [
-            90,
-            72,
-            540,
-            36
-          ],
-          "align": 129,
-          "family": "Poppins",
-          "px": 20,
-          "ink": "#E4C585",
-          "spacing": 2.0
-        },
-        {
-          "kind": "image",
-          "key": "bis",
-          "rect": [
-            860,
-            66,
-            120,
-            128
-          ]
-        },
-        {
-          "kind": "lockup",
-          "key": "brand",
-          "rect": [
-            220,
-            140,
-            640,
-            210
-          ],
-          "family": "Playfair Display",
-          "px": 46,
-          "ink": "#FCF6E9",
-          "spacing": 1.8,
-          "linePx2": 18,
-          "linePx3": 16
-        },
-        {
-          "kind": "text_block",
-          "key": "headline",
-          "rect": [
-            110,
-            380,
-            860,
-            140
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 62,
-          "ink": "#FCF6E9",
-          "bold": 1,
-          "text": "ROYAL BRIDAL COLLECTION",
-          "lineGap": 1.12
-        },
-        {
-          "kind": "text",
-          "key": "subline",
-          "rect": [
-            130,
-            526,
-            820,
-            48
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 28,
-          "ink": "#E4C585",
-          "italic": true,
-          "text": "Heirloom Gold Crafted for Your Special Day"
-        },
-        {
-          "kind": "offer_cluster",
-          "key": "offerValue",
-          "rect": [
-            260,
-            595,
-            560,
-            175
-          ],
-          "family": "Playfair Display",
-          "px": 92,
-          "ink": "#E4C585",
-          "linePx2": 24,
-          "linePx3": 42,
-          "linePx4": 24,
-          "text": "15",
-          "text2": "SAVE UP TO",
-          "text3": "%",
-          "text4": "ON MAKING"
-        },
-        {
-          "kind": "button",
-          "key": "cta",
-          "rect": [
-            360,
-            795,
-            360,
-            62
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 22,
-          "ink": "#1D1306",
-          "fill": "#D4AF37",
-          "border": "#E4C585",
-          "bold": 1,
-          "text": "VISIT SHOWROOM"
-        },
-        {
-          "kind": "text_block",
-          "key": "stores",
-          "rect": [
-            140,
-            892,
-            800,
-            84
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 20,
-          "ink": "#FCF6E9",
-          "lineGap": 1.25
-        },
-        {
-          "kind": "text",
-          "key": "phone",
-          "rect": [
-            180,
-            982,
-            720,
-            34
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 18,
-          "ink": "#E4C585",
-          "spacing": 1.1
-        }
-      ],
-      "artFile": "bridal_maroon_velvet_1x1.ajart",
-      "artSha256": "5703800707bf84f94ac5f542126348e7a72a4febcb83aa5f9c3064b042c20d11",
-      "plainSha256": "7a6f1dc2471b811170ce6a9b2c7c575fc990454985e0f4dafa154bb0843f8326",
-      "artEncrypted": true
-    },
-    {
-      "schema": 1,
-      "id": "remote_bridal_maroon_velvet_9x16",
-      "family": "remote_bridal_maroon_velvet",
-      "title": "Bridal Velvet Showcase - Story",
-      "subtitle": "9:16 story cut",
-      "category": "Festive / Wedding",
-      "ratio": "9:16",
-      "width": 1080,
-      "height": 1920,
-      "art": "remote:bridal_maroon_velvet_9x16.jpg",
-      "needsRates": false,
-      "fields": [
-        {
-          "kind": "text",
-          "key": "eyebrow",
-          "rect": [
-            90,
-            128,
-            540,
-            64
-          ],
-          "align": 129,
-          "family": "Poppins",
-          "px": 20,
-          "ink": "#E4C585",
-          "spacing": 2.0
-        },
-        {
-          "kind": "image",
-          "key": "bis",
-          "rect": [
-            860,
-            117,
-            120,
-            228
-          ]
-        },
-        {
-          "kind": "lockup",
-          "key": "brand",
-          "rect": [
-            220,
-            249,
-            640,
-            373
-          ],
-          "family": "Playfair Display",
-          "px": 46,
-          "ink": "#FCF6E9",
-          "spacing": 1.8,
-          "linePx2": 18,
-          "linePx3": 16
-        },
-        {
-          "kind": "text_block",
-          "key": "headline",
-          "rect": [
-            110,
-            676,
-            860,
-            249
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 62,
-          "ink": "#FCF6E9",
-          "bold": 1,
-          "text": "ROYAL BRIDAL COLLECTION",
-          "lineGap": 1.12
-        },
-        {
-          "kind": "text",
-          "key": "subline",
-          "rect": [
-            130,
-            935,
-            820,
-            85
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 28,
-          "ink": "#E4C585",
-          "italic": true,
-          "text": "Heirloom Gold Crafted for Your Special Day"
-        },
-        {
-          "kind": "offer_cluster",
-          "key": "offerValue",
-          "rect": [
-            260,
-            1058,
-            560,
-            311
-          ],
-          "family": "Playfair Display",
-          "px": 92,
-          "ink": "#E4C585",
-          "linePx2": 24,
-          "linePx3": 42,
-          "linePx4": 24,
-          "text": "15",
-          "text2": "SAVE UP TO",
-          "text3": "%",
-          "text4": "ON MAKING"
-        },
-        {
-          "kind": "button",
-          "key": "cta",
-          "rect": [
-            360,
-            1413,
-            360,
-            110
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 22,
-          "ink": "#1D1306",
-          "fill": "#D4AF37",
-          "border": "#E4C585",
-          "bold": 1,
-          "text": "VISIT SHOWROOM"
-        },
-        {
-          "kind": "text_block",
-          "key": "stores",
-          "rect": [
-            140,
-            1586,
-            800,
-            149
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 20,
-          "ink": "#FCF6E9",
-          "lineGap": 1.25
-        },
-        {
-          "kind": "text",
-          "key": "phone",
-          "rect": [
-            180,
-            1746,
-            720,
-            60
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 18,
-          "ink": "#E4C585",
-          "spacing": 1.1
-        }
-      ],
-      "artFile": "bridal_maroon_velvet_9x16.ajart",
-      "artSha256": "4f35393fa490e182ccfdc04f35348a2b412f5b4932cf0a7c437436d019298f6d",
-      "plainSha256": "f060deb611fbe3f11b6cdd01f2845f19ac459c0943d68e61d92077bbe0dc0836",
-      "artEncrypted": true
-    },
-    {
-      "schema": 1,
-      "id": "remote_akshaya_diya_gold_2x3",
-      "family": "remote_akshaya_diya_gold",
-      "title": "Auspicious Diya Festive",
-      "subtitle": "Warm saffron glow & traditional brass diyas",
-      "category": "Festive / Wedding",
-      "ratio": "2:3",
-      "width": 1024,
-      "height": 1536,
-      "art": "remote:akshaya_diya_gold_2x3.jpg",
-      "needsRates": false,
-      "fields": [
-        {
-          "kind": "text",
-          "key": "eyebrow",
-          "rect": [
-            85,
-            102,
-            512,
-            51
-          ],
-          "align": 129,
-          "family": "Poppins",
-          "px": 19,
-          "ink": "#7C4D12",
-          "spacing": 2.0
-        },
-        {
-          "kind": "image",
-          "key": "bis",
-          "rect": [
-            815,
-            94,
-            114,
-            182
-          ]
-        },
-        {
-          "kind": "lockup",
-          "key": "brand",
-          "rect": [
-            209,
-            199,
-            607,
-            299
-          ],
-          "family": "Playfair Display",
-          "px": 44,
-          "ink": "#2F1705",
-          "spacing": 1.8,
-          "linePx2": 17,
-          "linePx3": 15
-        },
-        {
-          "kind": "text_block",
-          "key": "headline",
-          "rect": [
-            104,
-            540,
-            815,
-            199
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 59,
-          "ink": "#2F1705",
-          "bold": 1,
-          "text": "AUSPICIOUS GOLD CELEBRATION",
-          "lineGap": 1.12
-        },
-        {
-          "kind": "text",
-          "key": "subline",
-          "rect": [
-            123,
-            748,
-            777,
-            68
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 27,
-          "ink": "#7C4D12",
-          "italic": true,
-          "text": "Purity Guaranteed · 916 BIS Hallmarked Jewellery"
-        },
-        {
-          "kind": "offer_cluster",
-          "key": "offerValue",
-          "rect": [
-            247,
-            846,
-            531,
-            249
-          ],
-          "family": "Playfair Display",
-          "px": 87,
-          "ink": "#7C4D12",
-          "linePx2": 23,
-          "linePx3": 40,
-          "linePx4": 23,
-          "text": "0",
-          "text2": "BOOK AT",
-          "text3": "%",
-          "text4": "ADVANCE"
-        },
-        {
-          "kind": "button",
-          "key": "cta",
-          "rect": [
-            341,
-            1131,
-            341,
-            88
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 21,
-          "ink": "#FFF8EA",
-          "fill": "#3B230B",
-          "border": "#7C4D12",
-          "bold": 1,
-          "text": "VISIT SHOWROOM"
-        },
-        {
-          "kind": "text_block",
-          "key": "stores",
-          "rect": [
-            133,
-            1269,
-            759,
-            119
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 19,
-          "ink": "#2F1705",
-          "lineGap": 1.25
-        },
-        {
-          "kind": "text",
-          "key": "phone",
-          "rect": [
-            171,
-            1397,
-            683,
-            48
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 17,
-          "ink": "#7C4D12",
-          "spacing": 1.1
-        }
-      ],
-      "artFile": "akshaya_diya_gold_2x3.ajart",
-      "artSha256": "be6c5f74a8d100c9e14ce72e513e512341eace9407003bfc8da0a1ef0c86af6a",
-      "plainSha256": "4e13fb42d0fd341f48d4c11e42e7c0bd3d0239eddbaccc017d1c29c6b668207c",
-      "artEncrypted": true
-    },
-    {
-      "schema": 1,
-      "id": "remote_akshaya_diya_gold_9x16",
-      "family": "remote_akshaya_diya_gold",
-      "title": "Auspicious Diya Festive - Story",
-      "subtitle": "9:16 story cut",
-      "category": "Festive / Wedding",
-      "ratio": "9:16",
-      "width": 1080,
-      "height": 1920,
-      "art": "remote:akshaya_diya_gold_9x16.jpg",
-      "needsRates": false,
-      "fields": [
-        {
-          "kind": "text",
-          "key": "eyebrow",
-          "rect": [
-            90,
-            128,
-            540,
-            64
-          ],
-          "align": 129,
-          "family": "Poppins",
-          "px": 20,
-          "ink": "#7C4D12",
-          "spacing": 2.0
-        },
-        {
-          "kind": "image",
-          "key": "bis",
-          "rect": [
-            860,
-            117,
-            120,
-            228
-          ]
-        },
-        {
-          "kind": "lockup",
-          "key": "brand",
-          "rect": [
-            220,
-            249,
-            640,
-            373
-          ],
-          "family": "Playfair Display",
-          "px": 46,
-          "ink": "#2F1705",
-          "spacing": 1.8,
-          "linePx2": 18,
-          "linePx3": 16
-        },
-        {
-          "kind": "text_block",
-          "key": "headline",
-          "rect": [
-            110,
-            676,
-            860,
-            249
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 62,
-          "ink": "#2F1705",
-          "bold": 1,
-          "text": "AUSPICIOUS GOLD CELEBRATION",
-          "lineGap": 1.12
-        },
-        {
-          "kind": "text",
-          "key": "subline",
-          "rect": [
-            130,
-            935,
-            820,
-            85
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 28,
-          "ink": "#7C4D12",
-          "italic": true,
-          "text": "Purity Guaranteed · 916 BIS Hallmarked Jewellery"
-        },
-        {
-          "kind": "offer_cluster",
-          "key": "offerValue",
-          "rect": [
-            260,
-            1058,
-            560,
-            311
-          ],
-          "family": "Playfair Display",
-          "px": 92,
-          "ink": "#7C4D12",
-          "linePx2": 24,
-          "linePx3": 42,
-          "linePx4": 24,
-          "text": "0",
-          "text2": "BOOK AT",
-          "text3": "%",
-          "text4": "ADVANCE"
-        },
-        {
-          "kind": "button",
-          "key": "cta",
-          "rect": [
-            360,
-            1413,
-            360,
-            110
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 22,
-          "ink": "#FFF8EA",
-          "fill": "#3B230B",
-          "border": "#7C4D12",
-          "bold": 1,
-          "text": "VISIT SHOWROOM"
-        },
-        {
-          "kind": "text_block",
-          "key": "stores",
-          "rect": [
-            140,
-            1586,
-            800,
-            149
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 20,
-          "ink": "#2F1705",
-          "lineGap": 1.25
-        },
-        {
-          "kind": "text",
-          "key": "phone",
-          "rect": [
-            180,
-            1746,
-            720,
-            60
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 18,
-          "ink": "#7C4D12",
-          "spacing": 1.1
-        }
-      ],
-      "artFile": "akshaya_diya_gold_9x16.ajart",
-      "artSha256": "bddec7e3e07d23cd6a571820ba3bc53cd57f65c62c63dba6272bc695647378b6",
-      "plainSha256": "f691a23ec21687817eb8f9f4e1c16a65e9c0601f16328c223bd04b4537ff8652",
-      "artEncrypted": true
-    },
-    {
-      "schema": 1,
-      "id": "remote_peacock_festive_1x1",
-      "family": "remote_peacock_festive",
-      "title": "Royal Peacock Festive Offer",
-      "subtitle": "Deep teal silk & antique gold motif",
-      "category": "Festive / Wedding",
-      "ratio": "1:1",
-      "width": 1080,
-      "height": 1080,
-      "art": "remote:peacock_festive_1x1.jpg",
-      "needsRates": false,
-      "fields": [
-        {
-          "kind": "text",
-          "key": "eyebrow",
-          "rect": [
-            90,
-            72,
-            540,
-            36
-          ],
-          "align": 129,
-          "family": "Poppins",
-          "px": 20,
-          "ink": "#E4C585",
-          "spacing": 2.0
-        },
-        {
-          "kind": "image",
-          "key": "bis",
-          "rect": [
-            860,
-            66,
-            120,
-            128
-          ]
-        },
-        {
-          "kind": "lockup",
-          "key": "brand",
-          "rect": [
-            220,
-            140,
-            640,
-            210
-          ],
-          "family": "Playfair Display",
-          "px": 46,
-          "ink": "#FCF6E9",
-          "spacing": 1.8,
-          "linePx2": 18,
-          "linePx3": 16
-        },
-        {
-          "kind": "text_block",
-          "key": "headline",
-          "rect": [
-            110,
-            380,
-            860,
-            140
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 62,
-          "ink": "#FCF6E9",
-          "bold": 1,
-          "text": "FESTIVE GOLD FESTIVAL",
-          "lineGap": 1.12
-        },
-        {
-          "kind": "text",
-          "key": "subline",
-          "rect": [
-            130,
-            526,
-            820,
-            48
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 28,
-          "ink": "#E4C585",
-          "italic": true,
-          "text": "New Arrivals in Antique, Kundan & Temple Gold"
-        },
-        {
-          "kind": "offer_cluster",
-          "key": "offerValue",
-          "rect": [
-            260,
-            595,
-            560,
-            175
-          ],
-          "family": "Playfair Display",
-          "px": 92,
-          "ink": "#E4C585",
-          "linePx2": 24,
-          "linePx3": 42,
-          "linePx4": 24,
-          "text": "25",
-          "text2": "UP TO",
-          "text3": "%",
-          "text4": "OFF MAKING"
-        },
-        {
-          "kind": "button",
-          "key": "cta",
-          "rect": [
-            360,
-            795,
-            360,
-            62
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 22,
-          "ink": "#1D1306",
-          "fill": "#D4AF37",
-          "border": "#E4C585",
-          "bold": 1,
-          "text": "VISIT SHOWROOM"
-        },
-        {
-          "kind": "text_block",
-          "key": "stores",
-          "rect": [
-            140,
-            892,
-            800,
-            84
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 20,
-          "ink": "#FCF6E9",
-          "lineGap": 1.25
-        },
-        {
-          "kind": "text",
-          "key": "phone",
-          "rect": [
-            180,
-            982,
-            720,
-            34
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 18,
-          "ink": "#E4C585",
-          "spacing": 1.1
-        }
-      ],
-      "artFile": "peacock_festive_1x1.ajart",
-      "artSha256": "5b4f4fa411643bf0f563916618b864dc7d8eea39c7fe9d7b1205ec1d8993a7fb",
-      "plainSha256": "be61da787ad31950bc26d9557fd830258a9c7d5c7a80fced6d1cc4db5e2320d6",
-      "artEncrypted": true
-    },
-    {
-      "schema": 1,
-      "id": "remote_peacock_festive_9x16",
-      "family": "remote_peacock_festive",
-      "title": "Royal Peacock Festive Offer - Story",
-      "subtitle": "9:16 story cut",
-      "category": "Festive / Wedding",
-      "ratio": "9:16",
-      "width": 1080,
-      "height": 1920,
-      "art": "remote:peacock_festive_9x16.jpg",
-      "needsRates": false,
-      "fields": [
-        {
-          "kind": "text",
-          "key": "eyebrow",
-          "rect": [
-            90,
-            128,
-            540,
-            64
-          ],
-          "align": 129,
-          "family": "Poppins",
-          "px": 20,
-          "ink": "#E4C585",
-          "spacing": 2.0
-        },
-        {
-          "kind": "image",
-          "key": "bis",
-          "rect": [
-            860,
-            117,
-            120,
-            228
-          ]
-        },
-        {
-          "kind": "lockup",
-          "key": "brand",
-          "rect": [
-            220,
-            249,
-            640,
-            373
-          ],
-          "family": "Playfair Display",
-          "px": 46,
-          "ink": "#FCF6E9",
-          "spacing": 1.8,
-          "linePx2": 18,
-          "linePx3": 16
-        },
-        {
-          "kind": "text_block",
-          "key": "headline",
-          "rect": [
-            110,
-            676,
-            860,
-            249
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 62,
-          "ink": "#FCF6E9",
-          "bold": 1,
-          "text": "FESTIVE GOLD FESTIVAL",
-          "lineGap": 1.12
-        },
-        {
-          "kind": "text",
-          "key": "subline",
-          "rect": [
-            130,
-            935,
-            820,
-            85
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 28,
-          "ink": "#E4C585",
-          "italic": true,
-          "text": "New Arrivals in Antique, Kundan & Temple Gold"
-        },
-        {
-          "kind": "offer_cluster",
-          "key": "offerValue",
-          "rect": [
-            260,
-            1058,
-            560,
-            311
-          ],
-          "family": "Playfair Display",
-          "px": 92,
-          "ink": "#E4C585",
-          "linePx2": 24,
-          "linePx3": 42,
-          "linePx4": 24,
-          "text": "25",
-          "text2": "UP TO",
-          "text3": "%",
-          "text4": "OFF MAKING"
-        },
-        {
-          "kind": "button",
-          "key": "cta",
-          "rect": [
-            360,
-            1413,
-            360,
-            110
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 22,
-          "ink": "#1D1306",
-          "fill": "#D4AF37",
-          "border": "#E4C585",
-          "bold": 1,
-          "text": "VISIT SHOWROOM"
-        },
-        {
-          "kind": "text_block",
-          "key": "stores",
-          "rect": [
-            140,
-            1586,
-            800,
-            149
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 20,
-          "ink": "#FCF6E9",
-          "lineGap": 1.25
-        },
-        {
-          "kind": "text",
-          "key": "phone",
-          "rect": [
-            180,
-            1746,
-            720,
-            60
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 18,
-          "ink": "#E4C585",
-          "spacing": 1.1
-        }
-      ],
-      "artFile": "peacock_festive_9x16.ajart",
-      "artSha256": "5aae2f31e25996a119c0904e258906e99b3b2c3095d390349e6ee5b0c7b8b422",
-      "plainSha256": "9bbbbbf07aa983ea81b8e07b2bba97e7f9c9ecf2d5dfc648d20b4121858d7367",
-      "artEncrypted": true
-    },
-    {
-      "schema": 1,
-      "id": "remote_champagne_diamond_stage_1x1",
-      "family": "remote_champagne_diamond_stage",
-      "title": "Champagne Diamond & Scheme",
-      "subtitle": "Minimalist champagne marble pedestal stage",
-      "category": "Scheme / Offer",
-      "ratio": "1:1",
-      "width": 1080,
-      "height": 1080,
-      "art": "remote:champagne_diamond_stage_1x1.jpg",
-      "needsRates": false,
-      "fields": [
-        {
-          "kind": "text",
-          "key": "eyebrow",
-          "rect": [
-            90,
-            72,
-            540,
-            36
-          ],
-          "align": 129,
-          "family": "Poppins",
-          "px": 20,
-          "ink": "#7C4D12",
-          "spacing": 2.0
-        },
-        {
-          "kind": "image",
-          "key": "bis",
-          "rect": [
-            860,
-            66,
-            120,
-            128
-          ]
-        },
-        {
-          "kind": "lockup",
-          "key": "brand",
-          "rect": [
-            220,
-            140,
-            640,
-            210
-          ],
-          "family": "Playfair Display",
-          "px": 46,
-          "ink": "#2F1705",
-          "spacing": 1.8,
-          "linePx2": 18,
-          "linePx3": 16
-        },
-        {
-          "kind": "text_block",
-          "key": "headline",
-          "rect": [
-            110,
-            380,
-            860,
-            140
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 62,
-          "ink": "#2F1705",
-          "bold": 1,
-          "text": "SMART GOLD SAVING PLAN",
-          "lineGap": 1.12
-        },
-        {
-          "kind": "text",
-          "key": "subline",
-          "rect": [
-            130,
-            526,
-            820,
-            48
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 28,
-          "ink": "#7C4D12",
-          "italic": true,
-          "text": "11 Monthly Installments · Zero Making Charge Benefit"
-        },
-        {
-          "kind": "offer_cluster",
-          "key": "offerValue",
-          "rect": [
-            260,
-            595,
-            560,
-            175
-          ],
-          "family": "Playfair Display",
-          "px": 92,
-          "ink": "#7C4D12",
-          "linePx2": 24,
-          "linePx3": 42,
-          "linePx4": 24,
-          "text": "100",
-          "text2": "UP TO",
-          "text3": "%",
-          "text4": "BONUS"
-        },
-        {
-          "kind": "button",
-          "key": "cta",
-          "rect": [
-            360,
-            795,
-            360,
-            62
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 22,
-          "ink": "#FFF8EA",
-          "fill": "#3B230B",
-          "border": "#7C4D12",
-          "bold": 1,
-          "text": "VISIT SHOWROOM"
-        },
-        {
-          "kind": "text_block",
-          "key": "stores",
-          "rect": [
-            140,
-            892,
-            800,
-            84
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 20,
-          "ink": "#2F1705",
-          "lineGap": 1.25
-        },
-        {
-          "kind": "text",
-          "key": "phone",
-          "rect": [
-            180,
-            982,
-            720,
-            34
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 18,
-          "ink": "#7C4D12",
-          "spacing": 1.1
-        }
-      ],
-      "artFile": "champagne_diamond_stage_1x1.ajart",
-      "artSha256": "29f15bd029f2131d8acc587563e63d2d8f6613655952b13aa9211a6bd301f1ad",
-      "plainSha256": "c661d3b1389357ea0f49bc59878c99d0b4de810f46d2ed5179413e7d6155dc05",
-      "artEncrypted": true
-    },
-    {
-      "schema": 1,
-      "id": "remote_champagne_diamond_stage_9x16",
-      "family": "remote_champagne_diamond_stage",
-      "title": "Champagne Diamond & Scheme - Story",
-      "subtitle": "9:16 story cut",
-      "category": "Scheme / Offer",
-      "ratio": "9:16",
-      "width": 1080,
-      "height": 1920,
-      "art": "remote:champagne_diamond_stage_9x16.jpg",
-      "needsRates": false,
-      "fields": [
-        {
-          "kind": "text",
-          "key": "eyebrow",
-          "rect": [
-            90,
-            128,
-            540,
-            64
-          ],
-          "align": 129,
-          "family": "Poppins",
-          "px": 20,
-          "ink": "#7C4D12",
-          "spacing": 2.0
-        },
-        {
-          "kind": "image",
-          "key": "bis",
-          "rect": [
-            860,
-            117,
-            120,
-            228
-          ]
-        },
-        {
-          "kind": "lockup",
-          "key": "brand",
-          "rect": [
-            220,
-            249,
-            640,
-            373
-          ],
-          "family": "Playfair Display",
-          "px": 46,
-          "ink": "#2F1705",
-          "spacing": 1.8,
-          "linePx2": 18,
-          "linePx3": 16
-        },
-        {
-          "kind": "text_block",
-          "key": "headline",
-          "rect": [
-            110,
-            676,
-            860,
-            249
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 62,
-          "ink": "#2F1705",
-          "bold": 1,
-          "text": "SMART GOLD SAVING PLAN",
-          "lineGap": 1.12
-        },
-        {
-          "kind": "text",
-          "key": "subline",
-          "rect": [
-            130,
-            935,
-            820,
-            85
-          ],
-          "align": 132,
-          "family": "Playfair Display",
-          "px": 28,
-          "ink": "#7C4D12",
-          "italic": true,
-          "text": "11 Monthly Installments · Zero Making Charge Benefit"
-        },
-        {
-          "kind": "offer_cluster",
-          "key": "offerValue",
-          "rect": [
-            260,
-            1058,
-            560,
-            311
-          ],
-          "family": "Playfair Display",
-          "px": 92,
-          "ink": "#7C4D12",
-          "linePx2": 24,
-          "linePx3": 42,
-          "linePx4": 24,
-          "text": "100",
-          "text2": "UP TO",
-          "text3": "%",
-          "text4": "BONUS"
-        },
-        {
-          "kind": "button",
-          "key": "cta",
-          "rect": [
-            360,
-            1413,
-            360,
-            110
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 22,
-          "ink": "#FFF8EA",
-          "fill": "#3B230B",
-          "border": "#7C4D12",
-          "bold": 1,
-          "text": "VISIT SHOWROOM"
-        },
-        {
-          "kind": "text_block",
-          "key": "stores",
-          "rect": [
-            140,
-            1586,
-            800,
-            149
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 20,
-          "ink": "#2F1705",
-          "lineGap": 1.25
-        },
-        {
-          "kind": "text",
-          "key": "phone",
-          "rect": [
-            180,
-            1746,
-            720,
-            60
-          ],
-          "align": 132,
-          "family": "Poppins",
-          "px": 18,
-          "ink": "#7C4D12",
-          "spacing": 1.1
-        }
-      ],
-      "artFile": "champagne_diamond_stage_9x16.ajart",
-      "artSha256": "d82b19ba72ab634a535564810b4f468c0cd85afc5db92daa458153297ff08005",
-      "plainSha256": "993f72e2b4670f852e208cfd59c2215ebddcf9356b45e35ea56ec54e7e63edf2",
-      "artEncrypted": true
-    },
     {
       "schema": 1,
       "id": "remote_diwali_royal_v2_2x3",
@@ -3095,7 +73,7 @@
         }
       ],
       "artFile": "diwali_royal_v2.ajart",
-      "artSha256": "97563b7c5fa88874aeb94321a0bd31f34766e7f6882da15ca91e1a1d2c9b7ce1",
+      "artSha256": "d5b0b3660080247d6ea283e287061056dd82453a42c98ff95fc3ca346271e277",
       "plainSha256": "eabdd869fdf94d9fb92695e65c7a2a1ad519abeff75b6d64b36e55def9d10a54",
       "artEncrypted": true
     },
@@ -3168,7 +146,7 @@
         }
       ],
       "artFile": "diwali_sunlit_v1.ajart",
-      "artSha256": "59222ef3b43a995a40d7703ec839388d20f9ce1c4732fec0feb40a08a0d656e9",
+      "artSha256": "180a62ac6af7be9c49df8721a99f3867a00eb12f8ff2307d95b7c62b4fe856e8",
       "plainSha256": "a703201301df511674a1cd686482023308346eccfa938a414ffa475b9abff11b",
       "artEncrypted": true
     },
@@ -3241,7 +219,7 @@
         }
       ],
       "artFile": "dhanteras_minimal_v2.ajart",
-      "artSha256": "67dc39e78e0f969a111438a5abd7d24036421c00a4a0b8219a5faa8882755b6d",
+      "artSha256": "22c66a2da47cbfb3fc6c6d5674ceee23646b553c6d27d4e646d579956a14a21f",
       "plainSha256": "8591aeee4df1988079b1caeb0a8b2dde790e8c4873c7e7f5f86111d24cb6afe6",
       "artEncrypted": true
     },
@@ -3314,7 +292,7 @@
         }
       ],
       "artFile": "dhanteras_kalash_v1.ajart",
-      "artSha256": "d857f59834e798f9c56c7610f131a32ae0aa86e0b8e094ef11474f4dc7430261",
+      "artSha256": "5887caf4915207e08fb8c2b007c1cef7f54595fd265ea2f05e7bbf788d72c5eb",
       "plainSha256": "7e0e159403737f28b70b7e86677489a0f7b1f73cbae6634b2fc5e38284518ee7",
       "artEncrypted": true
     },
@@ -3387,7 +365,7 @@
         }
       ],
       "artFile": "dussehra_festive_v1.ajart",
-      "artSha256": "8320f4486f794815d0d1088e7bf66f3c393c704ba34591503b3c0cb043b66cca",
+      "artSha256": "6255188ee60ebc67d7c30e87e1c1e5008a79204fbaa47e53c2ba8910111ee36e",
       "plainSha256": "301ea314e2ea9d3fb2183aab7d418d37959d9a8165276f3a49f868aab846e0d4",
       "artEncrypted": true
     },
@@ -3460,8 +438,948 @@
         }
       ],
       "artFile": "ganesh_chaturthi_v1.ajart",
-      "artSha256": "b590e5b5743e94adee4fff91f52df90ed672398dd2ea7c61fe72946859a943a5",
+      "artSha256": "8ecfb5d75d555edc65e23fbd8a9bff140aaf9a49b96b04d618a7a28d65ba1edf",
       "plainSha256": "4b63aa957cab57f7ba031fef31bd6691d969905e59313f5e55b2faea44f4d852",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_gold_rate_travertine_v1_2x3",
+      "family": "remote_gold_rate_travertine_v1",
+      "title": "Today's Gold Rates · Travertine",
+      "subtitle": "Sunlit limestone gallery with 24K coins & antique bangles",
+      "category": "Gold Rate",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:gold_rate_travertine_v1.jpg",
+      "needsRates": true,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            56,
+            600,
+            260
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 46,
+          "linePx2": 21,
+          "linePx3": 21,
+          "ink": "#201b1d",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Gold rule",
+          "shape": "line",
+          "ink": "#B9934C",
+          "border": "#B9934C",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            262,
+            332,
+            500,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "date",
+          "name": "Date",
+          "rect": [
+            162,
+            348,
+            700,
+            40
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 20,
+          "spacing": 3.2,
+          "bold": 1,
+          "ink": "#7A5B28"
+        },
+        {
+          "kind": "text",
+          "key": "custom_cap1",
+          "name": "24K label",
+          "text": "24K GOLD  ·  999 PURE",
+          "rect": [
+            162,
+            434,
+            700,
+            30
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 18,
+          "spacing": 3.4,
+          "bold": 1,
+          "ink": "#7A5B28"
+        },
+        {
+          "kind": "text",
+          "key": "rate24",
+          "name": "24K rate",
+          "rect": [
+            162,
+            466,
+            700,
+            86
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 64,
+          "bold": 1,
+          "ink": "#201b1d"
+        },
+        {
+          "kind": "shape",
+          "name": "Divider 1",
+          "shape": "line",
+          "ink": "#D4BE92",
+          "border": "#D4BE92",
+          "radius": 1,
+          "px": 1,
+          "rect": [
+            292,
+            570,
+            440,
+            2
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_cap2",
+          "name": "22K label",
+          "text": "22K GOLD  ·  916 HALLMARK",
+          "rect": [
+            162,
+            594,
+            700,
+            30
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 18,
+          "spacing": 3.4,
+          "bold": 1,
+          "ink": "#7A5B28"
+        },
+        {
+          "kind": "text",
+          "key": "rate22",
+          "name": "22K rate",
+          "rect": [
+            162,
+            626,
+            700,
+            86
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 64,
+          "bold": 1,
+          "ink": "#201b1d"
+        },
+        {
+          "kind": "shape",
+          "name": "Divider 2",
+          "shape": "line",
+          "ink": "#D4BE92",
+          "border": "#D4BE92",
+          "radius": 1,
+          "px": 1,
+          "rect": [
+            292,
+            730,
+            440,
+            2
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_cap3",
+          "name": "Silver label",
+          "text": "PURE SILVER  ·  999 FINE",
+          "rect": [
+            162,
+            754,
+            700,
+            30
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 18,
+          "spacing": 3.4,
+          "bold": 1,
+          "ink": "#7A5B28"
+        },
+        {
+          "kind": "text",
+          "key": "silver",
+          "name": "Silver rate",
+          "rect": [
+            162,
+            786,
+            700,
+            86
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 64,
+          "bold": 1,
+          "ink": "#201b1d"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "gold_rate_travertine_v1.ajart",
+      "artSha256": "437de168dfda57d5ba2ca5084a7f78eb959d4b3eac4d23709a48f86822d41780",
+      "plainSha256": "e58485799d77a54119f79145ed458096391dec452b5360f00c7b7ae2db1d31f8",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_gold_rate_obsidian_v2_2x3",
+      "family": "remote_gold_rate_obsidian_v2",
+      "title": "Royal Obsidian Gold Rates",
+      "subtitle": "Charcoal gold-veined marble with antique kadas & coins",
+      "category": "Gold Rate",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:gold_rate_obsidian_v2.jpg",
+      "needsRates": true,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            56,
+            600,
+            260
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 46,
+          "linePx2": 21,
+          "linePx3": 21,
+          "ink": "#F7ECD4",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Gold rule",
+          "shape": "line",
+          "ink": "#D4AF6A",
+          "border": "#D4AF6A",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            262,
+            332,
+            500,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "date",
+          "name": "Date",
+          "rect": [
+            162,
+            348,
+            700,
+            40
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 20,
+          "spacing": 3.2,
+          "bold": 1,
+          "ink": "#D8CCB6"
+        },
+        {
+          "kind": "text",
+          "key": "custom_cap1",
+          "name": "24K label",
+          "text": "24K GOLD  ·  999 PURE",
+          "rect": [
+            162,
+            434,
+            700,
+            30
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 18,
+          "spacing": 3.4,
+          "bold": 1,
+          "ink": "#D4AF6A"
+        },
+        {
+          "kind": "text",
+          "key": "rate24",
+          "name": "24K rate",
+          "rect": [
+            162,
+            466,
+            700,
+            86
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 64,
+          "bold": 1,
+          "ink": "#F7ECD4"
+        },
+        {
+          "kind": "shape",
+          "name": "Divider 1",
+          "shape": "line",
+          "ink": "#6E5A35",
+          "border": "#6E5A35",
+          "radius": 1,
+          "px": 1,
+          "rect": [
+            292,
+            570,
+            440,
+            2
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_cap2",
+          "name": "22K label",
+          "text": "22K GOLD  ·  916 HALLMARK",
+          "rect": [
+            162,
+            594,
+            700,
+            30
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 18,
+          "spacing": 3.4,
+          "bold": 1,
+          "ink": "#D4AF6A"
+        },
+        {
+          "kind": "text",
+          "key": "rate22",
+          "name": "22K rate",
+          "rect": [
+            162,
+            626,
+            700,
+            86
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 64,
+          "bold": 1,
+          "ink": "#F7ECD4"
+        },
+        {
+          "kind": "shape",
+          "name": "Divider 2",
+          "shape": "line",
+          "ink": "#6E5A35",
+          "border": "#6E5A35",
+          "radius": 1,
+          "px": 1,
+          "rect": [
+            292,
+            730,
+            440,
+            2
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_cap3",
+          "name": "Silver label",
+          "text": "PURE SILVER  ·  999 FINE",
+          "rect": [
+            162,
+            754,
+            700,
+            30
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 18,
+          "spacing": 3.4,
+          "bold": 1,
+          "ink": "#D4AF6A"
+        },
+        {
+          "kind": "text",
+          "key": "silver",
+          "name": "Silver rate",
+          "rect": [
+            162,
+            786,
+            700,
+            86
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 64,
+          "bold": 1,
+          "ink": "#F7ECD4"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "gold_rate_obsidian_v2.ajart",
+      "artSha256": "bb40aaa8b7135d733c7da3e8def9dee76886b1208c091f1482ac55a719bc6ee0",
+      "plainSha256": "b8877268d96154acdb93b5d09ee9ad0c7ac965a15675c988366ca27267123de1",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_bridal_kundan_v1_2x3",
+      "family": "remote_bridal_kundan_v1",
+      "title": "Bridal Heritage Collection",
+      "subtitle": "Kundan-Polki bridal necklace & jhumkas on crimson silk",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:bridal_kundan_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            536,
+            225,
+            500,
+            295
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 46,
+          "linePx2": 21,
+          "linePx3": 21,
+          "ink": "#201b1d",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "bridal_kundan_v1.ajart",
+      "artSha256": "b605ec00152e8e84c482a1b0dd51d854c161b78aa885d22d82ffdada16297139",
+      "plainSha256": "42ccff97f458c70373c5defddf2a3b314ec8daa0f82cbdfd32b545a497987cc7",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_scheme_gold_plan_v1_2x3",
+      "family": "remote_scheme_gold_plan_v1",
+      "title": "Monthly Gold Savings Plan",
+      "subtitle": "22K temple necklace & stacked lotus coins for 11+1 plans",
+      "category": "Scheme / Offer",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:scheme_gold_plan_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            480,
+            115,
+            490,
+            290
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 46,
+          "linePx2": 21,
+          "linePx3": 21,
+          "ink": "#201b1d",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#B9934C",
+          "border": "#B9934C",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            595,
+            430,
+            260,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "MONTHLY GOLD PLAN",
+          "rect": [
+            480,
+            460,
+            490,
+            34
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 19,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#8B6424"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Scheme Headline",
+          "text": "11 + 1\nGold Scheme",
+          "rect": [
+            470,
+            508,
+            510,
+            180
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 68,
+          "bold": 1,
+          "ink": "#201b1d",
+          "lineGap": 1.08
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Pay 11 monthly instalments and enjoy\nspecial benefits on your 12th.",
+          "rect": [
+            475,
+            708,
+            500,
+            120
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 22,
+          "ink": "#4A3F35",
+          "lineGap": 1.38
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "ENROLL IN STORE",
+          "rect": [
+            585,
+            856,
+            280,
+            52
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 16,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#9E742C",
+          "ink": "#FFFFFF"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "scheme_gold_plan_v1.ajart",
+      "artSha256": "c40043181add82ac7c1b7719bdb1b3bfb99946d76217bd116ad28cfa246803cb",
+      "plainSha256": "2ae3f5d70236acc654423d883fd4f3b935b1fb5397fb9cfdae48f379c95a42e6",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_offer_festive_gold_v1_2x3",
+      "family": "remote_offer_festive_gold_v1",
+      "title": "Festive Making Charge Offer",
+      "subtitle": "Temple choker, stacked bangles & glowing brass diya",
+      "category": "Scheme / Offer",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:offer_festive_gold_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            480,
+            115,
+            490,
+            290
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 46,
+          "linePx2": 21,
+          "linePx3": 21,
+          "ink": "#201b1d",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#8E6520",
+          "border": "#8E6520",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            595,
+            430,
+            260,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "LIMITED FESTIVE PRIVILEGE",
+          "rect": [
+            475,
+            460,
+            500,
+            34
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 18,
+          "spacing": 2.6,
+          "bold": 1,
+          "ink": "#6E4D14"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Special Offer\non Making",
+          "rect": [
+            470,
+            508,
+            510,
+            180
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 66,
+          "bold": 1,
+          "ink": "#201b1d",
+          "lineGap": 1.08
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Exclusive benefits on 916 BIS Hallmarked\ngold, bridal & antique collections.",
+          "rect": [
+            475,
+            708,
+            500,
+            120
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 21,
+          "ink": "#2E261F",
+          "lineGap": 1.38
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "VISIT SHOWROOM",
+          "rect": [
+            585,
+            856,
+            280,
+            52
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 16,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#7F591C",
+          "ink": "#FFFFFF"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "offer_festive_gold_v1.ajart",
+      "artSha256": "9ef6b93a38feaa59883e79bd7e64fc6de7ad299dc3dff8820ee547251c90694f",
+      "plainSha256": "ac628afc2fa1ac42c8bb8ae7c0cb972034645395eff9cec1a4cd96784d892a3f",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_akshaya_tritiya_v1_2x3",
+      "family": "remote_akshaya_tritiya_v1",
+      "title": "Akshaya Tritiya Prosperity",
+      "subtitle": "Brass kalash, Lakshmi pendant necklace & sacred coins",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:akshaya_tritiya_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            475,
+            315,
+            500,
+            300
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 46,
+          "linePx2": 21,
+          "linePx3": 21,
+          "ink": "#201b1d",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "akshaya_tritiya_v1.ajart",
+      "artSha256": "077129331a8c1602fab0eaacad218e8cf962f0c5554b1c9a9134eb279bcb0b35",
+      "plainSha256": "3c07a63f4645489597b44983dd798d4d693df56f5f4f39f80a23097d94e60c8b",
       "artEncrypted": true
     }
   ]
