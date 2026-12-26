@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 4,
-  "updated": "2026-12-26T03:51:55Z",
+  "version": 5,
+  "updated": "2026-12-26T04:31:50Z",
   "categories": [],
   "templates": [
     {
@@ -73,7 +73,7 @@
         }
       ],
       "artFile": "diwali_royal_v2.ajart",
-      "artSha256": "004136be36fefe6bdcd5079b8be3b686d0f51571778ca21f64a97e0435b6395e",
+      "artSha256": "efa4c0fc73876b2e6df23cd853eb05a8c77cbedb949966a6ac6f1efaaccfca8d",
       "plainSha256": "eabdd869fdf94d9fb92695e65c7a2a1ad519abeff75b6d64b36e55def9d10a54",
       "artEncrypted": true
     },
@@ -146,7 +146,7 @@
         }
       ],
       "artFile": "diwali_sunlit_v1.ajart",
-      "artSha256": "53138ccbba350f9bb322895909f95677c14881a104adf8df8e0041045429aa83",
+      "artSha256": "18bb9a637d57b485860826b7dddf15e6d686073334daf551cc320a49116cb337",
       "plainSha256": "a703201301df511674a1cd686482023308346eccfa938a414ffa475b9abff11b",
       "artEncrypted": true
     },
@@ -219,7 +219,7 @@
         }
       ],
       "artFile": "dhanteras_minimal_v2.ajart",
-      "artSha256": "e9223284e7f42ae78cd6d6fc20f3768b6a0b024767a83fc428b561b68e3b8ac2",
+      "artSha256": "0fd05848d3ca0fb906c9b48a0a6a6b4a99f07ba6d3d57721e7df5ec0af3958a8",
       "plainSha256": "8591aeee4df1988079b1caeb0a8b2dde790e8c4873c7e7f5f86111d24cb6afe6",
       "artEncrypted": true
     },
@@ -292,7 +292,7 @@
         }
       ],
       "artFile": "dhanteras_kalash_v1.ajart",
-      "artSha256": "836db53b21b8499269c44e3d3032b03f539e40095b1f0fa21fc4697a037e2193",
+      "artSha256": "4b63156e54764c00285010b25712fb43669f6cfc732a75164716b2af860d3158",
       "plainSha256": "7e0e159403737f28b70b7e86677489a0f7b1f73cbae6634b2fc5e38284518ee7",
       "artEncrypted": true
     },
@@ -365,7 +365,7 @@
         }
       ],
       "artFile": "dussehra_festive_v1.ajart",
-      "artSha256": "52224b72a6da8e9ac988a3c32f6c8c45cb70eda75838e09ed50bf42174b7994c",
+      "artSha256": "77f7057b37a25b86618c84d5b711d71fdcc25a19dcd60d6a1debedd6f2be8c4f",
       "plainSha256": "301ea314e2ea9d3fb2183aab7d418d37959d9a8165276f3a49f868aab846e0d4",
       "artEncrypted": true
     },
@@ -438,7 +438,7 @@
         }
       ],
       "artFile": "ganesh_chaturthi_v1.ajart",
-      "artSha256": "7389e1b5e36e135837da14e74704d323df189e3f16de3615f984996e17763acc",
+      "artSha256": "cc189afe50f3351ddd27950c6d0709441ca66a8f30a6a3904a717ec62b8bf14f",
       "plainSha256": "4b63aa957cab57f7ba031fef31bd6691d969905e59313f5e55b2faea44f4d852",
       "artEncrypted": true
     },
@@ -675,7 +675,7 @@
         }
       ],
       "artFile": "gold_rate_travertine_v1.ajart",
-      "artSha256": "05252df7c5ffcc5f2bfe63865721dfde72e6efae687f2c17dc45acfb0511b499",
+      "artSha256": "3fb27fc65720594677e54a35866897e4cbea345faf84a9cbb6695599aba051e5",
       "plainSha256": "e58485799d77a54119f79145ed458096391dec452b5360f00c7b7ae2db1d31f8",
       "artEncrypted": true
     },
@@ -912,7 +912,7 @@
         }
       ],
       "artFile": "gold_rate_obsidian_v2.ajart",
-      "artSha256": "570942d7bf76d6c32e370313f97712daff59c25abfcdbff809af015ad9be2ef2",
+      "artSha256": "d69a21339f2b9ef0501f4883f54169094c97e1e31f9f3e1bc74053b4c15a40cc",
       "plainSha256": "b8877268d96154acdb93b5d09ee9ad0c7ac965a15675c988366ca27267123de1",
       "artEncrypted": true
     },
@@ -985,7 +985,7 @@
         }
       ],
       "artFile": "bridal_kundan_v1.ajart",
-      "artSha256": "e2ffdb5d06ba81f46659b6928e05b91cd5f280e76a357ef4e38c8cb4b3e62e8b",
+      "artSha256": "70fc698c56a857093d0d7cf4c8a6ce1bd73d9024fd07e58dda55073195f9b0ad",
       "plainSha256": "42ccff97f458c70373c5defddf2a3b314ec8daa0f82cbdfd32b545a497987cc7",
       "artEncrypted": true
     },
@@ -1145,7 +1145,7 @@
         }
       ],
       "artFile": "scheme_gold_plan_v1.ajart",
-      "artSha256": "3e20c05f538fd96264db8b4935bf2c1148041b0627da966a83c8996e43a28ded",
+      "artSha256": "12fb22faf918af0f056c08551e59c1fc43aa08c148274002dd1405560f8f40a3",
       "plainSha256": "2ae3f5d70236acc654423d883fd4f3b935b1fb5397fb9cfdae48f379c95a42e6",
       "artEncrypted": true
     },
@@ -1305,7 +1305,7 @@
         }
       ],
       "artFile": "offer_festive_gold_v1.ajart",
-      "artSha256": "76246ae76beba3f1d921631682e0ab3f695a62b5a3a1f6a7968164f6a1dcd821",
+      "artSha256": "6af93eb4162851f548edd54d50b0e785ad8a605f0fe36ce9d820325891188fc3",
       "plainSha256": "ac628afc2fa1ac42c8bb8ae7c0cb972034645395eff9cec1a4cd96784d892a3f",
       "artEncrypted": true
     },
@@ -1378,8 +1378,1770 @@
         }
       ],
       "artFile": "akshaya_tritiya_v1.ajart",
-      "artSha256": "9a66a4a3ef41f77eeef26dfa1409ee69d2c09029076a3806212580ca451286e0",
+      "artSha256": "6616d208c85fd80f4fd2215a33128e999b68b9b61a2f93388311d3ea9b9d5935",
       "plainSha256": "3c07a63f4645489597b44983dd798d4d693df56f5f4f39f80a23097d94e60c8b",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_gold_rate_royal_emerald_v1_2x3",
+      "family": "remote_gold_rate_royal_emerald_v1",
+      "title": "Royal Emerald Gold Rates",
+      "subtitle": "Deep Banarasi emerald silk, 24K gold bar & Lakshmi choker",
+      "category": "Gold Rate",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:gold_rate_royal_emerald_v1.jpg",
+      "needsRates": true,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            42,
+            600,
+            212
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#FFF7E4",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "text",
+          "key": "custom_header",
+          "name": "Board Title",
+          "text": "TODAY'S GOLD RATES",
+          "rect": [
+            80,
+            266,
+            864,
+            62
+          ],
+          "align": 132,
+          "family": "Cinzel",
+          "px": 50,
+          "spacing": 3.6,
+          "bold": 1,
+          "ink": "#F5D68B"
+        },
+        {
+          "kind": "text",
+          "key": "date",
+          "name": "Date",
+          "rect": [
+            162,
+            334,
+            700,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 22,
+          "spacing": 2.6,
+          "bold": 1,
+          "ink": "#FFFFFF"
+        },
+        {
+          "kind": "text",
+          "key": "custom_unit",
+          "name": "Rate Unit",
+          "text": "PER GRAM  ·  916 BIS HALLMARKED",
+          "rect": [
+            162,
+            372,
+            700,
+            28
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 16,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#D7E6DC"
+        },
+        {
+          "kind": "shape",
+          "name": "24K GOLD band",
+          "shape": "round",
+          "radius": 16,
+          "fill": "#BA062415",
+          "border": "#D8B25C",
+          "ink": "#D8B25C",
+          "px": 2,
+          "rect": [
+            96,
+            424,
+            832,
+            124
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_cap1",
+          "name": "24K label",
+          "text": "24K GOLD",
+          "rect": [
+            134,
+            448,
+            300,
+            40
+          ],
+          "align": 129,
+          "family": "Montserrat",
+          "px": 28,
+          "spacing": 1.8,
+          "bold": 1,
+          "ink": "#F5D68B"
+        },
+        {
+          "kind": "text",
+          "key": "custom_sub1",
+          "name": "24K GOLD purity",
+          "text": "999 FINE GOLD",
+          "rect": [
+            134,
+            490,
+            300,
+            30
+          ],
+          "align": 129,
+          "family": "Poppins",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "ink": "#CEE0D4"
+        },
+        {
+          "kind": "text",
+          "key": "rate24",
+          "name": "24K rate",
+          "rect": [
+            410,
+            442,
+            484,
+            88
+          ],
+          "align": 130,
+          "family": "Montserrat",
+          "px": 74,
+          "bold": 1,
+          "ink": "#FFFFFF"
+        },
+        {
+          "kind": "shape",
+          "name": "22K GOLD band",
+          "shape": "round",
+          "radius": 16,
+          "fill": "#BA062415",
+          "border": "#D8B25C",
+          "ink": "#D8B25C",
+          "px": 2,
+          "rect": [
+            96,
+            570,
+            832,
+            124
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_cap2",
+          "name": "22K label",
+          "text": "22K GOLD",
+          "rect": [
+            134,
+            594,
+            300,
+            40
+          ],
+          "align": 129,
+          "family": "Montserrat",
+          "px": 28,
+          "spacing": 1.8,
+          "bold": 1,
+          "ink": "#F5D68B"
+        },
+        {
+          "kind": "text",
+          "key": "custom_sub2",
+          "name": "22K GOLD purity",
+          "text": "916 HALLMARK",
+          "rect": [
+            134,
+            636,
+            300,
+            30
+          ],
+          "align": 129,
+          "family": "Poppins",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "ink": "#CEE0D4"
+        },
+        {
+          "kind": "text",
+          "key": "rate22",
+          "name": "22K rate",
+          "rect": [
+            410,
+            588,
+            484,
+            88
+          ],
+          "align": 130,
+          "family": "Montserrat",
+          "px": 74,
+          "bold": 1,
+          "ink": "#FFFFFF"
+        },
+        {
+          "kind": "shape",
+          "name": "PURE SILVER band",
+          "shape": "round",
+          "radius": 16,
+          "fill": "#BA062415",
+          "border": "#D8B25C",
+          "ink": "#D8B25C",
+          "px": 2,
+          "rect": [
+            96,
+            716,
+            832,
+            124
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_cap3",
+          "name": "Silver label",
+          "text": "PURE SILVER",
+          "rect": [
+            134,
+            740,
+            300,
+            40
+          ],
+          "align": 129,
+          "family": "Montserrat",
+          "px": 28,
+          "spacing": 1.8,
+          "bold": 1,
+          "ink": "#F5D68B"
+        },
+        {
+          "kind": "text",
+          "key": "custom_sub3",
+          "name": "PURE SILVER purity",
+          "text": "999 FINE SILVER",
+          "rect": [
+            134,
+            782,
+            300,
+            30
+          ],
+          "align": 129,
+          "family": "Poppins",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "ink": "#CEE0D4"
+        },
+        {
+          "kind": "text",
+          "key": "silver",
+          "name": "Silver rate",
+          "rect": [
+            410,
+            734,
+            484,
+            88
+          ],
+          "align": 130,
+          "family": "Montserrat",
+          "px": 74,
+          "bold": 1,
+          "ink": "#FFFFFF"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "gold_rate_royal_emerald_v1.ajart",
+      "artSha256": "f860ac06c9bfe8aa323f1605dac53f8f94c9afdc86fa492d67fe005c72ef95e0",
+      "plainSha256": "cbcb8efa290109e5a2f89f83612eba6f7dafa51089d54c17d9e5acb6e5734b6b",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_gold_rate_crimson_heritage_v1_2x3",
+      "family": "remote_gold_rate_crimson_heritage_v1",
+      "title": "Crimson Heritage Gold Rates",
+      "subtitle": "Carved ivory arch, Banarasi crimson silk & temple bridal gold",
+      "category": "Gold Rate",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:gold_rate_crimson_heritage_v1.jpg",
+      "needsRates": true,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            42,
+            600,
+            212
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#231410",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "text",
+          "key": "custom_header",
+          "name": "Board Title",
+          "text": "TODAY'S GOLD RATES",
+          "rect": [
+            80,
+            266,
+            864,
+            62
+          ],
+          "align": 132,
+          "family": "Cinzel",
+          "px": 50,
+          "spacing": 3.6,
+          "bold": 1,
+          "ink": "#7B1120"
+        },
+        {
+          "kind": "text",
+          "key": "date",
+          "name": "Date",
+          "rect": [
+            162,
+            334,
+            700,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 22,
+          "spacing": 2.6,
+          "bold": 1,
+          "ink": "#3B2314"
+        },
+        {
+          "kind": "text",
+          "key": "custom_unit",
+          "name": "Rate Unit",
+          "text": "PER GRAM  ·  916 BIS HALLMARKED",
+          "rect": [
+            162,
+            372,
+            700,
+            28
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 16,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#805B2B"
+        },
+        {
+          "kind": "shape",
+          "name": "24K GOLD band",
+          "shape": "round",
+          "radius": 16,
+          "fill": "#E0FFFDF7",
+          "border": "#C99D44",
+          "ink": "#C99D44",
+          "px": 2,
+          "rect": [
+            96,
+            424,
+            832,
+            124
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_cap1",
+          "name": "24K label",
+          "text": "24K GOLD",
+          "rect": [
+            134,
+            448,
+            300,
+            40
+          ],
+          "align": 129,
+          "family": "Montserrat",
+          "px": 28,
+          "spacing": 1.8,
+          "bold": 1,
+          "ink": "#7B1120"
+        },
+        {
+          "kind": "text",
+          "key": "custom_sub1",
+          "name": "24K GOLD purity",
+          "text": "999 FINE GOLD",
+          "rect": [
+            134,
+            490,
+            300,
+            30
+          ],
+          "align": 129,
+          "family": "Poppins",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "ink": "#6D543C"
+        },
+        {
+          "kind": "text",
+          "key": "rate24",
+          "name": "24K rate",
+          "rect": [
+            410,
+            442,
+            484,
+            88
+          ],
+          "align": 130,
+          "family": "Montserrat",
+          "px": 74,
+          "bold": 1,
+          "ink": "#1A0F0A"
+        },
+        {
+          "kind": "shape",
+          "name": "22K GOLD band",
+          "shape": "round",
+          "radius": 16,
+          "fill": "#E0FFFDF7",
+          "border": "#C99D44",
+          "ink": "#C99D44",
+          "px": 2,
+          "rect": [
+            96,
+            570,
+            832,
+            124
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_cap2",
+          "name": "22K label",
+          "text": "22K GOLD",
+          "rect": [
+            134,
+            594,
+            300,
+            40
+          ],
+          "align": 129,
+          "family": "Montserrat",
+          "px": 28,
+          "spacing": 1.8,
+          "bold": 1,
+          "ink": "#7B1120"
+        },
+        {
+          "kind": "text",
+          "key": "custom_sub2",
+          "name": "22K GOLD purity",
+          "text": "916 HALLMARK",
+          "rect": [
+            134,
+            636,
+            300,
+            30
+          ],
+          "align": 129,
+          "family": "Poppins",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "ink": "#6D543C"
+        },
+        {
+          "kind": "text",
+          "key": "rate22",
+          "name": "22K rate",
+          "rect": [
+            410,
+            588,
+            484,
+            88
+          ],
+          "align": 130,
+          "family": "Montserrat",
+          "px": 74,
+          "bold": 1,
+          "ink": "#1A0F0A"
+        },
+        {
+          "kind": "shape",
+          "name": "PURE SILVER band",
+          "shape": "round",
+          "radius": 16,
+          "fill": "#E0FFFDF7",
+          "border": "#C99D44",
+          "ink": "#C99D44",
+          "px": 2,
+          "rect": [
+            96,
+            716,
+            832,
+            124
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_cap3",
+          "name": "Silver label",
+          "text": "PURE SILVER",
+          "rect": [
+            134,
+            740,
+            300,
+            40
+          ],
+          "align": 129,
+          "family": "Montserrat",
+          "px": 28,
+          "spacing": 1.8,
+          "bold": 1,
+          "ink": "#7B1120"
+        },
+        {
+          "kind": "text",
+          "key": "custom_sub3",
+          "name": "PURE SILVER purity",
+          "text": "999 FINE SILVER",
+          "rect": [
+            134,
+            782,
+            300,
+            30
+          ],
+          "align": 129,
+          "family": "Poppins",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "ink": "#6D543C"
+        },
+        {
+          "kind": "text",
+          "key": "silver",
+          "name": "Silver rate",
+          "rect": [
+            410,
+            734,
+            484,
+            88
+          ],
+          "align": 130,
+          "family": "Montserrat",
+          "px": 74,
+          "bold": 1,
+          "ink": "#1A0F0A"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "gold_rate_crimson_heritage_v1.ajart",
+      "artSha256": "104a299065a9ef2ac7c1c76332b7ebb951fcba38366d7747b48b694a63b9d68f",
+      "plainSha256": "889a13fd5bf6bba49d78e0dcda7b4a991faba54ce410c22ebd5de97528c02356",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_gold_rate_champagne_studio_v1_2x3",
+      "family": "remote_gold_rate_champagne_studio_v1",
+      "title": "Pearl Minimal Gold Rates",
+      "subtitle": "Bright boutique marble, rose-gold frame & pure bullion",
+      "category": "Gold Rate",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:gold_rate_champagne_studio_v1.jpg",
+      "needsRates": true,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            42,
+            600,
+            212
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#1B1918",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "text",
+          "key": "custom_header",
+          "name": "Board Title",
+          "text": "TODAY'S GOLD RATES",
+          "rect": [
+            80,
+            266,
+            864,
+            62
+          ],
+          "align": 132,
+          "family": "Cinzel",
+          "px": 50,
+          "spacing": 3.6,
+          "bold": 1,
+          "ink": "#1B1918"
+        },
+        {
+          "kind": "text",
+          "key": "date",
+          "name": "Date",
+          "rect": [
+            162,
+            334,
+            700,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 22,
+          "spacing": 2.6,
+          "bold": 1,
+          "ink": "#7E5924"
+        },
+        {
+          "kind": "text",
+          "key": "custom_unit",
+          "name": "Rate Unit",
+          "text": "PER GRAM  ·  916 BIS HALLMARKED",
+          "rect": [
+            162,
+            372,
+            700,
+            28
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 16,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#6C635A"
+        },
+        {
+          "kind": "shape",
+          "name": "24K GOLD band",
+          "shape": "round",
+          "radius": 16,
+          "fill": "#F0FBF7F1",
+          "border": "#C9A46E",
+          "ink": "#C9A46E",
+          "px": 2,
+          "rect": [
+            96,
+            424,
+            832,
+            124
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_cap1",
+          "name": "24K label",
+          "text": "24K GOLD",
+          "rect": [
+            134,
+            448,
+            300,
+            40
+          ],
+          "align": 129,
+          "family": "Montserrat",
+          "px": 28,
+          "spacing": 1.8,
+          "bold": 1,
+          "ink": "#8A6020"
+        },
+        {
+          "kind": "text",
+          "key": "custom_sub1",
+          "name": "24K GOLD purity",
+          "text": "999 FINE GOLD",
+          "rect": [
+            134,
+            490,
+            300,
+            30
+          ],
+          "align": 129,
+          "family": "Poppins",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "ink": "#665E56"
+        },
+        {
+          "kind": "text",
+          "key": "rate24",
+          "name": "24K rate",
+          "rect": [
+            410,
+            442,
+            484,
+            88
+          ],
+          "align": 130,
+          "family": "Montserrat",
+          "px": 74,
+          "bold": 1,
+          "ink": "#141211"
+        },
+        {
+          "kind": "shape",
+          "name": "22K GOLD band",
+          "shape": "round",
+          "radius": 16,
+          "fill": "#F0FBF7F1",
+          "border": "#C9A46E",
+          "ink": "#C9A46E",
+          "px": 2,
+          "rect": [
+            96,
+            570,
+            832,
+            124
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_cap2",
+          "name": "22K label",
+          "text": "22K GOLD",
+          "rect": [
+            134,
+            594,
+            300,
+            40
+          ],
+          "align": 129,
+          "family": "Montserrat",
+          "px": 28,
+          "spacing": 1.8,
+          "bold": 1,
+          "ink": "#8A6020"
+        },
+        {
+          "kind": "text",
+          "key": "custom_sub2",
+          "name": "22K GOLD purity",
+          "text": "916 HALLMARK",
+          "rect": [
+            134,
+            636,
+            300,
+            30
+          ],
+          "align": 129,
+          "family": "Poppins",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "ink": "#665E56"
+        },
+        {
+          "kind": "text",
+          "key": "rate22",
+          "name": "22K rate",
+          "rect": [
+            410,
+            588,
+            484,
+            88
+          ],
+          "align": 130,
+          "family": "Montserrat",
+          "px": 74,
+          "bold": 1,
+          "ink": "#141211"
+        },
+        {
+          "kind": "shape",
+          "name": "PURE SILVER band",
+          "shape": "round",
+          "radius": 16,
+          "fill": "#F0FBF7F1",
+          "border": "#C9A46E",
+          "ink": "#C9A46E",
+          "px": 2,
+          "rect": [
+            96,
+            716,
+            832,
+            124
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_cap3",
+          "name": "Silver label",
+          "text": "PURE SILVER",
+          "rect": [
+            134,
+            740,
+            300,
+            40
+          ],
+          "align": 129,
+          "family": "Montserrat",
+          "px": 28,
+          "spacing": 1.8,
+          "bold": 1,
+          "ink": "#8A6020"
+        },
+        {
+          "kind": "text",
+          "key": "custom_sub3",
+          "name": "PURE SILVER purity",
+          "text": "999 FINE SILVER",
+          "rect": [
+            134,
+            782,
+            300,
+            30
+          ],
+          "align": 129,
+          "family": "Poppins",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "ink": "#665E56"
+        },
+        {
+          "kind": "text",
+          "key": "silver",
+          "name": "Silver rate",
+          "rect": [
+            410,
+            734,
+            484,
+            88
+          ],
+          "align": 130,
+          "family": "Montserrat",
+          "px": 74,
+          "bold": 1,
+          "ink": "#141211"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "gold_rate_champagne_studio_v1.ajart",
+      "artSha256": "01c07e7deda8421f323db51d56f7f92912d88bada7bfb7fc6a24ab0343fa523f",
+      "plainSha256": "33ec3f45bf47dbf277087a8d4192b582c532db5281c61399d3bdf3ba8f394c2b",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_offer_ruby_velvet_v1_2x3",
+      "family": "remote_offer_ruby_velvet_v1",
+      "title": "Royal Ruby Velvet Offer",
+      "subtitle": "Dramatic crimson velvet with antique temple haram & jhumkas",
+      "category": "Scheme / Offer",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:offer_ruby_velvet_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            505,
+            110,
+            470,
+            275
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#FFF7E6",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#DFB763",
+          "border": "#DFB763",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            620,
+            408,
+            240,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "WEDDING SEASON PRIVILEGE",
+          "rect": [
+            500,
+            438,
+            480,
+            36
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 20,
+          "spacing": 2.8,
+          "bold": 1,
+          "ink": "#F2CF7E"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Flat 50% OFF\non Making",
+          "rect": [
+            492,
+            488,
+            496,
+            196
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 70,
+          "bold": 1,
+          "ink": "#FFFFFF",
+          "lineGap": 1.08
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Valid on 916 BIS Hallmarked gold & bridal collections.",
+          "rect": [
+            498,
+            702,
+            484,
+            130
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 23,
+          "ink": "#F0E2CF",
+          "lineGap": 1.38
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "VISIT SHOWROOM",
+          "rect": [
+            595,
+            862,
+            290,
+            56
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#D4A84E",
+          "ink": "#1D1108"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "offer_ruby_velvet_v1.ajart",
+      "artSha256": "9332e4726ffe17126ce77ebe6facd446ba2691edb43b973ad06fee2d102bc06b",
+      "plainSha256": "b03b53bfe8ac8ab3d72cccd962417e368ca1850df5208cb292eb1a4723ff8633",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_offer_midnight_diamond_v1_2x3",
+      "family": "remote_offer_midnight_diamond_v1",
+      "title": "Midnight Sapphire Diamond Offer",
+      "subtitle": "Haute-joaillerie navy velvet with solitaire diamond suite",
+      "category": "Scheme / Offer",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:offer_midnight_diamond_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            505,
+            110,
+            470,
+            275
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#F8FAFC",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#CBD5E1",
+          "border": "#CBD5E1",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            620,
+            408,
+            240,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "CERTIFIED DIAMONDS",
+          "rect": [
+            500,
+            438,
+            480,
+            36
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 20,
+          "spacing": 2.8,
+          "bold": 1,
+          "ink": "#D6C296"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Up to 25% OFF\nOn Diamonds",
+          "rect": [
+            492,
+            488,
+            496,
+            196
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 70,
+          "bold": 1,
+          "ink": "#FFFFFF",
+          "lineGap": 1.08
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "IGI certified solitaire & natural diamond jewellery.",
+          "rect": [
+            498,
+            702,
+            484,
+            130
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 23,
+          "ink": "#D5DFEC",
+          "lineGap": 1.38
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "EXPLORE NOW",
+          "rect": [
+            595,
+            862,
+            290,
+            56
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#E5C57B",
+          "ink": "#0D1628"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "offer_midnight_diamond_v1.ajart",
+      "artSha256": "818f2bcdb16e7941f7b73268d8cc6104f4bf7738e0d8472ffcb1b5cbd69d45af",
+      "plainSha256": "2ed632f2390b8fdbdf5886c978b185e584ccad99e8617fa07985da8a8c467b7c",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_offer_pastel_blush_v1_2x3",
+      "family": "remote_offer_pastel_blush_v1",
+      "title": "Blush Pearl Bridal Offer",
+      "subtitle": "Dusty rose silk & polki-pearl bridal boutique aesthetic",
+      "category": "Scheme / Offer",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:offer_pastel_blush_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            505,
+            110,
+            470,
+            275
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#2C161D",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#B78456",
+          "border": "#B78456",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            620,
+            408,
+            240,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "LIMITED TIME PRIVILEGE",
+          "rect": [
+            500,
+            438,
+            480,
+            36
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 20,
+          "spacing": 2.8,
+          "bold": 1,
+          "ink": "#8E4455"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "0% Making\nCharges",
+          "rect": [
+            492,
+            488,
+            496,
+            196
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 70,
+          "bold": 1,
+          "ink": "#2C161D",
+          "lineGap": 1.08
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Zero making charges on select 22K gold & bridal designs.",
+          "rect": [
+            498,
+            702,
+            484,
+            130
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 23,
+          "ink": "#5C3E46",
+          "lineGap": 1.38
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "BOOK YOUR VISIT",
+          "rect": [
+            595,
+            862,
+            290,
+            56
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#7D2F42",
+          "ink": "#FFFFFF"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "offer_pastel_blush_v1.ajart",
+      "artSha256": "b7447c39058b3760690ab2fb09814476359f97dd7f63dc0604e2b333a1e8c264",
+      "plainSha256": "a1b74b72f0bd6ca541abe8c355bf0fe47701f656f0c697ecd53e945f30601821",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_gudi_padwa_heritage_v1_2x3",
+      "family": "remote_gudi_padwa_heritage_v1",
+      "title": "Gudi Padwa Heritage",
+      "subtitle": "Paithani silk Gudi, Kolhapuri Saaj & Thushi in morning light",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:gudi_padwa_heritage_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            503,
+            165,
+            480,
+            290
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 46,
+          "linePx2": 21,
+          "linePx3": 21,
+          "ink": "#2A180D",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "gudi_padwa_heritage_v1.ajart",
+      "artSha256": "0204839c7fe719e4073448ffa21257013bfaf15580f4358ce13dd962e37d77b6",
+      "plainSha256": "ad602ec830c0ceb72008b35527bd693e13eb0d6556ad7244532b493f771d1e2d",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_raksha_bandhan_silk_v1_2x3",
+      "family": "remote_raksha_bandhan_silk_v1",
+      "title": "Raksha Bandhan Floral Silk",
+      "subtitle": "Handcrafted gold rakhi, charm bracelet & fresh rose petals",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:raksha_bandhan_silk_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            512,
+            310,
+            480,
+            290
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 46,
+          "linePx2": 21,
+          "linePx3": 21,
+          "ink": "#362015",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "raksha_bandhan_silk_v1.ajart",
+      "artSha256": "a15aba86c3705985c01e13e3fe3f509df67a7d600bb4e09d15b1d22a1366e466",
+      "plainSha256": "09ae68fa37ec6ed89ff1e61a1b30a5675010eef3931a1dfa49579bbcb7d2e206",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_navratri_pichwai_v1_2x3",
+      "family": "remote_navratri_pichwai_v1",
+      "title": "Navratri Pichwai Heritage",
+      "subtitle": "Hand-painted lotus Pichwai arch, temple choker & brass diyas",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:navratri_pichwai_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            460,
+            310,
+            480,
+            290
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 46,
+          "linePx2": 21,
+          "linePx3": 21,
+          "ink": "#3A171C",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "navratri_pichwai_v1.ajart",
+      "artSha256": "6e0b557435ae861e969768fca86fd584c2b5cba757ea708c8b100a6892e57bc9",
+      "plainSha256": "66083d4f4b25206d27bb3cca04bdb05bed59e2e1295b0713ac3e03fc0a1d00ab",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_diamond_solitaire_noir_v1_2x3",
+      "family": "remote_diamond_solitaire_noir_v1",
+      "title": "Diamond Solitaire Atelier",
+      "subtitle": "Charcoal velvet haute-joaillerie solitaire ring & pendant",
+      "category": "Product Showcase",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:diamond_solitaire_noir_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            482,
+            200,
+            480,
+            290
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 46,
+          "linePx2": 21,
+          "linePx3": 21,
+          "ink": "#F5F5F7",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "diamond_solitaire_noir_v1.ajart",
+      "artSha256": "170abd968cd0dcdbf6dd84b1502ef585ec6732706275b1db800a8b1cf29b5d6e",
+      "plainSha256": "c7e119a3b608d923f17b668bf55ac077fe07a756e9a17c5290148ae540863f0c",
       "artEncrypted": true
     }
   ]
