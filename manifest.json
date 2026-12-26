@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "app": "AnilJewellers",
-  "version": "1.5.28",
+  "version": "1.5.29",
   "channel": "stable",
   "arch": "x64",
-  "released_at": "2026-12-25T23:47:08Z",
+  "released_at": "2026-12-26T00:39:39Z",
   "min_version": "",
   "mandatory": false,
   "rollout": 100,
-  "notes": "Fixed 1-click Install and restart updater, fixed Udari and Bishi instant loading in Schemes Hub, polished Dashboard/Billing/Settings UI, and added opt-in QA automation bridge and MCP server.",
+  "notes": "Handcrafted HiDPI Sunlit Ivory Atelier login opening with engraved editorial framing, handmade cotton-rag texture, and personalized jeweller emblem, plus fixed first-boot card overlap glitch.",
   "payload": {
     "kind": "ajpkg",
     "urls": [
-      "https://raw.githubusercontent.com/sarunoalt002-debug/aniljewellers-updates/main/AnilJewellers-1.5.28.ajpkg"
+      "https://raw.githubusercontent.com/sarunoalt002-debug/aniljewellers-updates/main/AnilJewellers-1.5.29.ajpkg"
     ],
-    "size": 31885448,
-    "sha256": "6ef9f670848873826be2bee71210d57dfb5db033ea99a308fbd9139fdd5db052",
+    "size": 32688568,
+    "sha256": "ec595aecd7df92bfbfb7cb36b77020ddfe869f7957b51a499ff19d0c15813900",
     "files": [
       {
         "path": "AnilJewellers.exe",
-        "sha256": "a0d3d6d0234f435dd88543acd8764f63bbb449e108c429d8f84cffd0c2d067c3",
-        "size": 50774528
+        "sha256": "ebfaaf26b260ac56d0f7cfbecdf1665ee219f3411fa083c899c2846950b32015",
+        "size": 51578368
       }
     ]
   }
