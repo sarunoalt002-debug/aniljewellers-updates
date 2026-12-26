@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "app": "AnilJewellers",
-  "version": "1.5.32",
+  "version": "1.5.33",
   "channel": "stable",
   "arch": "x64",
-  "released_at": "2026-12-26T02:56:09Z",
+  "released_at": "2026-12-26T03:52:04Z",
   "min_version": "",
   "mandatory": false,
   "rollout": 100,
-  "notes": "Removed Bill Saving off banners across admin screens, added Admin-locked Accessories Only mode (wired/Bluetooth scale + scanner gun) in Audit Mode, and redesigned the Poster Designer side panel & Owner Template Studio.",
+  "notes": "Redesigned Poster Atelier Marketplace UI, purged 14 low-quality legacy templates, and launched luxury universal Gold Rate boards, Bridal Showcase, Gold Savings Scheme, Festive Offer, and Akshaya Tritiya posters.",
   "payload": {
     "kind": "ajpkg",
     "urls": [
-      "https://raw.githubusercontent.com/sarunoalt002-debug/aniljewellers-updates/main/AnilJewellers-1.5.32.ajpkg"
+      "https://raw.githubusercontent.com/sarunoalt002-debug/aniljewellers-updates/main/AnilJewellers-1.5.33.ajpkg"
     ],
-    "size": 32717912,
-    "sha256": "61e8b21338d2f9b3d725dbbf00a3b1dfa9eeb04375f7bb1cac7338b53c79fcf2",
+    "size": 32720248,
+    "sha256": "51f3a2ed720a7adfba1066798eba0f88a238b286956002662bd3d3bba0558d73",
     "files": [
       {
         "path": "AnilJewellers.exe",
-        "sha256": "25f0bcf3efeee6f645a5d10149bfa01c6942eeb56ac25045817b9198117b4506",
-        "size": 51706368
+        "sha256": "5f51dbcf985139d23494c278a30913bddfc889c9136302fc12cae5efb786b6d2",
+        "size": 51711488
       }
     ]
   }

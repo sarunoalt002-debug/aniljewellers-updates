@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 3,
-  "updated": "2026-12-26T03:45:30Z",
+  "version": 4,
+  "updated": "2026-12-26T03:51:55Z",
   "categories": [],
   "templates": [
     {
@@ -73,7 +73,7 @@
         }
       ],
       "artFile": "diwali_royal_v2.ajart",
-      "artSha256": "d5b0b3660080247d6ea283e287061056dd82453a42c98ff95fc3ca346271e277",
+      "artSha256": "004136be36fefe6bdcd5079b8be3b686d0f51571778ca21f64a97e0435b6395e",
       "plainSha256": "eabdd869fdf94d9fb92695e65c7a2a1ad519abeff75b6d64b36e55def9d10a54",
       "artEncrypted": true
     },
@@ -146,7 +146,7 @@
         }
       ],
       "artFile": "diwali_sunlit_v1.ajart",
-      "artSha256": "180a62ac6af7be9c49df8721a99f3867a00eb12f8ff2307d95b7c62b4fe856e8",
+      "artSha256": "53138ccbba350f9bb322895909f95677c14881a104adf8df8e0041045429aa83",
       "plainSha256": "a703201301df511674a1cd686482023308346eccfa938a414ffa475b9abff11b",
       "artEncrypted": true
     },
@@ -219,7 +219,7 @@
         }
       ],
       "artFile": "dhanteras_minimal_v2.ajart",
-      "artSha256": "22c66a2da47cbfb3fc6c6d5674ceee23646b553c6d27d4e646d579956a14a21f",
+      "artSha256": "e9223284e7f42ae78cd6d6fc20f3768b6a0b024767a83fc428b561b68e3b8ac2",
       "plainSha256": "8591aeee4df1988079b1caeb0a8b2dde790e8c4873c7e7f5f86111d24cb6afe6",
       "artEncrypted": true
     },
@@ -292,7 +292,7 @@
         }
       ],
       "artFile": "dhanteras_kalash_v1.ajart",
-      "artSha256": "5887caf4915207e08fb8c2b007c1cef7f54595fd265ea2f05e7bbf788d72c5eb",
+      "artSha256": "836db53b21b8499269c44e3d3032b03f539e40095b1f0fa21fc4697a037e2193",
       "plainSha256": "7e0e159403737f28b70b7e86677489a0f7b1f73cbae6634b2fc5e38284518ee7",
       "artEncrypted": true
     },
@@ -365,7 +365,7 @@
         }
       ],
       "artFile": "dussehra_festive_v1.ajart",
-      "artSha256": "6255188ee60ebc67d7c30e87e1c1e5008a79204fbaa47e53c2ba8910111ee36e",
+      "artSha256": "52224b72a6da8e9ac988a3c32f6c8c45cb70eda75838e09ed50bf42174b7994c",
       "plainSha256": "301ea314e2ea9d3fb2183aab7d418d37959d9a8165276f3a49f868aab846e0d4",
       "artEncrypted": true
     },
@@ -438,7 +438,7 @@
         }
       ],
       "artFile": "ganesh_chaturthi_v1.ajart",
-      "artSha256": "8ecfb5d75d555edc65e23fbd8a9bff140aaf9a49b96b04d618a7a28d65ba1edf",
+      "artSha256": "7389e1b5e36e135837da14e74704d323df189e3f16de3615f984996e17763acc",
       "plainSha256": "4b63aa957cab57f7ba031fef31bd6691d969905e59313f5e55b2faea44f4d852",
       "artEncrypted": true
     },
@@ -446,7 +446,7 @@
       "schema": 1,
       "id": "remote_gold_rate_travertine_v1_2x3",
       "family": "remote_gold_rate_travertine_v1",
-      "title": "Today's Gold Rates · Travertine",
+      "title": "Travertine Gold Rates",
       "subtitle": "Sunlit limestone gallery with 24K coins & antique bangles",
       "category": "Gold Rate",
       "ratio": "2:3",
@@ -675,7 +675,7 @@
         }
       ],
       "artFile": "gold_rate_travertine_v1.ajart",
-      "artSha256": "437de168dfda57d5ba2ca5084a7f78eb959d4b3eac4d23709a48f86822d41780",
+      "artSha256": "05252df7c5ffcc5f2bfe63865721dfde72e6efae687f2c17dc45acfb0511b499",
       "plainSha256": "e58485799d77a54119f79145ed458096391dec452b5360f00c7b7ae2db1d31f8",
       "artEncrypted": true
     },
@@ -912,7 +912,7 @@
         }
       ],
       "artFile": "gold_rate_obsidian_v2.ajart",
-      "artSha256": "bb40aaa8b7135d733c7da3e8def9dee76886b1208c091f1482ac55a719bc6ee0",
+      "artSha256": "570942d7bf76d6c32e370313f97712daff59c25abfcdbff809af015ad9be2ef2",
       "plainSha256": "b8877268d96154acdb93b5d09ee9ad0c7ac965a15675c988366ca27267123de1",
       "artEncrypted": true
     },
@@ -985,7 +985,7 @@
         }
       ],
       "artFile": "bridal_kundan_v1.ajart",
-      "artSha256": "b605ec00152e8e84c482a1b0dd51d854c161b78aa885d22d82ffdada16297139",
+      "artSha256": "e2ffdb5d06ba81f46659b6928e05b91cd5f280e76a357ef4e38c8cb4b3e62e8b",
       "plainSha256": "42ccff97f458c70373c5defddf2a3b314ec8daa0f82cbdfd32b545a497987cc7",
       "artEncrypted": true
     },
@@ -1145,7 +1145,7 @@
         }
       ],
       "artFile": "scheme_gold_plan_v1.ajart",
-      "artSha256": "c40043181add82ac7c1b7719bdb1b3bfb99946d76217bd116ad28cfa246803cb",
+      "artSha256": "3e20c05f538fd96264db8b4935bf2c1148041b0627da966a83c8996e43a28ded",
       "plainSha256": "2ae3f5d70236acc654423d883fd4f3b935b1fb5397fb9cfdae48f379c95a42e6",
       "artEncrypted": true
     },
@@ -1305,7 +1305,7 @@
         }
       ],
       "artFile": "offer_festive_gold_v1.ajart",
-      "artSha256": "9ef6b93a38feaa59883e79bd7e64fc6de7ad299dc3dff8820ee547251c90694f",
+      "artSha256": "76246ae76beba3f1d921631682e0ab3f695a62b5a3a1f6a7968164f6a1dcd821",
       "plainSha256": "ac628afc2fa1ac42c8bb8ae7c0cb972034645395eff9cec1a4cd96784d892a3f",
       "artEncrypted": true
     },
@@ -1378,7 +1378,7 @@
         }
       ],
       "artFile": "akshaya_tritiya_v1.ajart",
-      "artSha256": "077129331a8c1602fab0eaacad218e8cf962f0c5554b1c9a9134eb279bcb0b35",
+      "artSha256": "9a66a4a3ef41f77eeef26dfa1409ee69d2c09029076a3806212580ca451286e0",
       "plainSha256": "3c07a63f4645489597b44983dd798d4d693df56f5f4f39f80a23097d94e60c8b",
       "artEncrypted": true
     }
