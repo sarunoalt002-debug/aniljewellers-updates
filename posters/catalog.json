@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 5,
-  "updated": "2026-12-26T04:31:50Z",
+  "version": 6,
+  "updated": "2026-12-26T04:35:24Z",
   "categories": [],
   "templates": [
     {
@@ -73,7 +73,7 @@
         }
       ],
       "artFile": "diwali_royal_v2.ajart",
-      "artSha256": "efa4c0fc73876b2e6df23cd853eb05a8c77cbedb949966a6ac6f1efaaccfca8d",
+      "artSha256": "78e4a704aeb1f57e8fd4e7f9b176092942d05f35008be939758513bf7a24affb",
       "plainSha256": "eabdd869fdf94d9fb92695e65c7a2a1ad519abeff75b6d64b36e55def9d10a54",
       "artEncrypted": true
     },
@@ -146,7 +146,7 @@
         }
       ],
       "artFile": "diwali_sunlit_v1.ajart",
-      "artSha256": "18bb9a637d57b485860826b7dddf15e6d686073334daf551cc320a49116cb337",
+      "artSha256": "f4702e396b412d82fb4e9e1219c784ac0f31b348fb3fcb0897fb3110d6bb31bb",
       "plainSha256": "a703201301df511674a1cd686482023308346eccfa938a414ffa475b9abff11b",
       "artEncrypted": true
     },
@@ -219,7 +219,7 @@
         }
       ],
       "artFile": "dhanteras_minimal_v2.ajart",
-      "artSha256": "0fd05848d3ca0fb906c9b48a0a6a6b4a99f07ba6d3d57721e7df5ec0af3958a8",
+      "artSha256": "035d015fd3ccdcf2a4e439809a7d99a6c5a9710a617d10d173b0548690c9ac93",
       "plainSha256": "8591aeee4df1988079b1caeb0a8b2dde790e8c4873c7e7f5f86111d24cb6afe6",
       "artEncrypted": true
     },
@@ -292,7 +292,7 @@
         }
       ],
       "artFile": "dhanteras_kalash_v1.ajart",
-      "artSha256": "4b63156e54764c00285010b25712fb43669f6cfc732a75164716b2af860d3158",
+      "artSha256": "42d7d3b12be1265e753e9de9e1ac31544f07da618babc826c9e92470134a6da1",
       "plainSha256": "7e0e159403737f28b70b7e86677489a0f7b1f73cbae6634b2fc5e38284518ee7",
       "artEncrypted": true
     },
@@ -365,7 +365,7 @@
         }
       ],
       "artFile": "dussehra_festive_v1.ajart",
-      "artSha256": "77f7057b37a25b86618c84d5b711d71fdcc25a19dcd60d6a1debedd6f2be8c4f",
+      "artSha256": "3526621b6a78aa9c30eae50fe47fbabb242d43897d913adf2fd654708642f16c",
       "plainSha256": "301ea314e2ea9d3fb2183aab7d418d37959d9a8165276f3a49f868aab846e0d4",
       "artEncrypted": true
     },
@@ -438,7 +438,7 @@
         }
       ],
       "artFile": "ganesh_chaturthi_v1.ajart",
-      "artSha256": "cc189afe50f3351ddd27950c6d0709441ca66a8f30a6a3904a717ec62b8bf14f",
+      "artSha256": "afd849268f2056f4445a47e29e66b4e01ebde88b58e77ae867e3ebf8cd70a4f5",
       "plainSha256": "4b63aa957cab57f7ba031fef31bd6691d969905e59313f5e55b2faea44f4d852",
       "artEncrypted": true
     },
@@ -675,7 +675,7 @@
         }
       ],
       "artFile": "gold_rate_travertine_v1.ajart",
-      "artSha256": "3fb27fc65720594677e54a35866897e4cbea345faf84a9cbb6695599aba051e5",
+      "artSha256": "f843ebd878cda0e3829e24dfdf1ea6552ff22d18c1181cab5b8430f59d2ee232",
       "plainSha256": "e58485799d77a54119f79145ed458096391dec452b5360f00c7b7ae2db1d31f8",
       "artEncrypted": true
     },
@@ -912,7 +912,7 @@
         }
       ],
       "artFile": "gold_rate_obsidian_v2.ajart",
-      "artSha256": "d69a21339f2b9ef0501f4883f54169094c97e1e31f9f3e1bc74053b4c15a40cc",
+      "artSha256": "463056fc867da5b331143e8dad3c495d7ef1904d1d03dbeeac1c95126a8ba364",
       "plainSha256": "b8877268d96154acdb93b5d09ee9ad0c7ac965a15675c988366ca27267123de1",
       "artEncrypted": true
     },
@@ -985,7 +985,7 @@
         }
       ],
       "artFile": "bridal_kundan_v1.ajart",
-      "artSha256": "70fc698c56a857093d0d7cf4c8a6ce1bd73d9024fd07e58dda55073195f9b0ad",
+      "artSha256": "ab2324eee0c59c460489a8bd87a35da4cd2db2469062411afe0b42fe573f8748",
       "plainSha256": "42ccff97f458c70373c5defddf2a3b314ec8daa0f82cbdfd32b545a497987cc7",
       "artEncrypted": true
     },
@@ -1145,7 +1145,7 @@
         }
       ],
       "artFile": "scheme_gold_plan_v1.ajart",
-      "artSha256": "12fb22faf918af0f056c08551e59c1fc43aa08c148274002dd1405560f8f40a3",
+      "artSha256": "3d20adfd3acce34aee3bbff9074a6edc8dc9631c0ac71e6ecd48056844bfdefa",
       "plainSha256": "2ae3f5d70236acc654423d883fd4f3b935b1fb5397fb9cfdae48f379c95a42e6",
       "artEncrypted": true
     },
@@ -1305,7 +1305,7 @@
         }
       ],
       "artFile": "offer_festive_gold_v1.ajart",
-      "artSha256": "6af93eb4162851f548edd54d50b0e785ad8a605f0fe36ce9d820325891188fc3",
+      "artSha256": "92a888773a415b35510aca64ef6419ad3c45185fc71840d52750902b41a350ae",
       "plainSha256": "ac628afc2fa1ac42c8bb8ae7c0cb972034645395eff9cec1a4cd96784d892a3f",
       "artEncrypted": true
     },
@@ -1378,7 +1378,7 @@
         }
       ],
       "artFile": "akshaya_tritiya_v1.ajart",
-      "artSha256": "6616d208c85fd80f4fd2215a33128e999b68b9b61a2f93388311d3ea9b9d5935",
+      "artSha256": "b0267003978130fefd234b8b672514469fb0d73cb767cfbbf2f5cc66dd8d7a50",
       "plainSha256": "3c07a63f4645489597b44983dd798d4d693df56f5f4f39f80a23097d94e60c8b",
       "artEncrypted": true
     },
@@ -1708,7 +1708,7 @@
         }
       ],
       "artFile": "gold_rate_royal_emerald_v1.ajart",
-      "artSha256": "f860ac06c9bfe8aa323f1605dac53f8f94c9afdc86fa492d67fe005c72ef95e0",
+      "artSha256": "aabe7eae7e8ea4c58003819f9ea851b6cb91120160a0d5904664d0885e538511",
       "plainSha256": "cbcb8efa290109e5a2f89f83612eba6f7dafa51089d54c17d9e5acb6e5734b6b",
       "artEncrypted": true
     },
@@ -2038,7 +2038,7 @@
         }
       ],
       "artFile": "gold_rate_crimson_heritage_v1.ajart",
-      "artSha256": "104a299065a9ef2ac7c1c76332b7ebb951fcba38366d7747b48b694a63b9d68f",
+      "artSha256": "94de5bdc42988df698a5ec728e71663ea0e1d4d36048fe4837fe94023466941e",
       "plainSha256": "889a13fd5bf6bba49d78e0dcda7b4a991faba54ce410c22ebd5de97528c02356",
       "artEncrypted": true
     },
@@ -2368,7 +2368,7 @@
         }
       ],
       "artFile": "gold_rate_champagne_studio_v1.ajart",
-      "artSha256": "01c07e7deda8421f323db51d56f7f92912d88bada7bfb7fc6a24ab0343fa523f",
+      "artSha256": "4105fef2f468b9f3a850ca0d8295af53f810f37e2b408d35386224ba7c13a518",
       "plainSha256": "33ec3f45bf47dbf277087a8d4192b582c532db5281c61399d3bdf3ba8f394c2b",
       "artEncrypted": true
     },
@@ -2396,9 +2396,9 @@
           "kind": "lockup",
           "name": "Shop lockup",
           "rect": [
-            505,
+            534,
             110,
-            470,
+            456,
             275
           ],
           "align": 132,
@@ -2418,7 +2418,7 @@
           "radius": 2,
           "px": 2,
           "rect": [
-            620,
+            642,
             408,
             240,
             4
@@ -2430,9 +2430,9 @@
           "name": "Tagline",
           "text": "WEDDING SEASON PRIVILEGE",
           "rect": [
-            500,
+            528,
             438,
-            480,
+            468,
             36
           ],
           "align": 132,
@@ -2448,9 +2448,9 @@
           "name": "Offer Headline",
           "text": "Flat 50% OFF\non Making",
           "rect": [
-            492,
+            522,
             488,
-            496,
+            480,
             196
           ],
           "align": 132,
@@ -2466,9 +2466,9 @@
           "name": "Details",
           "text": "Valid on 916 BIS Hallmarked gold & bridal collections.",
           "rect": [
-            498,
+            532,
             702,
-            484,
+            460,
             130
           ],
           "align": 132,
@@ -2483,7 +2483,7 @@
           "name": "Button Label",
           "text": "VISIT SHOWROOM",
           "rect": [
-            595,
+            617,
             862,
             290,
             56
@@ -2528,7 +2528,7 @@
         }
       ],
       "artFile": "offer_ruby_velvet_v1.ajart",
-      "artSha256": "9332e4726ffe17126ce77ebe6facd446ba2691edb43b973ad06fee2d102bc06b",
+      "artSha256": "d892d54d1b7aa7cc30c4af92e7e831a0e15a8ea27d15f654e9406703df7dff9c",
       "plainSha256": "b03b53bfe8ac8ab3d72cccd962417e368ca1850df5208cb292eb1a4723ff8633",
       "artEncrypted": true
     },
@@ -2536,7 +2536,7 @@
       "schema": 1,
       "id": "remote_offer_midnight_diamond_v1_2x3",
       "family": "remote_offer_midnight_diamond_v1",
-      "title": "Midnight Sapphire Diamond Offer",
+      "title": "Midnight Diamond Offer",
       "subtitle": "Haute-joaillerie navy velvet with solitaire diamond suite",
       "category": "Scheme / Offer",
       "ratio": "2:3",
@@ -2556,9 +2556,9 @@
           "kind": "lockup",
           "name": "Shop lockup",
           "rect": [
-            505,
+            534,
             110,
-            470,
+            456,
             275
           ],
           "align": 132,
@@ -2578,7 +2578,7 @@
           "radius": 2,
           "px": 2,
           "rect": [
-            620,
+            642,
             408,
             240,
             4
@@ -2590,9 +2590,9 @@
           "name": "Tagline",
           "text": "CERTIFIED DIAMONDS",
           "rect": [
-            500,
+            528,
             438,
-            480,
+            468,
             36
           ],
           "align": 132,
@@ -2608,9 +2608,9 @@
           "name": "Offer Headline",
           "text": "Up to 25% OFF\nOn Diamonds",
           "rect": [
-            492,
+            522,
             488,
-            496,
+            480,
             196
           ],
           "align": 132,
@@ -2626,9 +2626,9 @@
           "name": "Details",
           "text": "IGI certified solitaire & natural diamond jewellery.",
           "rect": [
-            498,
+            532,
             702,
-            484,
+            460,
             130
           ],
           "align": 132,
@@ -2643,7 +2643,7 @@
           "name": "Button Label",
           "text": "EXPLORE NOW",
           "rect": [
-            595,
+            617,
             862,
             290,
             56
@@ -2688,7 +2688,7 @@
         }
       ],
       "artFile": "offer_midnight_diamond_v1.ajart",
-      "artSha256": "818f2bcdb16e7941f7b73268d8cc6104f4bf7738e0d8472ffcb1b5cbd69d45af",
+      "artSha256": "091ea81b7e68bd0f18649d067fb6ba80d292527d59d40c0cd36455f727d9d8f6",
       "plainSha256": "2ed632f2390b8fdbdf5886c978b185e584ccad99e8617fa07985da8a8c467b7c",
       "artEncrypted": true
     },
@@ -2716,9 +2716,9 @@
           "kind": "lockup",
           "name": "Shop lockup",
           "rect": [
-            505,
+            534,
             110,
-            470,
+            456,
             275
           ],
           "align": 132,
@@ -2738,7 +2738,7 @@
           "radius": 2,
           "px": 2,
           "rect": [
-            620,
+            642,
             408,
             240,
             4
@@ -2750,9 +2750,9 @@
           "name": "Tagline",
           "text": "LIMITED TIME PRIVILEGE",
           "rect": [
-            500,
+            528,
             438,
-            480,
+            468,
             36
           ],
           "align": 132,
@@ -2768,9 +2768,9 @@
           "name": "Offer Headline",
           "text": "0% Making\nCharges",
           "rect": [
-            492,
+            522,
             488,
-            496,
+            480,
             196
           ],
           "align": 132,
@@ -2786,9 +2786,9 @@
           "name": "Details",
           "text": "Zero making charges on select 22K gold & bridal designs.",
           "rect": [
-            498,
+            532,
             702,
-            484,
+            460,
             130
           ],
           "align": 132,
@@ -2803,7 +2803,7 @@
           "name": "Button Label",
           "text": "BOOK YOUR VISIT",
           "rect": [
-            595,
+            617,
             862,
             290,
             56
@@ -2848,7 +2848,7 @@
         }
       ],
       "artFile": "offer_pastel_blush_v1.ajart",
-      "artSha256": "b7447c39058b3760690ab2fb09814476359f97dd7f63dc0604e2b333a1e8c264",
+      "artSha256": "a38b58f9ae2688cad6725908d0f6d0902906e25749530282758ebd64128b79ba",
       "plainSha256": "a1b74b72f0bd6ca541abe8c355bf0fe47701f656f0c697ecd53e945f30601821",
       "artEncrypted": true
     },
@@ -2921,7 +2921,7 @@
         }
       ],
       "artFile": "gudi_padwa_heritage_v1.ajart",
-      "artSha256": "0204839c7fe719e4073448ffa21257013bfaf15580f4358ce13dd962e37d77b6",
+      "artSha256": "0534d97e2ab7233d6f10a96333f83fafac48d3fa311f624009d4d849006c8800",
       "plainSha256": "ad602ec830c0ceb72008b35527bd693e13eb0d6556ad7244532b493f771d1e2d",
       "artEncrypted": true
     },
@@ -2994,7 +2994,7 @@
         }
       ],
       "artFile": "raksha_bandhan_silk_v1.ajart",
-      "artSha256": "a15aba86c3705985c01e13e3fe3f509df67a7d600bb4e09d15b1d22a1366e466",
+      "artSha256": "36f8ef665022fe45028c684dc1973d2cb42e7fe5f14c0ef23075dd8f8adf80df",
       "plainSha256": "09ae68fa37ec6ed89ff1e61a1b30a5675010eef3931a1dfa49579bbcb7d2e206",
       "artEncrypted": true
     },
@@ -3067,7 +3067,7 @@
         }
       ],
       "artFile": "navratri_pichwai_v1.ajart",
-      "artSha256": "6e0b557435ae861e969768fca86fd584c2b5cba757ea708c8b100a6892e57bc9",
+      "artSha256": "56b255812cdf02c4ccad9f3c40d11f05da04c703a65adc98faaba002e123cc6a",
       "plainSha256": "66083d4f4b25206d27bb3cca04bdb05bed59e2e1295b0713ac3e03fc0a1d00ab",
       "artEncrypted": true
     },
@@ -3140,7 +3140,7 @@
         }
       ],
       "artFile": "diamond_solitaire_noir_v1.ajart",
-      "artSha256": "170abd968cd0dcdbf6dd84b1502ef585ec6732706275b1db800a8b1cf29b5d6e",
+      "artSha256": "c422c1ba5bbc246c78d737307ef38ae8d2dd609e23e1f9e6a4d08812cb8517ca",
       "plainSha256": "c7e119a3b608d923f17b668bf55ac077fe07a756e9a17c5290148ae540863f0c",
       "artEncrypted": true
     }

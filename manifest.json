@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "app": "AnilJewellers",
-  "version": "1.5.33",
+  "version": "1.5.34",
   "channel": "stable",
   "arch": "x64",
-  "released_at": "2026-12-26T03:52:04Z",
+  "released_at": "2026-12-26T04:35:32Z",
   "min_version": "",
   "mandatory": false,
   "rollout": 100,
-  "notes": "Redesigned Poster Atelier Marketplace UI, purged 14 low-quality legacy templates, and launched luxury universal Gold Rate boards, Bridal Showcase, Gold Savings Scheme, Festive Offer, and Akshaya Tritiya posters.",
+  "notes": "Prettier Poster Atelier Marketplace (removed black custom card, full-height preview without whitespace), fixed Logo & Marks toggle grid and Fine-Tune arrows, added 1-click Offer Preset system with custom saved presets, and launched 10 new multi-style WhatsApp-optimized Gold Rate, Offer, Festival & Diamond posters (22 total).",
   "payload": {
     "kind": "ajpkg",
     "urls": [
-      "https://raw.githubusercontent.com/sarunoalt002-debug/aniljewellers-updates/main/AnilJewellers-1.5.33.ajpkg"
+      "https://raw.githubusercontent.com/sarunoalt002-debug/aniljewellers-updates/main/AnilJewellers-1.5.34.ajpkg"
     ],
-    "size": 32720248,
-    "sha256": "51f3a2ed720a7adfba1066798eba0f88a238b286956002662bd3d3bba0558d73",
+    "size": 32736296,
+    "sha256": "57aee36326eb892e0edbf4a352be60be9a0617bb5fad1be4e2001d023bf62849",
     "files": [
       {
         "path": "AnilJewellers.exe",
-        "sha256": "5f51dbcf985139d23494c278a30913bddfc889c9136302fc12cae5efb786b6d2",
-        "size": 51711488
+        "sha256": "116ef2de104c19cf3f3a8715899f097871591f122a321949dd9a34a138d35586",
+        "size": 51738624
       }
     ]
   }
