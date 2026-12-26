@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "app": "AnilJewellers",
-  "version": "1.5.29",
+  "version": "1.5.30",
   "channel": "stable",
   "arch": "x64",
-  "released_at": "2026-12-26T00:39:39Z",
+  "released_at": "2026-12-26T01:37:56Z",
   "min_version": "",
   "mandatory": false,
   "rollout": 100,
-  "notes": "Handcrafted HiDPI Sunlit Ivory Atelier login opening with engraved editorial framing, handmade cotton-rag texture, and personalized jeweller emblem, plus fixed first-boot card overlap glitch.",
+  "notes": "Fixed transparent Phone Inbox icon; unified 4-button billing row controlled by Save Bills switch in Settings; crisp HiDPI vector icons in Admin Hub; redesigned Admin Review (with 5 Admin Tools + live stock check), Bill History & GST (warm ivory + WhatsApp PDF), Transaction Log, and Audit Mode (gracefully pauses bill cross-checks when Save Bills is OFF).",
   "payload": {
     "kind": "ajpkg",
     "urls": [
-      "https://raw.githubusercontent.com/sarunoalt002-debug/aniljewellers-updates/main/AnilJewellers-1.5.29.ajpkg"
+      "https://raw.githubusercontent.com/sarunoalt002-debug/aniljewellers-updates/main/AnilJewellers-1.5.30.ajpkg"
     ],
-    "size": 32688568,
-    "sha256": "ec595aecd7df92bfbfb7cb36b77020ddfe869f7957b51a499ff19d0c15813900",
+    "size": 32714936,
+    "sha256": "bfc45f25d492fd05363a09bf84e869b3ead449e4177ce786dd9e9c9b0fb2927e",
     "files": [
       {
         "path": "AnilJewellers.exe",
-        "sha256": "ebfaaf26b260ac56d0f7cfbecdf1665ee219f3411fa083c899c2846950b32015",
-        "size": 51578368
+        "sha256": "602f0c5f4d5fde19a45aef085b3f25a96e440640f9d4eeb9ee2a99f6f2777bb2",
+        "size": 51687424
       }
     ]
   }
