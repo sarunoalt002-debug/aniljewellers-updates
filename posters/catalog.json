@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 6,
-  "updated": "2026-12-26T04:35:24Z",
+  "version": 7,
+  "updated": "2026-12-26T04:42:18Z",
   "categories": [],
   "templates": [
     {
@@ -2396,9 +2396,9 @@
           "kind": "lockup",
           "name": "Shop lockup",
           "rect": [
-            534,
-            110,
-            456,
+            553,
+            165,
+            440,
             275
           ],
           "align": 132,
@@ -2418,9 +2418,9 @@
           "radius": 2,
           "px": 2,
           "rect": [
-            642,
-            408,
-            240,
+            673,
+            470,
+            200,
             4
           ]
         },
@@ -2430,9 +2430,9 @@
           "name": "Tagline",
           "text": "WEDDING SEASON PRIVILEGE",
           "rect": [
-            528,
-            438,
-            468,
+            553,
+            506,
+            440,
             36
           ],
           "align": 132,
@@ -2448,10 +2448,10 @@
           "name": "Offer Headline",
           "text": "Flat 50% OFF\non Making",
           "rect": [
-            522,
-            488,
-            480,
-            196
+            549,
+            564,
+            448,
+            210
           ],
           "align": 132,
           "family": "Playfair Display",
@@ -2466,10 +2466,10 @@
           "name": "Details",
           "text": "Valid on 916 BIS Hallmarked gold & bridal collections.",
           "rect": [
-            532,
-            702,
-            460,
-            130
+            557,
+            800,
+            432,
+            136
           ],
           "align": 132,
           "family": "Poppins",
@@ -2483,10 +2483,10 @@
           "name": "Button Label",
           "text": "VISIT SHOWROOM",
           "rect": [
-            617,
-            862,
+            628,
+            970,
             290,
-            56
+            58
           ],
           "align": 132,
           "family": "Montserrat",
@@ -2556,9 +2556,9 @@
           "kind": "lockup",
           "name": "Shop lockup",
           "rect": [
-            534,
-            110,
-            456,
+            560,
+            165,
+            440,
             275
           ],
           "align": 132,
@@ -2578,9 +2578,9 @@
           "radius": 2,
           "px": 2,
           "rect": [
-            642,
-            408,
-            240,
+            680,
+            470,
+            200,
             4
           ]
         },
@@ -2590,9 +2590,9 @@
           "name": "Tagline",
           "text": "CERTIFIED DIAMONDS",
           "rect": [
-            528,
-            438,
-            468,
+            560,
+            506,
+            440,
             36
           ],
           "align": 132,
@@ -2608,10 +2608,10 @@
           "name": "Offer Headline",
           "text": "Up to 25% OFF\nOn Diamonds",
           "rect": [
-            522,
-            488,
-            480,
-            196
+            556,
+            564,
+            448,
+            210
           ],
           "align": 132,
           "family": "Playfair Display",
@@ -2626,10 +2626,10 @@
           "name": "Details",
           "text": "IGI certified solitaire & natural diamond jewellery.",
           "rect": [
-            532,
-            702,
-            460,
-            130
+            564,
+            800,
+            432,
+            136
           ],
           "align": 132,
           "family": "Poppins",
@@ -2643,10 +2643,10 @@
           "name": "Button Label",
           "text": "EXPLORE NOW",
           "rect": [
-            617,
-            862,
+            635,
+            970,
             290,
-            56
+            58
           ],
           "align": 132,
           "family": "Montserrat",
@@ -2716,9 +2716,9 @@
           "kind": "lockup",
           "name": "Shop lockup",
           "rect": [
-            534,
-            110,
-            456,
+            548,
+            170,
+            440,
             275
           ],
           "align": 132,
@@ -2738,9 +2738,9 @@
           "radius": 2,
           "px": 2,
           "rect": [
-            642,
-            408,
-            240,
+            668,
+            476,
+            200,
             4
           ]
         },
@@ -2750,9 +2750,9 @@
           "name": "Tagline",
           "text": "LIMITED TIME PRIVILEGE",
           "rect": [
-            528,
-            438,
-            468,
+            548,
+            514,
+            440,
             36
           ],
           "align": 132,
@@ -2768,10 +2768,10 @@
           "name": "Offer Headline",
           "text": "0% Making\nCharges",
           "rect": [
-            522,
-            488,
-            480,
-            196
+            544,
+            574,
+            448,
+            210
           ],
           "align": 132,
           "family": "Playfair Display",
@@ -2786,10 +2786,10 @@
           "name": "Details",
           "text": "Zero making charges on select 22K gold & bridal designs.",
           "rect": [
-            532,
-            702,
-            460,
-            130
+            552,
+            812,
+            432,
+            136
           ],
           "align": 132,
           "family": "Poppins",
@@ -2803,10 +2803,10 @@
           "name": "Button Label",
           "text": "BOOK YOUR VISIT",
           "rect": [
-            617,
-            862,
+            623,
+            982,
             290,
-            56
+            58
           ],
           "align": 132,
           "family": "Montserrat",
@@ -2825,9 +2825,9 @@
           "px": 0,
           "rect": [
             0,
-            1388,
+            1372,
             1024,
-            148
+            164
           ]
         },
         {
@@ -2836,9 +2836,9 @@
           "name": "Store rows",
           "rect": [
             0,
-            1401,
+            1392,
             1024,
-            123
+            128
           ],
           "align": 132,
           "bold": 1,
