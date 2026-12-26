@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "app": "AnilJewellers",
-  "version": "1.5.31",
+  "version": "1.5.32",
   "channel": "stable",
   "arch": "x64",
-  "released_at": "2026-12-26T02:11:29Z",
+  "released_at": "2026-12-26T02:56:09Z",
   "min_version": "",
   "mandatory": false,
   "rollout": 100,
-  "notes": "Redesigned Audit Mode into 2 instant tabs (Shop Health & Checks side-by-side + Weight Audit with zero COM-port freeze); removed Bill Saving pill from Admin Hub; fixed Settings Backup card height/borders; improved Delete Barcode button contrast & help guide; organized all 699 Marathi categories into 22 Gold/Silver parents and 568 deduplicated subcategories.",
+  "notes": "Removed Bill Saving off banners across admin screens, added Admin-locked Accessories Only mode (wired/Bluetooth scale + scanner gun) in Audit Mode, and redesigned the Poster Designer side panel & Owner Template Studio.",
   "payload": {
     "kind": "ajpkg",
     "urls": [
-      "https://raw.githubusercontent.com/sarunoalt002-debug/aniljewellers-updates/main/AnilJewellers-1.5.31.ajpkg"
+      "https://raw.githubusercontent.com/sarunoalt002-debug/aniljewellers-updates/main/AnilJewellers-1.5.32.ajpkg"
     ],
-    "size": 32715624,
-    "sha256": "be5edc827eef85ce574d3ed44d50bf0a5da319477175e5369711e8606ea07236",
+    "size": 32717912,
+    "sha256": "61e8b21338d2f9b3d725dbbf00a3b1dfa9eeb04375f7bb1cac7338b53c79fcf2",
     "files": [
       {
         "path": "AnilJewellers.exe",
-        "sha256": "e53f8e3f9921c2df4d79aed8db5616b13161bee34989091d913c8df6bcb05608",
-        "size": 51693568
+        "sha256": "25f0bcf3efeee6f645a5d10149bfa01c6942eeb56ac25045817b9198117b4506",
+        "size": 51706368
       }
     ]
   }
