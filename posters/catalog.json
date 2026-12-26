@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 8,
-  "updated": "2026-12-26T14:40:07Z",
+  "version": 9,
+  "updated": "2026-12-26T15:36:05Z",
   "categories": [],
   "templates": [
     {
@@ -4432,6 +4432,3376 @@
       "artFile": "eid_crescent_chandbali_v1.ajart",
       "artSha256": "8fbc7a91bf01d5e220af45d6622305a7401353f3e904b6dbcbea0cfb17f58ca9",
       "plainSha256": "ab4331d7196d89e134370d98f5553e8907dffdc637aad49f4034fc57e32088f1",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_mahashivratri_rudra_v1_2x3",
+      "family": "remote_mahashivratri_rudra_v1",
+      "title": "Mahashivratri Sacred Mist",
+      "subtitle": "Moonlit temple stone, bilva leaves, rudraksha & pure silver",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:mahashivratri_rudra_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            42,
+            600,
+            210
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#F5F7FB",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#C7D2E3",
+          "border": "#C7D2E3",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            412,
+            266,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "HAR HAR MAHADEV",
+          "rect": [
+            112,
+            290,
+            800,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 20,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#C7D8F2"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Sacred Grace of\nMahashivratri",
+          "rect": [
+            92,
+            338,
+            840,
+            178
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 66,
+          "bold": 1,
+          "ink": "#FFFFFF",
+          "lineGap": 1.06
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Celebrate the divine night with pure silver & 916 gold.",
+          "rect": [
+            132,
+            526,
+            760,
+            86
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 23,
+          "ink": "#D8E0EC",
+          "lineGap": 1.34
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "EXPLORE SACRED",
+          "rect": [
+            342,
+            636,
+            340,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#E8EDF5",
+          "ink": "#0C1422"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "mahashivratri_rudra_v1.ajart",
+      "artSha256": "c98aee6b9117d5043fc07e98c390a552ba2c21373c9e5df36e6c5399f3a48c6a",
+      "plainSha256": "8035918779c00adb96b6848495f4596daefde9583920d48807f894e20b0408fb",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_ram_navami_ayodhya_v1_2x3",
+      "family": "remote_ram_navami_ayodhya_v1",
+      "title": "Ram Navami Royal Sandstone",
+      "subtitle": "Carved temple sandstone pillars, brass diya & 22K gold haram",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:ram_navami_ayodhya_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            222,
+            44,
+            580,
+            206
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 42,
+          "linePx2": 19,
+          "linePx3": 19,
+          "ink": "#FFF6E6",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#F2C46D",
+          "border": "#F2C46D",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            422,
+            264,
+            180,
+            3
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "JAI SHRI RAM",
+          "rect": [
+            152,
+            286,
+            720,
+            32
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 19,
+          "spacing": 2.8,
+          "bold": 1,
+          "ink": "#FFE099"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Auspicious Blessings\nof Ram Navami",
+          "rect": [
+            152,
+            332,
+            720,
+            174
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 62,
+          "bold": 1,
+          "ink": "#FFFFFF",
+          "lineGap": 1.06
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Mark sacred new beginnings with 916 BIS Hallmarked gold.",
+          "rect": [
+            162,
+            518,
+            700,
+            82
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 22,
+          "ink": "#FBE9D4",
+          "lineGap": 1.32
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "SHOP AUSPICIOUS",
+          "rect": [
+            347,
+            620,
+            330,
+            56
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#F2C46D",
+          "ink": "#3D1106"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "ram_navami_ayodhya_v1.ajart",
+      "artSha256": "698465000d5ac35f05f2935705b084445d8b87c7e15d051628dbd5556c896ce9",
+      "plainSha256": "151e73694e6c22c6ee8eddd898da5cb6d33e27f71f7e311dba03a4941064f42e",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_janmashtami_peacock_v1_2x3",
+      "family": "remote_janmashtami_peacock_v1",
+      "title": "Janmashtami Peacock Pichwai",
+      "subtitle": "Nathdwara Pichwai gold foliage, bansuri & emerald necklace",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:janmashtami_peacock_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            542,
+            150,
+            446,
+            260
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 42,
+          "linePx2": 19,
+          "linePx3": 19,
+          "ink": "#FFF7E8",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#E2BD6B",
+          "border": "#E2BD6B",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            665,
+            438,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "SHUBH JANMASHTAMI",
+          "rect": [
+            542,
+            474,
+            446,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 18,
+          "spacing": 2.4,
+          "bold": 1,
+          "ink": "#F5D482"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Divine Charm\nof Krishna",
+          "rect": [
+            542,
+            526,
+            446,
+            200
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 60,
+          "bold": 1,
+          "ink": "#FFFFFF",
+          "lineGap": 1.08
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Handcrafted peacock & flute inspired 22K heritage jewellery.",
+          "rect": [
+            550,
+            746,
+            430,
+            130
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 22,
+          "ink": "#D7E8EB",
+          "lineGap": 1.35
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "VIEW COLLECTION",
+          "rect": [
+            615,
+            902,
+            300,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#E2BD6B",
+          "ink": "#05212F"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "janmashtami_peacock_v1.ajart",
+      "artSha256": "a0d99101170419173675fd7541be512ef831a4674f4ae3b813324ae0d2a818a3",
+      "plainSha256": "74f6d62d89ebc97f7df5bfcc434ca2a213ce6a86970ad33a998651109b36d2b3",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_hanuman_jayanti_sindoor_v1_2x3",
+      "family": "remote_hanuman_jayanti_sindoor_v1",
+      "title": "Hanuman Jayanti Sindoor Brass",
+      "subtitle": "Deep sindoor-crimson velvet, bold 22K gada kada & chain",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:hanuman_jayanti_sindoor_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            42,
+            600,
+            210
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#FFF5E4",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#E6B95E",
+          "border": "#E6B95E",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            412,
+            266,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "SHUBH HANUMAN JAYANTI",
+          "rect": [
+            112,
+            290,
+            800,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 20,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#F8CE78"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Strength, Faith\n& Timeless Gold",
+          "rect": [
+            92,
+            338,
+            840,
+            178
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 66,
+          "bold": 1,
+          "ink": "#FFFFFF",
+          "lineGap": 1.06
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Bold 22K kadas, chains & sacred pendants in 916 gold.",
+          "rect": [
+            132,
+            526,
+            760,
+            86
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 23,
+          "ink": "#F4DFD5",
+          "lineGap": 1.34
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "EXPLORE KADAS",
+          "rect": [
+            342,
+            636,
+            340,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#E6B95E",
+          "ink": "#330906"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "hanuman_jayanti_sindoor_v1.ajart",
+      "artSha256": "5f225e1041625de2f6c1e771ff5809e95210bfb38331790f89c0ae95461b3824",
+      "plainSha256": "bc05c9359be4efe596a8035c6c1539d30264fd054ca4f303a1ed2880708f7915",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_basant_panchami_lotus_v1_2x3",
+      "family": "remote_basant_panchami_lotus_v1",
+      "title": "Basant Panchami Ivory & Saffron",
+      "subtitle": "Sunlit alabaster gallery, white lotus & pearl-drop 22K gold",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:basant_panchami_lotus_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            42,
+            600,
+            210
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#231910",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#9A6216",
+          "border": "#9A6216",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            412,
+            266,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "SHUBH BASANT PANCHAMI",
+          "rect": [
+            112,
+            290,
+            800,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 20,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#8A4E0B"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Golden Glow of\nNew Beginnings",
+          "rect": [
+            92,
+            338,
+            840,
+            178
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 66,
+          "bold": 1,
+          "ink": "#231910",
+          "lineGap": 1.06
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Celebrate Saraswati Puja & auspicious Muhurat with 916 gold.",
+          "rect": [
+            132,
+            526,
+            760,
+            86
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 23,
+          "ink": "#4A3A2B",
+          "lineGap": 1.34
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "SHOP COLLECTION",
+          "rect": [
+            342,
+            636,
+            340,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#8A4E0B",
+          "ink": "#FFFFFF"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "basant_panchami_lotus_v1.ajart",
+      "artSha256": "5dc7f9db9ab97171ab89bbd091d949c456d4bb99cbb5b2bd45a6d38192c083c8",
+      "plainSha256": "10384d7fc70020eabd6cd9035a71069abd258ff470a1dd80f209df2048a57e82",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_durga_puja_alpona_v1_2x3",
+      "family": "remote_durga_puja_alpona_v1",
+      "title": "Durga Puja Shakti Alpona",
+      "subtitle": "Baluchari crimson silk, white Alpona borders & 22K Sitahar",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:durga_puja_alpona_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            222,
+            44,
+            580,
+            206
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 42,
+          "linePx2": 19,
+          "linePx3": 19,
+          "ink": "#FFF7EA",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#E4BA66",
+          "border": "#E4BA66",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            422,
+            264,
+            180,
+            3
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "SHUBHO DURGA PUJA",
+          "rect": [
+            152,
+            286,
+            720,
+            32
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 19,
+          "spacing": 2.8,
+          "bold": 1,
+          "ink": "#F7D380"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Radiant Grace\nof Shakti",
+          "rect": [
+            152,
+            332,
+            720,
+            174
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 62,
+          "bold": 1,
+          "ink": "#FFFFFF",
+          "lineGap": 1.06
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Celebrate Pujo with iconic 22K heritage gold & bridal heirlooms.",
+          "rect": [
+            162,
+            518,
+            700,
+            82
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 22,
+          "ink": "#F3E0E2",
+          "lineGap": 1.32
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "SHOP PUJO EDIT",
+          "rect": [
+            347,
+            620,
+            330,
+            56
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#E4BA66",
+          "ink": "#3E0810"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "durga_puja_alpona_v1.ajart",
+      "artSha256": "d50c65c7f0013dac4839cb2a2eebe41e8e1804d514d8934b10d273e1cd1c6708",
+      "plainSha256": "22cf4982296d822c0b06a364eb65a3ed1bf12859a7ef77898d7c0392a4de1cd3",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_onam_kasavu_gold_v1_2x3",
+      "family": "remote_onam_kasavu_gold_v1",
+      "title": "Onam Kasavu & Palakka Gold",
+      "subtitle": "Ivory Kerala Kasavu handloom, jasmine & Palakka gold",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:onam_kasavu_gold_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            36,
+            150,
+            444,
+            260
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 42,
+          "linePx2": 19,
+          "linePx3": 19,
+          "ink": "#0E3A26",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#9A7426",
+          "border": "#9A7426",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            158,
+            438,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "HAPPY ONAM",
+          "rect": [
+            36,
+            474,
+            444,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 18,
+          "spacing": 2.4,
+          "bold": 1,
+          "ink": "#0E3A26"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Golden Harvest\nof Kerala",
+          "rect": [
+            36,
+            526,
+            444,
+            200
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 60,
+          "bold": 1,
+          "ink": "#161B17",
+          "lineGap": 1.08
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Authentic Kasumala, Palakka & 916 hallmark gold collections.",
+          "rect": [
+            44,
+            746,
+            428,
+            130
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 22,
+          "ink": "#3A4038",
+          "lineGap": 1.35
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "EXPLORE ONAM",
+          "rect": [
+            108,
+            902,
+            300,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#0E3A26",
+          "ink": "#FFFFFF"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "onam_kasavu_gold_v1.ajart",
+      "artSha256": "89efe0fac481099b169e176b66d4b008495c8a34842b939dc11ff6d1701d5681",
+      "plainSha256": "057082e50b1474486e13848c65afa2b7c135c5ace77f4b51496417612f69f8a6",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_pongal_temple_gold_v1_2x3",
+      "family": "remote_pongal_temple_gold_v1",
+      "title": "Pongal Sunlit Kolam Gold",
+      "subtitle": "Peacock-green Kanjeevaram, brass Pongal pot & Mango Mala",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:pongal_temple_gold_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            26,
+            600,
+            186
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 40,
+          "linePx2": 18,
+          "linePx3": 18,
+          "ink": "#FFF7E6",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#E5BE67",
+          "border": "#E5BE67",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            412,
+            222,
+            200,
+            3
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "HAPPY PONGAL",
+          "rect": [
+            122,
+            240,
+            780,
+            30
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 18,
+          "spacing": 2.8,
+          "bold": 1,
+          "ink": "#F6D480"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Abundance in\nEvery Carat",
+          "rect": [
+            102,
+            280,
+            820,
+            160
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 60,
+          "bold": 1,
+          "ink": "#FFFFFF",
+          "lineGap": 1.05
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Celebrate Thai Pongal with traditional 22K South Indian gold.",
+          "rect": [
+            142,
+            448,
+            740,
+            76
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 21,
+          "ink": "#D8E8E2",
+          "lineGap": 1.3
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "SHOP FESTIVE",
+          "rect": [
+            347,
+            540,
+            330,
+            54
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 16,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#E5BE67",
+          "ink": "#0A2B24"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "pongal_temple_gold_v1.ajart",
+      "artSha256": "d7fc7c1649faa0e115c75f6f7f6d700c7083447f2e7b0ed8c2a087781b97d689",
+      "plainSha256": "a18105ef50b733994dc21a474f225eb7991bf5f6de9f2051a839cf0892d34c8c",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_ugadi_kalamkari_v1_2x3",
+      "family": "remote_ugadi_kalamkari_v1",
+      "title": "Ugadi Mango-Leaf Heritage",
+      "subtitle": "Hand-painted Kalamkari botanical & 22K Guttapusalu pearls",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:ugadi_kalamkari_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            542,
+            150,
+            446,
+            260
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 42,
+          "linePx2": 19,
+          "linePx3": 19,
+          "ink": "#FFF6E7",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#DCAA52",
+          "border": "#DCAA52",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            665,
+            438,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "HAPPY UGADI",
+          "rect": [
+            542,
+            474,
+            446,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 18,
+          "spacing": 2.4,
+          "bold": 1,
+          "ink": "#F2CB78"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "A Golden\nNew Year",
+          "rect": [
+            542,
+            526,
+            446,
+            200
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 60,
+          "bold": 1,
+          "ink": "#FFFFFF",
+          "lineGap": 1.08
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Welcome prosperity with timeless 916 BIS Hallmarked gold.",
+          "rect": [
+            550,
+            746,
+            430,
+            130
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 22,
+          "ink": "#EADFD4",
+          "lineGap": 1.35
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "VIEW NEW YEAR",
+          "rect": [
+            615,
+            902,
+            300,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#DCAA52",
+          "ink": "#221209"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "ugadi_kalamkari_v1.ajart",
+      "artSha256": "497efa0c3a8f6499af126248a13bc19c860b900c739afa1f7651ca80d24961d1",
+      "plainSha256": "725d71efde5c827d01c5b4c5cce71fa4a10d4f681335a84cb395ee2ee99aaa84",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_varalakshmi_vratam_v1_2x3",
+      "family": "remote_varalakshmi_vratam_v1",
+      "title": "Varalakshmi Sacred Gold",
+      "subtitle": "Royal magenta silk, Varalakshmi kalash & Lakshmi Kasu Mala",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:varalakshmi_vratam_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            26,
+            600,
+            186
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 40,
+          "linePx2": 18,
+          "linePx3": 18,
+          "ink": "#FFF6EB",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#E8BE6C",
+          "border": "#E8BE6C",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            412,
+            222,
+            200,
+            3
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "VARALAKSHMI VRATAM",
+          "rect": [
+            122,
+            240,
+            780,
+            30
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 18,
+          "spacing": 2.8,
+          "bold": 1,
+          "ink": "#F8D584"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Blessed by\nGoddess Lakshmi",
+          "rect": [
+            102,
+            280,
+            820,
+            160
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 60,
+          "bold": 1,
+          "ink": "#FFFFFF",
+          "lineGap": 1.05
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Auspicious 22K Lakshmi necklaces, coins & temple heirlooms.",
+          "rect": [
+            142,
+            448,
+            740,
+            76
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 21,
+          "ink": "#F0DDE6",
+          "lineGap": 1.3
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "SHOP LAKSHMI GOLD",
+          "rect": [
+            347,
+            540,
+            330,
+            54
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 16,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#E8BE6C",
+          "ink": "#380A22"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "varalakshmi_vratam_v1.ajart",
+      "artSha256": "7476d880e268dda4e70572422da728fb7179391749047bc0b77910961693e2aa",
+      "plainSha256": "53f6489ab210931b0a3434ba176fc36dec61c7ee653bd9d48333d3a9984a6c6a",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_karwa_chauth_moon_v1_2x3",
+      "family": "remote_karwa_chauth_moon_v1",
+      "title": "Karwa Chauth Moonlit Jharokha",
+      "subtitle": "Moonlit Rajasthani jharokha, brass channi & bridal mangalsutra",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:karwa_chauth_moon_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            222,
+            44,
+            580,
+            206
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 42,
+          "linePx2": 19,
+          "linePx3": 19,
+          "ink": "#FFF7EA",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#DFB768",
+          "border": "#DFB768",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            422,
+            264,
+            180,
+            3
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "SHUBH KARWA CHAUTH",
+          "rect": [
+            152,
+            286,
+            720,
+            32
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 19,
+          "spacing": 2.8,
+          "bold": 1,
+          "ink": "#F4D182"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Timeless Love\nUnder The Moon",
+          "rect": [
+            152,
+            332,
+            720,
+            174
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 62,
+          "bold": 1,
+          "ink": "#FFFFFF",
+          "lineGap": 1.06
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Gift 916 hallmarked bridal bangles, mangalsutras & solitaires.",
+          "rect": [
+            162,
+            518,
+            700,
+            82
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 22,
+          "ink": "#D8DFED",
+          "lineGap": 1.32
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "GIFT HER GOLD",
+          "rect": [
+            347,
+            620,
+            330,
+            56
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#DFB768",
+          "ink": "#10162D"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "karwa_chauth_moon_v1.ajart",
+      "artSha256": "2e544cf26fad64afbf4fe048df86837145e0108291b627051984f4aaaa9988f3",
+      "plainSha256": "e146442687043c76dec1ae6024c236b111e2144a2b9155dbebc22e1cf2a448e2",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_hariyali_teej_emerald_v1_2x3",
+      "family": "remote_hariyali_teej_emerald_v1",
+      "title": "Hariyali Teej Leheriya Silk",
+      "subtitle": "Monsoon jade-emerald silk, Meenakari Kundan jhumkas & nath",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:hariyali_teej_emerald_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            42,
+            600,
+            210
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#FFF8EA",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#E5BE6B",
+          "border": "#E5BE6B",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            412,
+            266,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "SHUBH HARIYALI TEEJ",
+          "rect": [
+            112,
+            290,
+            800,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 20,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#F6D484"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Monsoon Glow in\nGold & Meenakari",
+          "rect": [
+            92,
+            338,
+            840,
+            178
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 66,
+          "bold": 1,
+          "ink": "#FFFFFF",
+          "lineGap": 1.06
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Handcrafted Kundan, Meenakari & 22K gold festive jewellery.",
+          "rect": [
+            132,
+            526,
+            760,
+            86
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 23,
+          "ink": "#D6E8E2",
+          "lineGap": 1.34
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "SHOP TEEJ EDIT",
+          "rect": [
+            342,
+            636,
+            340,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#E5BE6B",
+          "ink": "#082C22"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "hariyali_teej_emerald_v1.ajart",
+      "artSha256": "f48e87395699cfbc944a5e61c0e4248b8f9a91520d2272f8cec72a9bbea32be9",
+      "plainSha256": "93af1d9a1e3dbc22b6f0e2fbbe10867dadce66479764c479111f3edc8731178a",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_chhath_puja_surya_v1_2x3",
+      "family": "remote_chhath_puja_surya_v1",
+      "title": "Chhath Puja Surya Dusk",
+      "subtitle": "Golden-hour riverside ghat dusk, clay diyas & sun-motif gold",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:chhath_puja_surya_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            42,
+            600,
+            210
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#FFF6E6",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#F0BE64",
+          "border": "#F0BE64",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            412,
+            266,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "SHUBH CHHATH PUJA",
+          "rect": [
+            112,
+            290,
+            800,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 20,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#FFD584"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Radiant Blessings\nof Surya Dev",
+          "rect": [
+            92,
+            338,
+            840,
+            178
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 66,
+          "bold": 1,
+          "ink": "#FFFFFF",
+          "lineGap": 1.06
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Celebrate pure devotion with 916 BIS Hallmarked gold.",
+          "rect": [
+            132,
+            526,
+            760,
+            86
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 23,
+          "ink": "#EBE3D8",
+          "lineGap": 1.34
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "EXPLORE FESTIVE",
+          "rect": [
+            342,
+            636,
+            340,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#F0BE64",
+          "ink": "#171B2C"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "chhath_puja_surya_v1.ajart",
+      "artSha256": "20d1e3008feac17211c6b2715619e55ae42bbb05a99bd4236ab9837a4225111c",
+      "plainSha256": "4940df273ab4cf5d5e8daf3302e4293200d90b9040c7cc9252ebee38030ec52f",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_holi_gulal_botanical_v1_2x3",
+      "family": "remote_holi_gulal_botanical_v1",
+      "title": "Holi Pastel Gulal & Polki",
+      "subtitle": "Parisian white gallery molding, pastel gulal & Polki earrings",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:holi_gulal_botanical_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            42,
+            600,
+            210
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#2D1125",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#8B2F52",
+          "border": "#8B2F52",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            412,
+            266,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "HAPPY HOLI",
+          "rect": [
+            112,
+            290,
+            800,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 20,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#8B2F52"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "A Spectrum of\nPrecious Joy",
+          "rect": [
+            92,
+            338,
+            840,
+            178
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 66,
+          "bold": 1,
+          "ink": "#2D1125",
+          "lineGap": 1.06
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Celebrate the festival of colours with Polki & 22K gold.",
+          "rect": [
+            132,
+            526,
+            760,
+            86
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 23,
+          "ink": "#4D3242",
+          "lineGap": 1.34
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "SHOP COLOUR EDIT",
+          "rect": [
+            342,
+            636,
+            340,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#7E2448",
+          "ink": "#FFFFFF"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "holi_gulal_botanical_v1.ajart",
+      "artSha256": "8c258d493b754a0ef34146b10de9d49184f8dca9437bc64a5c79998a20aadd21",
+      "plainSha256": "235d3b71269d448562605f096ee72e4906c804a730553e1342ec2dcb827db585",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_bhai_dooj_gifting_v1_2x3",
+      "family": "remote_bhai_dooj_gifting_v1",
+      "title": "Bhai Dooj Silk Tilak Box",
+      "subtitle": "Rosewood-burgundy silk, gift box diamond pendant & tilak thali",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:bhai_dooj_gifting_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            542,
+            150,
+            446,
+            260
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 42,
+          "linePx2": 19,
+          "linePx3": 19,
+          "ink": "#FFF6EA",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#E2B565",
+          "border": "#E2B565",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            665,
+            438,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "SHUBH BHAI DOOJ",
+          "rect": [
+            542,
+            474,
+            446,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 18,
+          "spacing": 2.4,
+          "bold": 1,
+          "ink": "#F4CE80"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "A Precious Gift\nFor Your Bond",
+          "rect": [
+            542,
+            526,
+            446,
+            200
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 60,
+          "bold": 1,
+          "ink": "#FFFFFF",
+          "lineGap": 1.08
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Delicate 22K gold pendants, rings & certified diamond gifts.",
+          "rect": [
+            550,
+            746,
+            430,
+            130
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 22,
+          "ink": "#EFE0E2",
+          "lineGap": 1.35
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "SHOP GIFTING",
+          "rect": [
+            615,
+            902,
+            300,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#E2B565",
+          "ink": "#320D16"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "bhai_dooj_gifting_v1.ajart",
+      "artSha256": "7325bde859502e9b1b4ddc4f26c48a82fa17440eabaa95e2bdef9b01fd80e9ef",
+      "plainSha256": "fa72c6ab059e01a478f99e998d203d2ded2b97d44859c5baddd67bfe29cfd5b5",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_vivah_muhurat_palace_v1_2x3",
+      "family": "remote_vivah_muhurat_palace_v1",
+      "title": "Shubh Vivah Bridal Trousseau",
+      "subtitle": "Palace vermilion velvet, 22K Rani Haar, matha patti & nath",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:vivah_muhurat_palace_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            26,
+            600,
+            186
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 40,
+          "linePx2": 18,
+          "linePx3": 18,
+          "ink": "#FFF6E8",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#E6BA63",
+          "border": "#E6BA63",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            412,
+            222,
+            200,
+            3
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "SHUBH VIVAH MUHURAT",
+          "rect": [
+            122,
+            240,
+            780,
+            30
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 18,
+          "spacing": 2.8,
+          "bold": 1,
+          "ink": "#F6D17E"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Heirlooms For\nHer Big Day",
+          "rect": [
+            102,
+            280,
+            820,
+            160
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 60,
+          "bold": 1,
+          "ink": "#FFFFFF",
+          "lineGap": 1.05
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Complete 916 BIS Hallmarked bridal trousseaus & custom sets.",
+          "rect": [
+            142,
+            448,
+            740,
+            76
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 21,
+          "ink": "#F2DFE0",
+          "lineGap": 1.3
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "BOOK BRIDAL VISIT",
+          "rect": [
+            347,
+            540,
+            330,
+            54
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 16,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#E6BA63",
+          "ink": "#2F0B0E"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "vivah_muhurat_palace_v1.ajart",
+      "artSha256": "17119f34a8680e6a0e8164e2b675fa00cec73da676dc08ebc0c9c10612816300",
+      "plainSha256": "ae258c2f2a475946175c4da2fae66a1d2ff3bc0d4881a93cdcc82aa1c6849400",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_showcase_temple_jhumkas_v1_2x3",
+      "family": "remote_showcase_temple_jhumkas_v1",
+      "title": "Royal Temple Jhumkas",
+      "subtitle": "Fluted espresso-bronze gallery & 22K Kempu ruby temple jhumkas",
+      "category": "Product Showcase",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:showcase_temple_jhumkas_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            42,
+            600,
+            210
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#FFF7E9",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#DFAF5C",
+          "border": "#DFAF5C",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            412,
+            266,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "HERITAGE EARRINGS",
+          "rect": [
+            112,
+            290,
+            800,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 20,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#F2CB7D"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Sculpted 22K\nTemple Jhumkas",
+          "rect": [
+            92,
+            338,
+            840,
+            178
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 66,
+          "bold": 1,
+          "ink": "#FFFFFF",
+          "lineGap": 1.06
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Handcrafted nakshi jhumkas & chandbalis in 916 pure gold.",
+          "rect": [
+            132,
+            526,
+            760,
+            86
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 23,
+          "ink": "#E8DFD6",
+          "lineGap": 1.34
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "EXPLORE EARRINGS",
+          "rect": [
+            342,
+            636,
+            340,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#DFAF5C",
+          "ink": "#1E140E"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "showcase_temple_jhumkas_v1.ajart",
+      "artSha256": "177a259ccd13e57d1fb99f8b30ebeb73e78da5da23ca5cf19f457de13e8c92a4",
+      "plainSha256": "cad711b0ccc4edf635ee0ac121c535d995ca419ac22d16cbaca28d311fec238d",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_showcase_rose_gold_modern_v1_2x3",
+      "family": "remote_showcase_rose_gold_modern_v1",
+      "title": "Modern Everyday Rose Gold",
+      "subtitle": "Dove-blush rose-quartz plaster, glass pedestal & 18K rose gold",
+      "category": "Product Showcase",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:showcase_rose_gold_modern_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            36,
+            150,
+            444,
+            260
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 42,
+          "linePx2": 19,
+          "linePx3": 19,
+          "ink": "#2D1620",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#8D5666",
+          "border": "#8D5666",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            158,
+            438,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "EVERYDAY LUXURY",
+          "rect": [
+            36,
+            474,
+            444,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 18,
+          "spacing": 2.4,
+          "bold": 1,
+          "ink": "#7D4456"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "Effortless\n18K Rose Gold",
+          "rect": [
+            36,
+            526,
+            444,
+            200
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 60,
+          "bold": 1,
+          "ink": "#2D1620",
+          "lineGap": 1.08
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Lightweight daily-wear diamonds & modern minimalism.",
+          "rect": [
+            44,
+            746,
+            428,
+            130
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 22,
+          "ink": "#553B45",
+          "lineGap": 1.35
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "SHOP DAILY WEAR",
+          "rect": [
+            108,
+            902,
+            300,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#2D1620",
+          "ink": "#FFFFFF"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "showcase_rose_gold_modern_v1.ajart",
+      "artSha256": "d1c4dec89a7223c061d429d926d05c05828d5dfd2b1f0a96925d01a292e71e46",
+      "plainSha256": "68a15a6f62b3740de19ec905dda19a5e1c665442d669555aee73dbeba1049740",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_scheme_old_gold_exchange_v1_2x3",
+      "family": "remote_scheme_old_gold_exchange_v1",
+      "title": "100% Old Gold Exchange",
+      "subtitle": "Brushed obsidian vault, blank 24K bar & new 22K gold chain",
+      "category": "Scheme / Offer",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:scheme_old_gold_exchange_v1.jpg",
+      "needsRates": false,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            42,
+            600,
+            210
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 44,
+          "linePx2": 20,
+          "linePx3": 20,
+          "ink": "#F8F5EE",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "shape",
+          "name": "Accent rule",
+          "shape": "line",
+          "ink": "#E2B65F",
+          "border": "#E2B65F",
+          "radius": 2,
+          "px": 2,
+          "rect": [
+            412,
+            266,
+            200,
+            4
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "name": "Tagline",
+          "text": "ZERO DEDUCTION EXCHANGE",
+          "rect": [
+            112,
+            290,
+            800,
+            34
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 20,
+          "spacing": 3.0,
+          "bold": 1,
+          "ink": "#F2CB76"
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "name": "Offer Headline",
+          "text": "100% Value For\nYour Old Gold",
+          "rect": [
+            92,
+            338,
+            840,
+            178
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 66,
+          "bold": 1,
+          "ink": "#FFFFFF",
+          "lineGap": 1.06
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "name": "Details",
+          "text": "Upgrade old gold into brand-new 916 BIS Hallmarked jewellery.",
+          "rect": [
+            132,
+            526,
+            760,
+            86
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 23,
+          "ink": "#DCE0E6",
+          "lineGap": 1.34
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "name": "Button Label",
+          "text": "EXCHANGE TODAY",
+          "rect": [
+            342,
+            636,
+            340,
+            58
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 17,
+          "spacing": 2.2,
+          "bold": 1,
+          "fill": "#E2B65F",
+          "ink": "#111317"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "scheme_old_gold_exchange_v1.ajart",
+      "artSha256": "b53cd4261780c574b44edc391f81d8bf227080388fe6fad6da7c8fa0a1d8aa76",
+      "plainSha256": "78d6b3d8567c07030c4f029d7bbebaae50ace68a235d53f90245e1808c7634e2",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_gold_rate_royal_amethyst_v1_2x3",
+      "family": "remote_gold_rate_royal_amethyst_v1",
+      "title": "Royal Amethyst Gold Rates",
+      "subtitle": "Imperial amethyst velvet with 24K bullion bars & pure silver",
+      "category": "Gold Rate",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:gold_rate_royal_amethyst_v1.jpg",
+      "needsRates": true,
+      "safeArea": [
+        82,
+        123,
+        860,
+        1290
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "name": "Shop lockup",
+          "rect": [
+            212,
+            26,
+            600,
+            192
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 42,
+          "linePx2": 19,
+          "linePx3": 19,
+          "ink": "#FFF8EB",
+          "shadowInk": "#000000"
+        },
+        {
+          "kind": "text",
+          "key": "custom_header",
+          "name": "Board Title",
+          "text": "TODAY'S GOLD RATES",
+          "rect": [
+            80,
+            226,
+            864,
+            56
+          ],
+          "align": 132,
+          "family": "Cinzel",
+          "px": 48,
+          "spacing": 3.4,
+          "bold": 1,
+          "ink": "#F2CF7E"
+        },
+        {
+          "kind": "text",
+          "key": "date",
+          "name": "Date",
+          "rect": [
+            162,
+            286,
+            700,
+            32
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 21,
+          "spacing": 2.5,
+          "bold": 1,
+          "ink": "#FFFFFF"
+        },
+        {
+          "kind": "text",
+          "key": "custom_unit",
+          "name": "Rate Unit",
+          "text": "PER GRAM  ·  916 BIS HALLMARKED",
+          "rect": [
+            162,
+            322,
+            700,
+            26
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 15,
+          "spacing": 2.8,
+          "bold": 1,
+          "ink": "#E1D0EE"
+        },
+        {
+          "kind": "shape",
+          "name": "24K GOLD band",
+          "shape": "round",
+          "radius": 16,
+          "fill": "#D2160822",
+          "border": "#E6C270",
+          "ink": "#E6C270",
+          "px": 2,
+          "rect": [
+            96,
+            366,
+            832,
+            116
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_cap1",
+          "name": "24K label",
+          "text": "24K GOLD",
+          "rect": [
+            134,
+            388,
+            300,
+            38
+          ],
+          "align": 129,
+          "family": "Montserrat",
+          "px": 27,
+          "spacing": 1.8,
+          "bold": 1,
+          "ink": "#F5D68B"
+        },
+        {
+          "kind": "text",
+          "key": "custom_sub1",
+          "name": "24K GOLD purity",
+          "text": "999 FINE GOLD",
+          "rect": [
+            134,
+            428,
+            300,
+            28
+          ],
+          "align": 129,
+          "family": "Poppins",
+          "px": 16,
+          "spacing": 2.1,
+          "bold": 1,
+          "ink": "#DCCAE8"
+        },
+        {
+          "kind": "text",
+          "key": "rate24",
+          "name": "24K rate",
+          "rect": [
+            410,
+            382,
+            484,
+            84
+          ],
+          "align": 130,
+          "family": "Montserrat",
+          "px": 72,
+          "bold": 1,
+          "ink": "#FFFFFF"
+        },
+        {
+          "kind": "shape",
+          "name": "22K GOLD band",
+          "shape": "round",
+          "radius": 16,
+          "fill": "#D2160822",
+          "border": "#E6C270",
+          "ink": "#E6C270",
+          "px": 2,
+          "rect": [
+            96,
+            498,
+            832,
+            116
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_cap2",
+          "name": "22K label",
+          "text": "22K GOLD",
+          "rect": [
+            134,
+            520,
+            300,
+            38
+          ],
+          "align": 129,
+          "family": "Montserrat",
+          "px": 27,
+          "spacing": 1.8,
+          "bold": 1,
+          "ink": "#F5D68B"
+        },
+        {
+          "kind": "text",
+          "key": "custom_sub2",
+          "name": "22K GOLD purity",
+          "text": "916 HALLMARK",
+          "rect": [
+            134,
+            560,
+            300,
+            28
+          ],
+          "align": 129,
+          "family": "Poppins",
+          "px": 16,
+          "spacing": 2.1,
+          "bold": 1,
+          "ink": "#DCCAE8"
+        },
+        {
+          "kind": "text",
+          "key": "rate22",
+          "name": "22K rate",
+          "rect": [
+            410,
+            514,
+            484,
+            84
+          ],
+          "align": 130,
+          "family": "Montserrat",
+          "px": 72,
+          "bold": 1,
+          "ink": "#FFFFFF"
+        },
+        {
+          "kind": "shape",
+          "name": "PURE SILVER band",
+          "shape": "round",
+          "radius": 16,
+          "fill": "#D2160822",
+          "border": "#E6C270",
+          "ink": "#E6C270",
+          "px": 2,
+          "rect": [
+            96,
+            630,
+            832,
+            116
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "custom_cap3",
+          "name": "Silver label",
+          "text": "PURE SILVER",
+          "rect": [
+            134,
+            652,
+            300,
+            38
+          ],
+          "align": 129,
+          "family": "Montserrat",
+          "px": 27,
+          "spacing": 1.8,
+          "bold": 1,
+          "ink": "#F5D68B"
+        },
+        {
+          "kind": "text",
+          "key": "custom_sub3",
+          "name": "PURE SILVER purity",
+          "text": "999 FINE SILVER",
+          "rect": [
+            134,
+            692,
+            300,
+            28
+          ],
+          "align": 129,
+          "family": "Poppins",
+          "px": 16,
+          "spacing": 2.1,
+          "bold": 1,
+          "ink": "#DCCAE8"
+        },
+        {
+          "kind": "text",
+          "key": "silver",
+          "name": "Silver rate",
+          "rect": [
+            410,
+            646,
+            484,
+            84
+          ],
+          "align": 130,
+          "family": "Montserrat",
+          "px": 72,
+          "bold": 1,
+          "ink": "#FFFFFF"
+        },
+        {
+          "kind": "shape",
+          "name": "Footer strip",
+          "shape": "rect",
+          "fill": "#ffffff",
+          "ink": "#201b1d",
+          "px": 0,
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "name": "Store rows",
+          "rect": [
+            0,
+            1401,
+            1024,
+            123
+          ],
+          "align": 132,
+          "bold": 1,
+          "family": "Poppins",
+          "ink": "#201b1d",
+          "lineGap": 1.32
+        }
+      ],
+      "artFile": "gold_rate_royal_amethyst_v1.ajart",
+      "artSha256": "396a62fb4635026c0fcf9379a9e2ad54857ca8979b7744d34185473527f36a95",
+      "plainSha256": "d84ce62e46175f8d6d6cfe294f6886bff094ead487ac1bd7e8fc061dec8be091",
       "artEncrypted": true
     }
   ]
