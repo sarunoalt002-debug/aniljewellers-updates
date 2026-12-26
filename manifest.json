@@ -4,23 +4,53 @@
   "version": "1.5.35",
   "channel": "stable",
   "arch": "x64",
-  "released_at": "2026-12-26T04:48:05Z",
+  "released_at": "2026-12-26T13:56:52Z",
   "min_version": "",
   "mandatory": false,
   "rollout": 100,
-  "notes": "Fixed remote poster sync checksum mismatch (all 22 new luxury posters now download reliably), fixed Newest First sorting and category filters in Poster Atelier, centered Blush Pearl Bridal Offer layout, and added the 1-click/multi-click Niche Offer Ad Composer (Deal Type + Jewellery Niche like Choker/Ganthan/Pendant + Discount Value + Saved Presets).",
+  "notes": "v1.5.35 multi-platform release: Poster Atelier marketplace sorting/filters, Modular Niche Offer Ad Composer, refreshed updater helper & relay scripts, synced across Windows, Linux, and Android.",
   "payload": {
     "kind": "ajpkg",
     "urls": [
       "https://raw.githubusercontent.com/sarunoalt002-debug/aniljewellers-updates/main/AnilJewellers-1.5.35.ajpkg"
     ],
-    "size": 32743640,
-    "sha256": "8b0ff13975acfbaadafb2c905e6afc8a1a422e8359636f45227b07f3af2d2f21",
+    "size": 32884888,
+    "sha256": "eeac0e0d238e9fe36414a68ec1e25cedfaae52197ee190889767b931ce9a1de7",
     "files": [
       {
         "path": "AnilJewellers.exe",
         "sha256": "768589cd2a61b63bd59c47646214cbbf4ccb0cb53de10f4aec193eaccd0d6f2c",
         "size": 51761664
+      },
+      {
+        "path": "AnilUpdater.exe",
+        "sha256": "c6e806b5a35a420840a874308501101842480372ac4f5ee57e392eb4445cc789",
+        "size": 163840
+      },
+      {
+        "path": "relay/fcm.js",
+        "sha256": "97b83e19d4b5b3170dafee14dc7dbaf6a4717b524f37cd7409613bea8744a693",
+        "size": 9457
+      },
+      {
+        "path": "relay/house.js",
+        "sha256": "a2a5e5bd62a46a26cfb2953f7a334a8d99b9c770471653e987e16adc4cd8d898",
+        "size": 13801
+      },
+      {
+        "path": "relay/lib.js",
+        "sha256": "983e42d7ba400ef3bf88a44946edb909c90b80d959443f0230ea5f51325f7b23",
+        "size": 6939
+      },
+      {
+        "path": "relay/sync-store.js",
+        "sha256": "15bfba5e5d1af4889e8b806526e344f6f5715c81ff007ba5b9c603c120ac7df7",
+        "size": 172723
+      },
+      {
+        "path": "relay/worker.js",
+        "sha256": "81799963da12bd47b49d699863a53fc27704f4b19d84213373adf5300477cf78",
+        "size": 27216
       }
     ]
   }
