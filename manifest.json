@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "app": "AnilJewellers",
-  "version": "1.5.30",
+  "version": "1.5.31",
   "channel": "stable",
   "arch": "x64",
-  "released_at": "2026-12-26T01:37:56Z",
+  "released_at": "2026-12-26T02:11:29Z",
   "min_version": "",
   "mandatory": false,
   "rollout": 100,
-  "notes": "Fixed transparent Phone Inbox icon; unified 4-button billing row controlled by Save Bills switch in Settings; crisp HiDPI vector icons in Admin Hub; redesigned Admin Review (with 5 Admin Tools + live stock check), Bill History & GST (warm ivory + WhatsApp PDF), Transaction Log, and Audit Mode (gracefully pauses bill cross-checks when Save Bills is OFF).",
+  "notes": "Redesigned Audit Mode into 2 instant tabs (Shop Health & Checks side-by-side + Weight Audit with zero COM-port freeze); removed Bill Saving pill from Admin Hub; fixed Settings Backup card height/borders; improved Delete Barcode button contrast & help guide; organized all 699 Marathi categories into 22 Gold/Silver parents and 568 deduplicated subcategories.",
   "payload": {
     "kind": "ajpkg",
     "urls": [
-      "https://raw.githubusercontent.com/sarunoalt002-debug/aniljewellers-updates/main/AnilJewellers-1.5.30.ajpkg"
+      "https://raw.githubusercontent.com/sarunoalt002-debug/aniljewellers-updates/main/AnilJewellers-1.5.31.ajpkg"
     ],
-    "size": 32714936,
-    "sha256": "bfc45f25d492fd05363a09bf84e869b3ead449e4177ce786dd9e9c9b0fb2927e",
+    "size": 32715624,
+    "sha256": "be5edc827eef85ce574d3ed44d50bf0a5da319477175e5369711e8606ea07236",
     "files": [
       {
         "path": "AnilJewellers.exe",
-        "sha256": "602f0c5f4d5fde19a45aef085b3f25a96e440640f9d4eeb9ee2a99f6f2777bb2",
-        "size": 51687424
+        "sha256": "e53f8e3f9921c2df4d79aed8db5616b13161bee34989091d913c8df6bcb05608",
+        "size": 51693568
       }
     ]
   }
