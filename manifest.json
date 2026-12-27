@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "app": "AnilJewellers",
-  "version": "1.5.35",
+  "version": "1.5.36",
   "channel": "stable",
   "arch": "x64",
-  "released_at": "2026-12-26T13:56:52Z",
+  "released_at": "2026-12-27T12:29:23Z",
   "min_version": "",
   "mandatory": false,
   "rollout": 100,
-  "notes": "v1.5.35 multi-platform release: Poster Atelier marketplace sorting/filters, Modular Niche Offer Ad Composer, refreshed updater helper & relay scripts, synced across Windows, Linux, and Android.",
+  "notes": "Global Charges Adjust (Hallmark, Certification, Packaging & optional Making Charge across All Products, Gold Only, Silver Only, or Categories & Subcategories) + Cloud Sync batch drain, O(1) bulk outbox queue, fast Undo, and Silver Hallmark sync fixes.",
   "payload": {
     "kind": "ajpkg",
     "urls": [
-      "https://raw.githubusercontent.com/sarunoalt002-debug/aniljewellers-updates/main/AnilJewellers-1.5.35.ajpkg"
+      "https://raw.githubusercontent.com/sarunoalt002-debug/aniljewellers-updates/main/AnilJewellers-1.5.36.ajpkg"
     ],
-    "size": 32884888,
-    "sha256": "eeac0e0d238e9fe36414a68ec1e25cedfaae52197ee190889767b931ce9a1de7",
+    "size": 32924760,
+    "sha256": "956068aeccbdb8aec84b6e4399b198e5d29294789b6afe0262aa122b1f589aee",
     "files": [
       {
         "path": "AnilJewellers.exe",
-        "sha256": "768589cd2a61b63bd59c47646214cbbf4ccb0cb53de10f4aec193eaccd0d6f2c",
-        "size": 51761664
+        "sha256": "d43854560e4e635ee3d0d7f6a4d1d6b42c3f5a23c53f41e03832e3159b901193",
+        "size": 51848192
       },
       {
         "path": "AnilUpdater.exe",
@@ -41,6 +41,11 @@
         "path": "relay/lib.js",
         "sha256": "983e42d7ba400ef3bf88a44946edb909c90b80d959443f0230ea5f51325f7b23",
         "size": 6939
+      },
+      {
+        "path": "relay/sync-lib.js",
+        "sha256": "7d2a71ddcfac3c38ccf40e1e627ad73ebb38f8bc4a3e24df366be9b045e1a8bc",
+        "size": 20421
       },
       {
         "path": "relay/sync-store.js",
