@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "app": "AnilJewellers",
-  "version": "1.5.36",
+  "version": "1.5.37",
   "channel": "stable",
   "arch": "x64",
-  "released_at": "2026-12-27T12:29:23Z",
+  "released_at": "2026-12-27T12:54:45Z",
   "min_version": "",
   "mandatory": false,
   "rollout": 100,
-  "notes": "Global Charges Adjust (Hallmark, Certification, Packaging & optional Making Charge across All Products, Gold Only, Silver Only, or Categories & Subcategories) + Cloud Sync batch drain, O(1) bulk outbox queue, fast Undo, and Silver Hallmark sync fixes.",
+  "notes": "Executive redesign of Bulk Edit Making Charge and Global Charges Adjust: moved Global Charges Adjust to top-right hero bar, replaced dense preview text with 3 scannable KPI cards, fixed ghost duplicate footer buttons with fixed two-column modal layout, added live stored/past rate badges with before/after deltas, and fixed parent category recursive product counts.",
   "payload": {
     "kind": "ajpkg",
     "urls": [
-      "https://raw.githubusercontent.com/sarunoalt002-debug/aniljewellers-updates/main/AnilJewellers-1.5.36.ajpkg"
+      "https://raw.githubusercontent.com/sarunoalt002-debug/aniljewellers-updates/main/AnilJewellers-1.5.37.ajpkg"
     ],
-    "size": 32924760,
-    "sha256": "956068aeccbdb8aec84b6e4399b198e5d29294789b6afe0262aa122b1f589aee",
+    "size": 32934584,
+    "sha256": "bcef22ec8f9ea8bc966185644f4e477a46988451eb2397fec5ed1fe098b21982",
     "files": [
       {
         "path": "AnilJewellers.exe",
-        "sha256": "d43854560e4e635ee3d0d7f6a4d1d6b42c3f5a23c53f41e03832e3159b901193",
-        "size": 51848192
+        "sha256": "1e96b03117413327c90676c438043c76e3db817edd8f54ed9701785252f89cc3",
+        "size": 51874816
       },
       {
         "path": "AnilUpdater.exe",
