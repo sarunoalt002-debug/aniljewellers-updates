@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "version": 15,
-  "updated": "2026-12-31T23:32:13Z",
+  "updated": "2026-12-31T23:36:54Z",
   "categories": [],
   "templates": [
     {
@@ -19867,7 +19867,7 @@
     {
       "schema": 1,
       "id": "remote_v15_offer_bridal_ranihaar_v1_2x3",
-      "family": "v15_editorial_composites",
+      "family": "",
       "title": "Bridal Nauvari Rani Haar Offer",
       "subtitle": "Crimson Marathi bride composite paired with heirloom Rani Haar medallion",
       "category": "Scheme / Offer",
@@ -20064,7 +20064,7 @@
     {
       "schema": 1,
       "id": "remote_v15_offer_temple_kadas_v1_2x3",
-      "family": "v15_editorial_composites",
+      "family": "",
       "title": "Temple Kadas Making Offer",
       "subtitle": "Peacock-teal portrait composite paired with carved Lakshmi temple kadas",
       "category": "Scheme / Offer",
@@ -20261,7 +20261,7 @@
     {
       "schema": 1,
       "id": "remote_v15_offer_midnight_diamond_v1_2x3",
-      "family": "v15_editorial_composites",
+      "family": "",
       "title": "Midnight Diamond Choker Offer",
       "subtitle": "Sapphire velvet editorial composite paired with pear-cut diamond choker",
       "category": "Scheme / Offer",
@@ -20458,7 +20458,7 @@
     {
       "schema": 1,
       "id": "remote_v15_offer_mangalsutra_v1_2x3",
-      "family": "v15_editorial_composites",
+      "family": "",
       "title": "Lotus Mangalsutra Offer",
       "subtitle": "Lotus-pink Paithani bride composite with dual-vati Maharashtrian mangalsutra",
       "category": "Scheme / Offer",
@@ -20655,7 +20655,7 @@
     {
       "schema": 1,
       "id": "remote_v15_scheme_family_savings_v1_2x3",
-      "family": "v15_editorial_composites",
+      "family": "",
       "title": "Gold Savings Family Plan",
       "subtitle": "Warm Marathi homemaker portrait with velvet bangle box for monthly scheme",
       "category": "Scheme / Offer",
@@ -20852,7 +20852,7 @@
     {
       "schema": 1,
       "id": "remote_v15_bridal_emerald_heritage_v1_2x3",
-      "family": "v15_bridal_couture",
+      "family": "",
       "title": "Emerald Velvet Bridal Couture",
       "subtitle": "Regal Sabyasachi-style emerald velvet bride in 3/4 heirloom profile",
       "category": "Festive / Wedding",
@@ -21049,7 +21049,7 @@
     {
       "schema": 1,
       "id": "remote_v15_showcase_lakshmi_kadas_v1_2x3",
-      "family": "v15_macro_showcase",
+      "family": "",
       "title": "Lakshmi Temple Kadas Showcase",
       "subtitle": "Macro carved 22K gold Lakshmi temple bangles on deep peacock-teal velvet",
       "category": "Product Showcase",
@@ -21246,7 +21246,7 @@
     {
       "schema": 1,
       "id": "remote_v15_showcase_diamond_solitaire_v1_2x3",
-      "family": "v15_macro_showcase",
+      "family": "",
       "title": "Midnight Solitaire & Choker",
       "subtitle": "Pear-cut diamond choker & solitaire ring on midnight-sapphire velvet",
       "category": "Product Showcase",
@@ -21443,7 +21443,7 @@
     {
       "schema": 1,
       "id": "remote_v15_rate_crimson_ranihaar_v1_2x3",
-      "family": "v15_jewel_glass_rates",
+      "family": "",
       "title": "Ruby Rani Haar Gold Rates",
       "subtitle": "Live 24K/22K/Silver glass rate board over ruby velvet & Rani Haar",
       "category": "Gold Rate",
@@ -21806,7 +21806,7 @@
     {
       "schema": 1,
       "id": "remote_v15_rate_teal_woman_v1_2x3",
-      "family": "v15_jewel_glass_rates",
+      "family": "",
       "title": "Peacock Portrait Gold Rates",
       "subtitle": "Woman-led live rate board with frosted peacock-glass 24K/22K/Silver cards",
       "category": "Gold Rate",
