@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 18,
-  "updated": "2027-01-01T10:53:21Z",
+  "version": 19,
+  "updated": "2027-01-01T12:01:40Z",
   "categories": [],
   "templates": [
     {
@@ -30174,6 +30174,2240 @@
       "artFile": "v18_birthday_surprise_gift_joy.ajart",
       "artSha256": "b06e2db13ddd0cfea210add410b4bd1421c576caf57e8cfe56e1cf58ff6f59df",
       "plainSha256": "a1ab152e66241a7e85d6bee63b79d25d9ff6bcc8ff2a160a606462bcce387d53",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_v19_diwali_padwa_owalni_2x3",
+      "family": "",
+      "title": "Diwali Padwa Owalni",
+      "subtitle": "Joyful Marathi couple sharing Diwali Padwa aarti on twilight Pune balcony",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:v19_diwali_padwa_owalni_couple.jpg",
+      "needsRates": false,
+      "safeArea": [
+        44,
+        24,
+        936,
+        1348
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "rect": [
+            202,
+            28,
+            620,
+            130
+          ],
+          "align": 132,
+          "family": "Cinzel",
+          "px": 38,
+          "linePx2": 14,
+          "linePx3": 13,
+          "ink": "#FFF8EC",
+          "bold": 1,
+          "shadow": 72,
+          "shadowDx": 0,
+          "shadowDy": 4,
+          "shadowInk": "#071220"
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "text": "Balipratipada · Love & Light",
+          "rect": [
+            72,
+            174,
+            880,
+            42
+          ],
+          "align": 132,
+          "family": "Great Vibes",
+          "px": 42,
+          "ink": "#FFD98E",
+          "spacing": 0.0,
+          "shadow": 74,
+          "shadowDx": 0,
+          "shadowDy": 3,
+          "shadowInk": "#071220",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "text": "SHUBH DIWALI PADWA",
+          "rect": [
+            56,
+            218,
+            912,
+            88
+          ],
+          "align": 132,
+          "family": "Rozha One",
+          "px": 60,
+          "ink": "#FFF9EE",
+          "lineGap": 1.07,
+          "shadow": 76,
+          "shadowDx": 0,
+          "shadowDy": 5,
+          "shadowInk": "#071220",
+          "fit": true,
+          "inkStroke": "#0B1C30",
+          "inkStrokeW": 2.6
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "text": "Celebrate timeless love with auspicious 22K gold chains & gifts",
+          "rect": [
+            96,
+            316,
+            832,
+            48
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 20,
+          "ink": "#EEF2F8",
+          "lineGap": 1.24,
+          "shadow": 72,
+          "shadowDx": 0,
+          "shadowDy": 3,
+          "shadowInk": "#071220",
+          "fit": true
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "text": "SHOP DIWALI GOLD",
+          "rect": [
+            326,
+            380,
+            372,
+            52
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 18,
+          "bold": 1,
+          "spacing": 2.0,
+          "fill": "#C25612",
+          "border": "#F7D596",
+          "ink": "#FFFFFF",
+          "radius": 26,
+          "shadow": 42,
+          "shadowDx": 0,
+          "shadowDy": 4,
+          "shadowInk": "#181012"
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#D46A1A",
+          "rect": [
+            0,
+            1384,
+            1024,
+            4
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#FFFFFF",
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "rect": [
+            36,
+            1396,
+            952,
+            132
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 22,
+          "ink": "#1E1A18",
+          "lineGap": 1.24,
+          "fit": true
+        }
+      ],
+      "artFile": "v19_diwali_padwa_owalni_couple.ajart",
+      "artSha256": "785d9bcce4665c9191023c84539520f467f3d1744291f3aeaf8da950bd3f4f3b",
+      "plainSha256": "fc608aadf08a4660bce0e5097753f4418de60977ed1a6f3b86772b1025c65968",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_v19_bhau_beej_sibling_2x3",
+      "family": "",
+      "title": "Bhau Beej Sibling Bond",
+      "subtitle": "Laughing Marathi sister applying tilak to brother amid Diwali fairy lights",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:v19_bhau_beej_diwali_sibling.jpg",
+      "needsRates": false,
+      "safeArea": [
+        44,
+        24,
+        936,
+        1348
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "rect": [
+            202,
+            28,
+            620,
+            128
+          ],
+          "align": 132,
+          "family": "Cinzel",
+          "px": 38,
+          "linePx2": 14,
+          "linePx3": 13,
+          "ink": "#FFF8EC",
+          "bold": 1,
+          "shadow": 72,
+          "shadowDx": 0,
+          "shadowDy": 4,
+          "shadowInk": "#071220"
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "text": "Brother & Sister Forever",
+          "rect": [
+            72,
+            170,
+            880,
+            42
+          ],
+          "align": 132,
+          "family": "Allura",
+          "px": 44,
+          "ink": "#FFE0A3",
+          "spacing": 0.0,
+          "shadow": 74,
+          "shadowDx": 0,
+          "shadowDy": 3,
+          "shadowInk": "#071220",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "text": "HAPPY BHAU BEEJ",
+          "rect": [
+            56,
+            212,
+            912,
+            86
+          ],
+          "align": 132,
+          "family": "Yeseva One",
+          "px": 64,
+          "ink": "#FFF9F0",
+          "lineGap": 1.07,
+          "shadow": 76,
+          "shadowDx": 0,
+          "shadowDy": 5,
+          "shadowInk": "#071220",
+          "fit": true,
+          "inkStroke": "#0B1B30",
+          "inkStrokeW": 2.6
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "text": "Mark your priceless bond with thoughtful 22K gold & diamond gifts",
+          "rect": [
+            96,
+            308,
+            832,
+            48
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 20,
+          "ink": "#EEF2F8",
+          "lineGap": 1.24,
+          "shadow": 72,
+          "shadowDx": 0,
+          "shadowDy": 3,
+          "shadowInk": "#071220",
+          "fit": true
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "text": "GIFT HER GOLD",
+          "rect": [
+            326,
+            370,
+            372,
+            50
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 18,
+          "bold": 1,
+          "spacing": 2.0,
+          "fill": "#A61832",
+          "border": "#F7D596",
+          "ink": "#FFFFFF",
+          "radius": 25,
+          "shadow": 42,
+          "shadowDx": 0,
+          "shadowDy": 4,
+          "shadowInk": "#181012"
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#B81D3A",
+          "rect": [
+            0,
+            1384,
+            1024,
+            4
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#FFFFFF",
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "rect": [
+            36,
+            1396,
+            952,
+            132
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 22,
+          "ink": "#1E1A18",
+          "lineGap": 1.24,
+          "fit": true
+        }
+      ],
+      "artFile": "v19_bhau_beej_diwali_sibling.ajart",
+      "artSha256": "117764c4ed8e3c129934a2ea68fc7cb180d123c1fbc49d6866a78af04b369f76",
+      "plainSha256": "0dae3eeea63e85154c63a435d5090dc156b8bd730a8149c518cac2fa14eeed47",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_v19_tulsi_vivah_dusk_2x3",
+      "family": "",
+      "title": "Tulsi Vivah Courtyard Dusk",
+      "subtitle": "Marathi woman in Paithani lighting diya beside marigold Tulsi Vrindavan in wada",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:v19_tulsi_vivah_courtyard_dusk.jpg",
+      "needsRates": false,
+      "safeArea": [
+        44,
+        24,
+        936,
+        1348
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "rect": [
+            202,
+            24,
+            620,
+            118
+          ],
+          "align": 132,
+          "family": "Cinzel",
+          "px": 36,
+          "linePx2": 14,
+          "linePx3": 13,
+          "ink": "#FFF8EC",
+          "bold": 1,
+          "shadow": 72,
+          "shadowDx": 0,
+          "shadowDy": 4,
+          "shadowInk": "#121226"
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "text": "Kartik Ekadashi · Auspicious Dusk",
+          "rect": [
+            72,
+            154,
+            880,
+            42
+          ],
+          "align": 132,
+          "family": "Kaushan Script",
+          "px": 34,
+          "ink": "#FFE0A6",
+          "spacing": 0.0,
+          "shadow": 74,
+          "shadowDx": 0,
+          "shadowDy": 3,
+          "shadowInk": "#121226",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "text": "SHUBH TULSI VIVAH",
+          "rect": [
+            56,
+            192,
+            912,
+            76
+          ],
+          "align": 132,
+          "family": "Rozha One",
+          "px": 58,
+          "ink": "#FFF9F0",
+          "lineGap": 1.07,
+          "shadow": 76,
+          "shadowDx": 0,
+          "shadowDy": 5,
+          "shadowInk": "#121226",
+          "fit": true,
+          "inkStroke": "#1B1B32",
+          "inkStrokeW": 2.6
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "text": "Sacred blessings & auspicious beginnings for the wedding season",
+          "rect": [
+            96,
+            278,
+            832,
+            44
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 19,
+          "ink": "#EFEFF6",
+          "lineGap": 1.24,
+          "shadow": 72,
+          "shadowDx": 0,
+          "shadowDy": 3,
+          "shadowInk": "#121226",
+          "fit": true
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#B84C14",
+          "rect": [
+            0,
+            1384,
+            1024,
+            4
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#FFFFFF",
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "rect": [
+            36,
+            1396,
+            952,
+            132
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 22,
+          "ink": "#1E1A18",
+          "lineGap": 1.24,
+          "fit": true
+        }
+      ],
+      "artFile": "v19_tulsi_vivah_courtyard_dusk.ajart",
+      "artSha256": "bd59c0958309632f01ec762865f26d67c3258e79beb9b5376e539b0137fff1c4",
+      "plainSha256": "af44868d5d17de74b69bfdf8974233e44867e93af15cc7f2c194357acf507fe4",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_v19_kojagiri_purnima_doodh_2x3",
+      "family": "",
+      "title": "Kojagiri Purnima Rooftop",
+      "subtitle": "Smiling Marathi woman with brass cup of masala doodh under glowing full moon",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:v19_kojagiri_purnima_masala_doodh.jpg",
+      "needsRates": false,
+      "safeArea": [
+        44,
+        24,
+        936,
+        1348
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "rect": [
+            96,
+            36,
+            560,
+            128
+          ],
+          "align": 132,
+          "family": "Cinzel",
+          "px": 38,
+          "linePx2": 14,
+          "linePx3": 13,
+          "ink": "#FFF8EC",
+          "bold": 1,
+          "shadow": 72,
+          "shadowDx": 0,
+          "shadowDy": 4,
+          "shadowInk": "#040A12"
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "text": "Sharad Purnima · Moonlight",
+          "rect": [
+            72,
+            180,
+            650,
+            42
+          ],
+          "align": 132,
+          "family": "Allura",
+          "px": 44,
+          "ink": "#FFE6A8",
+          "spacing": 0.0,
+          "shadow": 74,
+          "shadowDx": 0,
+          "shadowDy": 3,
+          "shadowInk": "#040A12",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "text": "KOJAGIRI\nPURNIMA",
+          "rect": [
+            56,
+            224,
+            682,
+            128
+          ],
+          "align": 132,
+          "family": "Cinzel Decorative",
+          "px": 58,
+          "ink": "#FFFBF2",
+          "lineGap": 1.07,
+          "shadow": 76,
+          "shadowDx": 0,
+          "shadowDy": 5,
+          "shadowInk": "#040A12",
+          "fit": true,
+          "inkStroke": "#08121E",
+          "inkStrokeW": 2.6
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "text": "Warm moonlight wishes of abundance, pearls & prosperity",
+          "rect": [
+            96,
+            362,
+            602,
+            52
+          ],
+          "align": 132,
+          "family": "Cormorant Garamond",
+          "px": 26,
+          "ink": "#E8EFF8",
+          "lineGap": 1.24,
+          "shadow": 72,
+          "shadowDx": 0,
+          "shadowDy": 3,
+          "shadowInk": "#040A12",
+          "fit": true
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#C89B3C",
+          "rect": [
+            0,
+            1384,
+            1024,
+            4
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#FFFFFF",
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "rect": [
+            36,
+            1396,
+            952,
+            132
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 22,
+          "ink": "#1E1A18",
+          "lineGap": 1.24,
+          "fit": true
+        }
+      ],
+      "artFile": "v19_kojagiri_purnima_masala_doodh.ajart",
+      "artSha256": "ecb88a1095a5c891e454d17fa4a74998e61e567de9e3b8bba695b0be3332a6f7",
+      "plainSha256": "b8951e3d687c6dea3486d2a9d4a47eb56328cdae05b7fa7d59258a3a555b2b04",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_v19_haldi_kunku_shravan_2x3",
+      "family": "",
+      "title": "Shravan Haldi-Kunku",
+      "subtitle": "Two smiling Marathi women sharing kumkum from brass karanda on sunlit veranda",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:v19_haldi_kunku_shravan_women.jpg",
+      "needsRates": false,
+      "safeArea": [
+        44,
+        24,
+        936,
+        1348
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "rect": [
+            202,
+            30,
+            620,
+            130
+          ],
+          "align": 132,
+          "family": "Cinzel",
+          "px": 38,
+          "linePx2": 14,
+          "linePx3": 13,
+          "ink": "#1B1215",
+          "bold": 1,
+          "shadow": 28,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF"
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "text": "Saubhagya & Sisterhood",
+          "rect": [
+            72,
+            178,
+            880,
+            42
+          ],
+          "align": 132,
+          "family": "Great Vibes",
+          "px": 44,
+          "ink": "#A01432",
+          "spacing": 0.0,
+          "shadow": 24,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "text": "SHUBH\nHALDI-KUNKU",
+          "rect": [
+            56,
+            222,
+            912,
+            130
+          ],
+          "align": 132,
+          "family": "Rozha One",
+          "px": 64,
+          "ink": "#3B0E18",
+          "lineGap": 1.07,
+          "shadow": 22,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "text": "Celebrate timeless Marathi tradition with 916 BIS mangalsutras & naths",
+          "rect": [
+            96,
+            360,
+            832,
+            48
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 20,
+          "ink": "#2E201E",
+          "lineGap": 1.24,
+          "shadow": 20,
+          "shadowDx": 0,
+          "shadowDy": 1,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "text": "SHOP MANGALSUTRAS",
+          "rect": [
+            326,
+            424,
+            372,
+            52
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 18,
+          "bold": 1,
+          "spacing": 2.0,
+          "fill": "#B81C3E",
+          "border": "#F5D48E",
+          "ink": "#FFFFFF",
+          "radius": 26,
+          "shadow": 42,
+          "shadowDx": 0,
+          "shadowDy": 4,
+          "shadowInk": "#181012"
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#B81C3E",
+          "rect": [
+            0,
+            1384,
+            1024,
+            4
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#FFFFFF",
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "rect": [
+            36,
+            1396,
+            952,
+            132
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 22,
+          "ink": "#1E1A18",
+          "lineGap": 1.24,
+          "fit": true
+        }
+      ],
+      "artFile": "v19_haldi_kunku_shravan_women.ajart",
+      "artSha256": "6ebaf64cec667eb580843ac2af3a1571531451e51acae14428c9dc36bb5b2701",
+      "plainSha256": "f662927ee47ab6da06d34418a251da47ac4f262b1bad258f014114a633c6490c",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_v19_narali_purnima_konkan_2x3",
+      "family": "",
+      "title": "Narali Purnima Konkan Coast",
+      "subtitle": "Smiling Marathi woman offering marigold coconut on golden-hour Konkan beach",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:v19_narali_purnima_konkan_shore.jpg",
+      "needsRates": false,
+      "safeArea": [
+        44,
+        24,
+        936,
+        1348
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "rect": [
+            202,
+            30,
+            620,
+            130
+          ],
+          "align": 132,
+          "family": "Cinzel",
+          "px": 38,
+          "linePx2": 14,
+          "linePx3": 13,
+          "ink": "#1B1215",
+          "bold": 1,
+          "shadow": 28,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF"
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "text": "Konkan Coastal Blessings",
+          "rect": [
+            72,
+            178,
+            880,
+            42
+          ],
+          "align": 132,
+          "family": "Alex Brush",
+          "px": 44,
+          "ink": "#0A5A6B",
+          "spacing": 0.0,
+          "shadow": 24,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "text": "NARALI PURNIMA",
+          "rect": [
+            56,
+            220,
+            912,
+            88
+          ],
+          "align": 132,
+          "family": "Yeseva One",
+          "px": 62,
+          "ink": "#0E2D3D",
+          "lineGap": 1.07,
+          "shadow": 22,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "text": "Wishing calm tides, safe journeys & golden abundance to every family",
+          "rect": [
+            96,
+            318,
+            832,
+            48
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 20,
+          "ink": "#223440",
+          "lineGap": 1.24,
+          "shadow": 20,
+          "shadowDx": 0,
+          "shadowDy": 1,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "text": "EXPLORE HERITAGE GOLD",
+          "rect": [
+            326,
+            384,
+            372,
+            52
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 18,
+          "bold": 1,
+          "spacing": 2.0,
+          "fill": "#0E6B7B",
+          "border": "#F2D7A0",
+          "ink": "#FFFFFF",
+          "radius": 26,
+          "shadow": 42,
+          "shadowDx": 0,
+          "shadowDy": 4,
+          "shadowInk": "#181012"
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#0E6B7B",
+          "rect": [
+            0,
+            1384,
+            1024,
+            4
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#FFFFFF",
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "rect": [
+            36,
+            1396,
+            952,
+            132
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 22,
+          "ink": "#1E1A18",
+          "lineGap": 1.24,
+          "fit": true
+        }
+      ],
+      "artFile": "v19_narali_purnima_konkan_shore.ajart",
+      "artSha256": "5907bd882480a58eb0d762a22c34c7e56b484513aaea1e737b115af2f2c88471",
+      "plainSha256": "dd37523f3a0f25d8af5db32939e34c661ee5e5d4ebfeb4c385114e238363fea8",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_v19_bail_pola_pride_2x3",
+      "family": "",
+      "title": "Bail Pola Maharashtra Pride",
+      "subtitle": "Decorated white Khillar bull with brass horns & smiling farmer's daughter",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:v19_bail_pola_maharashtra_pride.jpg",
+      "needsRates": false,
+      "safeArea": [
+        44,
+        24,
+        936,
+        1348
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "rect": [
+            202,
+            34,
+            620,
+            134
+          ],
+          "align": 132,
+          "family": "Cinzel",
+          "px": 38,
+          "linePx2": 14,
+          "linePx3": 13,
+          "ink": "#1B1215",
+          "bold": 1,
+          "shadow": 28,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF"
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "text": "Krushi Sanskruti · Maharashtra",
+          "rect": [
+            72,
+            184,
+            880,
+            42
+          ],
+          "align": 132,
+          "family": "Kaushan Script",
+          "px": 36,
+          "ink": "#A62F0A",
+          "spacing": 0.0,
+          "shadow": 24,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "text": "SHUBH BAIL POLA",
+          "rect": [
+            56,
+            228,
+            912,
+            90
+          ],
+          "align": 132,
+          "family": "Rozha One",
+          "px": 64,
+          "ink": "#0F223D",
+          "lineGap": 1.07,
+          "shadow": 22,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "text": "Honoring the strength, gratitude & harvest heritage of our land",
+          "rect": [
+            96,
+            328,
+            832,
+            50
+          ],
+          "align": 132,
+          "family": "Cormorant Garamond",
+          "px": 27,
+          "ink": "#1A2E47",
+          "lineGap": 1.24,
+          "shadow": 20,
+          "shadowDx": 0,
+          "shadowDy": 1,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#B83B12",
+          "rect": [
+            0,
+            1384,
+            1024,
+            4
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#FFFFFF",
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "rect": [
+            36,
+            1396,
+            952,
+            132
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 22,
+          "ink": "#1E1A18",
+          "lineGap": 1.24,
+          "fit": true
+        }
+      ],
+      "artFile": "v19_bail_pola_maharashtra_pride.ajart",
+      "artSha256": "6bac6b50fee800ea2e69a0afd228f14d72de6adb875e63b25d192e576c277e30",
+      "plainSha256": "7b53af8569f4a31addeed7ff946ae58776e55b723df895296d5d5388669f3019",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_v19_champa_shashthi_jejuri_2x3",
+      "family": "",
+      "title": "Champa Shashthi Jejuri",
+      "subtitle": "Swirling golden turmeric Bhandara clouds over Jejuri Khandoba temple steps",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:v19_champa_shashthi_jejuri_bhandara.jpg",
+      "needsRates": false,
+      "safeArea": [
+        44,
+        24,
+        936,
+        1348
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "rect": [
+            202,
+            30,
+            620,
+            130
+          ],
+          "align": 132,
+          "family": "Cinzel",
+          "px": 38,
+          "linePx2": 14,
+          "linePx3": 13,
+          "ink": "#1B1215",
+          "bold": 1,
+          "shadow": 28,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF"
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "text": "Yelkot Yelkot Jai Malhar",
+          "rect": [
+            72,
+            176,
+            880,
+            42
+          ],
+          "align": 132,
+          "family": "Kaushan Script",
+          "px": 38,
+          "ink": "#9E4600",
+          "spacing": 0.0,
+          "shadow": 24,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "text": "CHAMPA SHASHTHI",
+          "rect": [
+            56,
+            218,
+            912,
+            88
+          ],
+          "align": 132,
+          "family": "Rozha One",
+          "px": 62,
+          "ink": "#0E2242",
+          "lineGap": 1.07,
+          "shadow": 22,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "text": "Auspicious golden blessings from Jejuri to every home & family",
+          "rect": [
+            96,
+            316,
+            832,
+            48
+          ],
+          "align": 132,
+          "family": "Cormorant Garamond",
+          "px": 27,
+          "ink": "#172B47",
+          "lineGap": 1.24,
+          "shadow": 20,
+          "shadowDx": 0,
+          "shadowDy": 1,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#C87A08",
+          "rect": [
+            0,
+            1384,
+            1024,
+            4
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#FFFFFF",
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "rect": [
+            36,
+            1396,
+            952,
+            132
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 22,
+          "ink": "#1E1A18",
+          "lineGap": 1.24,
+          "fit": true
+        }
+      ],
+      "artFile": "v19_champa_shashthi_jejuri_bhandara.ajart",
+      "artSha256": "f54ed6408bc3ed48c6edc51a6453a2674d5c9e3875bc577dab60fbbc878355c5",
+      "plainSha256": "3a40a32dae8dc9f7ff959022a0c654cb1ffa7dd0844c666b8cd55ccf62a217b9",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_v19_hanuman_jayanti_sunrise_2x3",
+      "family": "",
+      "title": "Hanuman Jayanti Sunrise",
+      "subtitle": "Carved basalt temple arch with marigold brass bell & glowing sunrise diya",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:v19_hanuman_jayanti_sunrise_devotion.jpg",
+      "needsRates": false,
+      "safeArea": [
+        44,
+        24,
+        936,
+        1348
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "rect": [
+            202,
+            26,
+            620,
+            124
+          ],
+          "align": 132,
+          "family": "Cinzel",
+          "px": 38,
+          "linePx2": 14,
+          "linePx3": 13,
+          "ink": "#1B1215",
+          "bold": 1,
+          "shadow": 28,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF"
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "text": "Strength · Devotion · Grace",
+          "rect": [
+            72,
+            162,
+            880,
+            42
+          ],
+          "align": 132,
+          "family": "Allura",
+          "px": 44,
+          "ink": "#A62B0A",
+          "spacing": 0.0,
+          "shadow": 24,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "text": "HANUMAN JAYANTI",
+          "rect": [
+            56,
+            204,
+            912,
+            84
+          ],
+          "align": 132,
+          "family": "Rozha One",
+          "px": 62,
+          "ink": "#381207",
+          "lineGap": 1.07,
+          "shadow": 22,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "text": "May Lord Hanuman bless you with courage, health & unwavering peace",
+          "rect": [
+            96,
+            298,
+            832,
+            48
+          ],
+          "align": 132,
+          "family": "Cormorant Garamond",
+          "px": 27,
+          "ink": "#3B2218",
+          "lineGap": 1.24,
+          "shadow": 20,
+          "shadowDx": 0,
+          "shadowDy": 1,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#B8350E",
+          "rect": [
+            0,
+            1384,
+            1024,
+            4
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#FFFFFF",
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "rect": [
+            36,
+            1396,
+            952,
+            132
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 22,
+          "ink": "#1E1A18",
+          "lineGap": 1.24,
+          "fit": true
+        }
+      ],
+      "artFile": "v19_hanuman_jayanti_sunrise_devotion.ajart",
+      "artSha256": "fb6261b3095c07c516f71e529377b0f4bc22432b49f76345314ac896a090012c",
+      "plainSha256": "0f10abdebfcaa299a711aead94ff2352f07f3508229e12f9760d28357735732c",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_v19_chhath_puja_river_2x3",
+      "family": "",
+      "title": "Chhath Puja Sunrise Arghya",
+      "subtitle": "Woman in sindoor-orange silk offering bamboo soop to rising sun at river ghat",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:v19_chhath_puja_sunrise_river.jpg",
+      "needsRates": false,
+      "safeArea": [
+        44,
+        24,
+        936,
+        1348
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "rect": [
+            202,
+            34,
+            620,
+            134
+          ],
+          "align": 132,
+          "family": "Cinzel",
+          "px": 38,
+          "linePx2": 14,
+          "linePx3": 13,
+          "ink": "#1B1215",
+          "bold": 1,
+          "shadow": 28,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF"
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "text": "Surya Dev Blessings",
+          "rect": [
+            72,
+            184,
+            880,
+            42
+          ],
+          "align": 132,
+          "family": "Great Vibes",
+          "px": 44,
+          "ink": "#A63208",
+          "spacing": 0.0,
+          "shadow": 24,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "text": "SHUBH CHHATH PUJA",
+          "rect": [
+            56,
+            228,
+            912,
+            90
+          ],
+          "align": 132,
+          "family": "Yeseva One",
+          "px": 58,
+          "ink": "#2C1610",
+          "lineGap": 1.07,
+          "shadow": 22,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "text": "Wishing radiant health, devotion & golden prosperity to your family",
+          "rect": [
+            96,
+            328,
+            832,
+            50
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 20,
+          "ink": "#33221D",
+          "lineGap": 1.24,
+          "shadow": 20,
+          "shadowDx": 0,
+          "shadowDy": 1,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#C2420E",
+          "rect": [
+            0,
+            1384,
+            1024,
+            4
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#FFFFFF",
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "rect": [
+            36,
+            1396,
+            952,
+            132
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 22,
+          "ink": "#1E1A18",
+          "lineGap": 1.24,
+          "fit": true
+        }
+      ],
+      "artFile": "v19_chhath_puja_sunrise_river.ajart",
+      "artSha256": "273769ab3db5d2263294524c5e3123c28b6e26a1ce0a47129318e509f5c8c450",
+      "plainSha256": "ab516dea0fe8cb32e834fefd9cbe611c472b5befe7eb937aafe90501a94f8313",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_v19_basant_panchami_spring_2x3",
+      "family": "",
+      "title": "Basant Panchami Spring",
+      "subtitle": "Smiling young woman in pale marigold-ivory silk holding blooming white lotuses",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:v19_basant_panchami_saraswati_spring.jpg",
+      "needsRates": false,
+      "safeArea": [
+        44,
+        24,
+        936,
+        1348
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "rect": [
+            202,
+            30,
+            620,
+            130
+          ],
+          "align": 132,
+          "family": "Cinzel",
+          "px": 38,
+          "linePx2": 14,
+          "linePx3": 13,
+          "ink": "#1B1215",
+          "bold": 1,
+          "shadow": 28,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF"
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "text": "Wisdom & Spring Light",
+          "rect": [
+            72,
+            176,
+            880,
+            42
+          ],
+          "align": 132,
+          "family": "Alex Brush",
+          "px": 44,
+          "ink": "#965A08",
+          "spacing": 0.0,
+          "shadow": 24,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "text": "BASANT PANCHAMI",
+          "rect": [
+            56,
+            218,
+            912,
+            88
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 60,
+          "ink": "#1D2B24",
+          "lineGap": 1.07,
+          "shadow": 22,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "text": "Celebrate knowledge & new beginnings in delicate 22K temple gold",
+          "rect": [
+            96,
+            316,
+            832,
+            48
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 20,
+          "ink": "#2E302C",
+          "lineGap": 1.24,
+          "shadow": 20,
+          "shadowDx": 0,
+          "shadowDy": 1,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "text": "SHOP SPRING GOLD",
+          "rect": [
+            326,
+            380,
+            372,
+            52
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 18,
+          "bold": 1,
+          "spacing": 2.0,
+          "fill": "#A86E08",
+          "border": "#F7DFAA",
+          "ink": "#FFFFFF",
+          "radius": 26,
+          "shadow": 42,
+          "shadowDx": 0,
+          "shadowDy": 4,
+          "shadowInk": "#181012"
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#B87A0A",
+          "rect": [
+            0,
+            1384,
+            1024,
+            4
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#FFFFFF",
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "rect": [
+            36,
+            1396,
+            952,
+            132
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 22,
+          "ink": "#1E1A18",
+          "lineGap": 1.24,
+          "fit": true
+        }
+      ],
+      "artFile": "v19_basant_panchami_saraswati_spring.ajart",
+      "artSha256": "df085fc47c1f7f6f8e48d1c77ff355d634ce9c34d19873274a7912fa17bb1b08",
+      "plainSha256": "eae0ba556f890151db56bdd8fd7044c7151024e0d5dc605c14412d3b37fb3930",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_v19_hariyali_teej_swing_2x3",
+      "family": "",
+      "title": "Hariyali Teej Monsoon",
+      "subtitle": "Laughing woman in emerald leheriya saree on flower-wrapped wooden jhula",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:v19_hariyali_teej_monsoon_swing.jpg",
+      "needsRates": false,
+      "safeArea": [
+        44,
+        24,
+        936,
+        1348
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "rect": [
+            202,
+            16,
+            620,
+            108
+          ],
+          "align": 132,
+          "family": "Cinzel",
+          "px": 36,
+          "linePx2": 14,
+          "linePx3": 13,
+          "ink": "#1B1215",
+          "bold": 1,
+          "shadow": 28,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF"
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "text": "Monsoon Joy & Grace",
+          "rect": [
+            72,
+            132,
+            880,
+            42
+          ],
+          "align": 132,
+          "family": "Great Vibes",
+          "px": 38,
+          "ink": "#0A5A36",
+          "spacing": 0.0,
+          "shadow": 24,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "text": "HARIYALI TEEJ",
+          "rect": [
+            56,
+            168,
+            912,
+            72
+          ],
+          "align": 132,
+          "family": "Yeseva One",
+          "px": 58,
+          "ink": "#0E3320",
+          "lineGap": 1.07,
+          "shadow": 22,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "text": "Emerald meenakari, chandbalis & bangles for festive celebrations",
+          "rect": [
+            96,
+            246,
+            832,
+            40
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 18,
+          "ink": "#22382C",
+          "lineGap": 1.24,
+          "shadow": 20,
+          "shadowDx": 0,
+          "shadowDy": 1,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#0E6B42",
+          "rect": [
+            0,
+            1384,
+            1024,
+            4
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#FFFFFF",
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "rect": [
+            36,
+            1396,
+            952,
+            132
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 22,
+          "ink": "#1E1A18",
+          "lineGap": 1.24,
+          "fit": true
+        }
+      ],
+      "artFile": "v19_hariyali_teej_monsoon_swing.ajart",
+      "artSha256": "ff39c6b2d8606c9bd520a6da97774b86f6f27849e22f18421a879f94b92554df",
+      "plainSha256": "15b778a9627221a2d86c1f0bef2017da2c9d99fd9c5cde00591dd4182053e936",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_v19_ugadi_vishu_morning_2x3",
+      "family": "",
+      "title": "Ugadi & Vishu Morning",
+      "subtitle": "Brass uruli with kanikonna blossoms, raw mango, blank coins & temple necklace",
+      "category": "Festive / Wedding",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:v19_ugadi_vishu_new_year_morning.jpg",
+      "needsRates": false,
+      "safeArea": [
+        44,
+        24,
+        936,
+        1348
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "rect": [
+            202,
+            34,
+            620,
+            134
+          ],
+          "align": 132,
+          "family": "Cinzel",
+          "px": 38,
+          "linePx2": 14,
+          "linePx3": 13,
+          "ink": "#1B1215",
+          "bold": 1,
+          "shadow": 28,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF"
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "text": "Auspicious New Year",
+          "rect": [
+            72,
+            184,
+            880,
+            42
+          ],
+          "align": 132,
+          "family": "Allura",
+          "px": 46,
+          "ink": "#8F5A0A",
+          "spacing": 0.0,
+          "shadow": 24,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "text": "HAPPY UGADI & VISHU",
+          "rect": [
+            56,
+            228,
+            912,
+            88
+          ],
+          "align": 132,
+          "family": "Cinzel Decorative",
+          "px": 54,
+          "ink": "#122114",
+          "lineGap": 1.07,
+          "shadow": 22,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "text": "Welcome prosperity home with pure 24K coins & 916 temple gold",
+          "rect": [
+            96,
+            328,
+            832,
+            48
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 20,
+          "ink": "#2C3028",
+          "lineGap": 1.24,
+          "shadow": 20,
+          "shadowDx": 0,
+          "shadowDy": 1,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "text": "SHOP AUSPICIOUS GOLD",
+          "rect": [
+            326,
+            394,
+            372,
+            52
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 18,
+          "bold": 1,
+          "spacing": 2.0,
+          "fill": "#0F5A38",
+          "border": "#EBC97A",
+          "ink": "#FFFFFF",
+          "radius": 26,
+          "shadow": 42,
+          "shadowDx": 0,
+          "shadowDy": 4,
+          "shadowInk": "#181012"
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#0F5A38",
+          "rect": [
+            0,
+            1384,
+            1024,
+            4
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#FFFFFF",
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "rect": [
+            36,
+            1396,
+            952,
+            132
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 22,
+          "ink": "#1E1A18",
+          "lineGap": 1.24,
+          "fit": true
+        }
+      ],
+      "artFile": "v19_ugadi_vishu_new_year_morning.ajart",
+      "artSha256": "cfb86ed1523c346421c887ef5e4c6ce9ab7fd70baf959e48d3febbec0500f56e",
+      "plainSha256": "a850dc50efd2a093f81ec06c2427a73cfe10eab9b49c5d649e909d0603b6c02d",
+      "artEncrypted": true
+    },
+    {
+      "schema": 1,
+      "id": "remote_v19_office_daily_gold_2x3",
+      "family": "",
+      "title": "Everyday 18K Gold Edit",
+      "subtitle": "Candid woman sipping coffee wearing dainty layered 18K pendant & huggie hoops",
+      "category": "Product Showcase",
+      "ratio": "2:3",
+      "width": 1024,
+      "height": 1536,
+      "art": "remote:v19_showcase_office_daily_gold.jpg",
+      "needsRates": false,
+      "safeArea": [
+        44,
+        24,
+        936,
+        1348
+      ],
+      "safeAreaLocked": false,
+      "fields": [
+        {
+          "kind": "lockup",
+          "rect": [
+            268,
+            30,
+            620,
+            128
+          ],
+          "align": 132,
+          "family": "Cinzel",
+          "px": 38,
+          "linePx2": 14,
+          "linePx3": 13,
+          "ink": "#1B1215",
+          "bold": 1,
+          "shadow": 28,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF"
+        },
+        {
+          "kind": "text",
+          "key": "custom_eyebrow",
+          "text": "Effortless Daily Sparkle",
+          "rect": [
+            204,
+            174,
+            748,
+            42
+          ],
+          "align": 132,
+          "family": "Allura",
+          "px": 44,
+          "ink": "#7A4C22",
+          "spacing": 0.0,
+          "shadow": 24,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_headline",
+          "text": "EVERYDAY 18K GOLD",
+          "rect": [
+            188,
+            218,
+            780,
+            88
+          ],
+          "align": 132,
+          "family": "Playfair Display",
+          "px": 58,
+          "ink": "#1E1815",
+          "lineGap": 1.07,
+          "shadow": 22,
+          "shadowDx": 0,
+          "shadowDy": 2,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "text_block",
+          "key": "custom_subline",
+          "text": "Lightweight layered chains, minimalist hoops & sleek wrist stacks",
+          "rect": [
+            228,
+            318,
+            700,
+            48
+          ],
+          "align": 132,
+          "family": "Poppins",
+          "px": 20,
+          "ink": "#352E2A",
+          "lineGap": 1.24,
+          "shadow": 20,
+          "shadowDx": 0,
+          "shadowDy": 1,
+          "shadowInk": "#FFFFFF",
+          "fit": true
+        },
+        {
+          "kind": "button",
+          "key": "custom_cta",
+          "text": "SHOP DAILY WEAR",
+          "rect": [
+            392,
+            384,
+            372,
+            52
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 18,
+          "bold": 1,
+          "spacing": 2.0,
+          "fill": "#7D4F24",
+          "border": "#EED2A6",
+          "ink": "#FFFFFF",
+          "radius": 26,
+          "shadow": 42,
+          "shadowDx": 0,
+          "shadowDy": 4,
+          "shadowInk": "#181012"
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#8A5A2A",
+          "rect": [
+            0,
+            1384,
+            1024,
+            4
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "rect",
+          "fill": "#FFFFFF",
+          "rect": [
+            0,
+            1388,
+            1024,
+            148
+          ]
+        },
+        {
+          "kind": "text_block",
+          "key": "stores",
+          "rect": [
+            36,
+            1396,
+            952,
+            132
+          ],
+          "align": 132,
+          "family": "Montserrat",
+          "px": 22,
+          "ink": "#1E1A18",
+          "lineGap": 1.24,
+          "fit": true
+        }
+      ],
+      "artFile": "v19_showcase_office_daily_gold.ajart",
+      "artSha256": "66caaaad65ee886d4b2175bc49daa4e722dfc8c9b535da94eec9b71eebfda5ac",
+      "plainSha256": "13e38b2b4a97592ec09013546c03118e4d3e25137b42a6c5af8835e85a8c2d1c",
       "artEncrypted": true
     }
   ]
